@@ -32,7 +32,7 @@
 | IndexNow 密钥与增量预览 | **PASS** | `npm run indexnow -- --verify-only` 验证密钥文件 `f7c3a91e4b8d2069c5e17a34f82b9d10.txt` 通过 |
 | IndexNow 线上实际推送（需上线后域名生效） | **NOT TESTED** | 尚未向线上 `api.indexnow.org` 真实提交（需部署至 `fastvpn.world` 后执行） |
 | Lighthouse 真实浏览器跑分 (Perf / SEO / A11y / BP) | **NOT TESTED** | 当前环境未运行无头 Chrome Lighthouse 审计 |
-| 本地各运营商晚高峰节点测速与 AI/流媒体实测 | **NOT TESTED** | 价格、月流量与协议参数采集自 `jiediantuijian.shop` 公开页面；本地晚高峰速率与实时解锁率均标注为“尚未核实” |
+| 本地各运营商晚高峰节点测速与 AI/流媒体实测 | **NOT TESTED** | 价格、月流量与协议参数整理自公开渠道与第三方参考测速记录；本地晚高峰速率与实时解锁率均标注为“尚未核实” |
 
 ---
 
