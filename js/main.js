@@ -12,6 +12,60 @@
     });
   }
 
+  // Interactive header contact popover (Gmail & Telegram)
+  var contactWidget = document.querySelector("[data-contact-widget]");
+  var contactToggle = document.querySelector("[data-contact-toggle]");
+  var contactPopover = document.querySelector("[data-contact-popover]");
+  var contactClose = document.querySelector("[data-contact-close]");
+
+  if (contactWidget && contactToggle && contactPopover) {
+    function setContactOpen(open) {
+      contactToggle.setAttribute("aria-expanded", String(open));
+      contactPopover.hidden = !open;
+    }
+
+    contactToggle.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setContactOpen(contactPopover.hidden);
+    });
+
+    if (contactClose) {
+      contactClose.addEventListener("click", function () {
+        setContactOpen(false);
+      });
+    }
+
+    document.addEventListener("click", function (e) {
+      if (!contactPopover.hidden && !contactWidget.contains(e.target)) {
+        setContactOpen(false);
+      }
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !contactPopover.hidden) {
+        setContactOpen(false);
+      }
+    });
+  }
+
+  document.querySelectorAll("[data-copy-email]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var email = btn.getAttribute("data-copy-email") || "";
+      if (!email) return;
+      var orig = btn.textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(function () {
+          btn.textContent = "已复制邮箱 ✓";
+          setTimeout(function () { btn.textContent = orig; }, 2200);
+        }).catch(function () {
+          btn.textContent = email;
+        });
+      } else {
+        btn.textContent = email;
+      }
+    });
+  });
+
   // Interactive ranking matrix filter on homepage
   var filterBtns = document.querySelectorAll("[data-rank-filter]");
   var rankSearch = document.getElementById("rank-quick-filter");
