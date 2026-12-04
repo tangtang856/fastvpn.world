@@ -1231,10 +1231,10 @@ window.FASTVPN_SEARCH_INDEX = [
     "keywords": "Windows 10/11 机场节点与 VPN 客户端配置教程：选择 Clash Verge Rev（Mihomo）或官方 App、导入订阅、开启系统代理与常见"
   },
   {
-    "title": "机场推荐与VPN节点选购指南（2026实据资料库）- FastVPN.world",
+    "title": "机场推荐与梯子推荐（2026高性价比节点资料库）- FastVPN.world",
     "url": "index.html",
     "type": "核心枢纽",
-    "keywords": "FastVPN.world 汇总 14 家机场推荐、性价比机场每 GB 成本核算、IEPL/IPLC 专线节点测速参考、多维排行榜、100 篇深度文章与 30 "
+    "keywords": "FastVPN.world 汇总 14 家机场推荐与梯子推荐、性价比机场每 GB 成本核算、IEPL/IPLC 专线节点测速参考、多维排行榜、100 篇深度文章"
   },
   {
     "title": "隐私政策 - FastVPN.world",
