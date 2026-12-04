@@ -12,7 +12,7 @@
 
   if (!selectEl || !chipsEl || !tableWrapEl) return;
 
-  var selectedIds = ["breezenet", "yinxingren", "feiv"];
+  var selectedIds = ["breezenet", "muguang", "feimaoyun"];
 
   function getById(id) {
     for (var i = 0; i < data.length; i++) {
@@ -218,7 +218,7 @@
 
   if (resetBtn) {
     resetBtn.addEventListener("click", function () {
-      selectedIds = ["breezenet", "yinxingren", "feiv"];
+      selectedIds = ["breezenet", "muguang", "feimaoyun"];
       renderAll();
     });
   }
