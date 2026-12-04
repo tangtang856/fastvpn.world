@@ -12,7 +12,7 @@
 
   if (!selectEl || !chipsEl || !tableWrapEl) return;
 
-  var selectedIds = ["just-my-socks", "proton-vpn", "windscribe"];
+  var selectedIds = ["breezenet", "yinxingren", "feiv"];
 
   function getById(id) {
     for (var i = 0; i < data.length; i++) {
@@ -33,14 +33,14 @@
     selectEl.innerHTML = "";
     var placeholder = document.createElement("option");
     placeholder.value = "";
-    placeholder.textContent = "选择要添加的品牌（最多 4 家）...";
+    placeholder.textContent = "选择要添加的机场品牌（最多 4 家）...";
     selectEl.appendChild(placeholder);
 
     data.forEach(function (item) {
       if (selectedIds.indexOf(item.id) === -1) {
         var opt = document.createElement("option");
         opt.value = item.id;
-        opt.textContent = item.name + "（" + item.category + "）";
+        opt.textContent = item.name + "（" + item.startingPriceText + " · " + item.category + "）";
         selectEl.appendChild(opt);
       }
     });
@@ -82,7 +82,7 @@
     if (selectedIds.length < 2) {
       tableWrapEl.innerHTML =
         '<div class="empty-state">' +
-        '<p class="mb-0"><strong>请至少选择 2 家机场或 VPN 进行横向比较</strong></p>' +
+        '<p class="mb-0"><strong>请至少选择 2 家机场进行横向比较</strong></p>' +
         '<p class="text-muted mt-1 mb-0">当前已选 ' +
         selectedIds.length +
         " 家。请从上方下拉菜单添加品牌，或点击“恢复默认 3 项对比”。</p>" +
@@ -92,11 +92,11 @@
     }
 
     var items = selectedIds.map(getById).filter(Boolean);
-    if (statusEl) statusEl.textContent = "当前正在横向对比 " + items.length + " 家服务商（数据源自统一核验数据库）。";
+    if (statusEl) statusEl.textContent = "当前正在横向对比 " + items.length + " 家机场（共收录 14 家，支持自由增删）。";
 
     var rows = [
       {
-        label: "服务定位",
+        label: "线路类型",
         render: function (a) {
           return '<span class="badge badge-blue">' + escapeHtml(a.category) + "</span>";
         }
@@ -162,19 +162,22 @@
         }
       },
       {
-        label: "资料与独立评测",
+        label: "详情与直达入口",
         render: function (a) {
           return (
             '<a class="btn btn-secondary btn-sm" href="' +
             rootPrefix +
             "airport/" +
             escapeHtml(a.slug) +
-            '/index.html">资料档案</a> ' +
-            '<a class="btn btn-primary btn-sm" href="' +
+            '/index.html">资料</a> ' +
+            '<a class="btn btn-secondary btn-sm" href="' +
             rootPrefix +
             "review/" +
             escapeHtml(a.slug) +
-            '/index.html">深度评测</a>'
+            '/index.html">评测</a> ' +
+            '<a class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer nofollow" href="' +
+            escapeHtml(a.affiliateUrl) +
+            '">直达官网</a>'
           );
         }
       }
@@ -215,7 +218,7 @@
 
   if (resetBtn) {
     resetBtn.addEventListener("click", function () {
-      selectedIds = ["just-my-socks", "proton-vpn", "windscribe"];
+      selectedIds = ["breezenet", "yinxingren", "feiv"];
       renderAll();
     });
   }

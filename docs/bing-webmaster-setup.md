@@ -15,7 +15,7 @@
 1. 进入左侧菜单 **Sitemaps**。
 2. 点击 **Submit sitemap**，填写：
    - `https://fastvpn.world/sitemap-index.xml`
-3. 等待状态变为 `Success`，确认抓取到的 URL 数量与 `sitemap.xml`（49 个可索引页面，已排除 `404.html` 与 `noindex` 搜索页）一致。
+3. 等待状态变为 `Success`，确认抓取到的 URL 数量与 `sitemap.xml`（67 个可索引页面，已排除 `404.html` 与 `noindex` 搜索页）一致。
 
 ## 3. IndexNow 验证与增量提交
 
@@ -25,12 +25,12 @@
    - 校验密钥文件：`npm run indexnow -- --verify-only`
    - 预览变更 URL：`npm run indexnow -- --changed --dry-run`
    - 提交变更 URL：`npm run indexnow -- --changed`
-   - 提交单个 URL：`npm run indexnow -- --url https://fastvpn.world/review/just-my-socks/`
+   - 提交单个 URL：`npm run indexnow -- --url https://fastvpn.world/review/breezenet/`
 4. **重要认知：** IndexNow 返回 HTTP `200` 或 `202` 仅表示通知已被协议网关接收，**不代表 Bing 已经收录该页面**。
 
 ## 4. 上线后日常监控模块（人工在后台核查）
 
-- **URL Inspection（网址检查）：** 抽查首页、`recommend/budget/`、`ranking/value/` 与 `review/just-my-socks/`，核对 Canonical 是否识别为 `https://fastvpn.world/...` 且无渲染阻塞。
+- **URL Inspection（网址检查）：** 抽查首页、`recommend/budget/`、`ranking/value/` 与 `review/breezenet/`，核对 Canonical 是否识别为 `https://fastvpn.world/...` 且无渲染阻塞。
 - **Search Performance（搜索表现）：** 观察核心关键词（`机场推荐`、`性价比机场`、`梯子推荐`、`vpn推荐`）的展示量、点击率与平均排名趋势。
 - **Index Coverage（索引覆盖率）：** 确认无异常 `Excluded`、无意外 `4xx/5xx`，且 `/search/` 保持按 `noindex` 排除。
 - **Crawl Issues（抓取问题）：** 检查是否有重定向链、robots 误拦截或慢响应告警。

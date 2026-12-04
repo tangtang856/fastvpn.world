@@ -18,8 +18,8 @@ function walkHtml(dir: string): string[] {
 }
 
 // 1. Validate airport database consistency
-if (AIRPORTS.length < 5) {
-  errors.push(`Expected at least 5 airports in src/data/airports.ts, found ${AIRPORTS.length}`);
+if (AIRPORTS.length < 14) {
+  errors.push(`Expected at least 14 airports in src/data/airports.ts, found ${AIRPORTS.length}`);
 }
 
 const jsDataPath = path.join(ROOT, "js", "airports-data.js");
