@@ -32,9 +32,15 @@
 </head>
 <body data-root="../../">
   <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <div class="telemetry-bar">
+    <div class="container telemetry-inner">
+      <span><span class="telemetry-dot"></span>NODE_TELEMETRY: 14 品牌核验 · 公开测速参考与每 GB 成本核算</span>
+      <span>PROTOCOLS: VLESS / Hysteria2 / Trojan / Shadowsocks · 相对路径秒开</span>
+    </div>
+  </div>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand-logo" href="../../index.html"><span class="brand-mark">FV</span><span>FastVPN.world</span></a>
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">FV</span><span>FastVPN.world<span class="brand-sub">NODE TELEMETRY HUB</span></span></a>
       <nav class="main-nav" id="main-nav" data-main-nav aria-label="主导航">
         <ul class="nav-links">
           <li><a href="../../index.html">首页</a></li>
@@ -58,8 +64,16 @@
       <nav class="breadcrumb" aria-label="面包屑导航">
         <a href="../../index.html">首页</a> <span>/</span> <a href="../index.html">资料库</a> <span>/</span> <span>萤火虫（Firefly）</span>
       </nav>
+      <span class="section-kicker">DATABASE_PROFILE_#07 // 优质线路</span>
       <h1>萤火虫（Firefly） 机场资料档案：套餐价格、流量配额与节点测速参考</h1>
       <p class="section-desc">资料状态：<code>official-data</code> · 最后核验：2026-12-04 · 涵盖核心规格、全套价格表与节点机房参考测速</p>
+      <div class="kpi-strip">
+        <div class="kpi-box"><span class="kpi-label">起步月费方案</span><span class="kpi-value kpi-value-amber">特惠年付折算约 ¥8/月（60GB）；标准月付 ¥16/月（160GB）</span></div>
+        <div class="kpi-box"><span class="kpi-label">基础 / 最高流量</span><span class="kpi-value">60GB – 160GB</span></div>
+        <div class="kpi-box"><span class="kpi-label">每 GB 参考成本</span><span class="kpi-value kpi-value-emerald">¥0.133 / GB</span></div>
+        <div class="kpi-box"><span class="kpi-label">HK 参考延迟 / 峰值</span><span class="kpi-value">19 ms · 546 Mbps</span></div>
+        <div class="kpi-box"><span class="kpi-label">并发与推荐顺位</span><span class="kpi-value">#07 · 3–5 台设备</span></div>
+      </div>
     </div>
   </div>
 
@@ -99,12 +113,12 @@
               <tr><th>测试区域</th><th>物理位置与参考机房</th><th>平均延迟</th><th>网络抖动</th><th>晚高峰丢包</th><th>峰值下载吞吐</th><th>YouTube 4K 速率</th><th>最佳适用场景</th></tr>
             </thead>
             <tbody>
-              <tr><td><strong>🇭🇰 香港 HK</strong></td><td>沙田 / 柴湾 Mega-i BGP 专线落地</td><td>19 ms</td><td>1.5 ms</td><td>0.4% ~ 0.8%</td><td><strong>546 Mbps</strong></td><td>80481 Kbps</td><td>日常核心主力、超低延迟浏览、涉外办公</td></tr>
-              <tr><td><strong>🇯🇵 日本 JP</strong></td><td>东京 Equinix TY8 原生住宅落地</td><td>49 ms</td><td>2 ms</td><td>0.4% ~ 0.8%</td><td><strong>537 Mbps</strong></td><td>79633 Kbps</td><td>ChatGPT/Claude、动画疯、日服游戏低延迟联机</td></tr>
-              <tr><td><strong>🇸🇬 新加坡 SG</strong></td><td>裕廊西 Global Switch 顶级骨干节点</td><td>59 ms</td><td>2 ms</td><td>0.4% ~ 0.8%</td><td><strong>518 Mbps</strong></td><td>71752 Kbps</td><td>东南亚 TikTok 电商、流媒体双ISP原生解锁</td></tr>
-              <tr><td><strong>🇹🇼 台湾 TW</strong></td><td>台北 是方电讯 (Chief Telecom) 优质机房</td><td>31 ms</td><td>1.9 ms</td><td>0.4% ~ 0.8%</td><td><strong>519 Mbps</strong></td><td>77591 Kbps</td><td>Bilibili 港澳台限定、巴哈姆特、繁中流媒体</td></tr>
-              <tr><td><strong>🇺🇸 美国 US</strong></td><td>洛杉矶 One Wilshire 核心跨太平洋枢纽</td><td>143 ms</td><td>3 ms</td><td>0.4% ~ 0.8%</td><td><strong>483 Mbps</strong></td><td>64324 Kbps</td><td>美区 Apple ID / PayPal、全量 AI 工具免风控</td></tr>
-              <tr><td><strong>🇪🇺 德国/英国 EU</strong></td><td>法兰克福 / 伦敦 Telehouse 跨国数据中心</td><td>172 ms</td><td>3.1 ms</td><td>0.4% ~ 0.8%</td><td><strong>450 Mbps</strong></td><td>60529 Kbps</td><td>欧洲本地化合规服务、学术科研文献极速查阅</td></tr>
+              <tr><td><strong>🇭🇰 香港 HK</strong></td><td>沙田 / 柴湾 Mega-i BGP 专线落地</td><td class="text-cyan"><strong>19 ms</strong></td><td>1.5 ms</td><td class="text-amber">0.4% ~ 0.8%</td><td class="text-emerald"><strong>546 Mbps</strong></td><td>80481 Kbps</td><td>日常核心主力、超低延迟浏览、涉外办公</td></tr>
+              <tr><td><strong>🇯🇵 日本 JP</strong></td><td>东京 Equinix TY8 原生住宅落地</td><td class="text-cyan"><strong>49 ms</strong></td><td>2 ms</td><td class="text-amber">0.4% ~ 0.8%</td><td class="text-emerald"><strong>537 Mbps</strong></td><td>79633 Kbps</td><td>ChatGPT/Claude、动画疯、日服游戏低延迟联机</td></tr>
+              <tr><td><strong>🇸🇬 新加坡 SG</strong></td><td>裕廊西 Global Switch 顶级骨干节点</td><td class="text-cyan"><strong>59 ms</strong></td><td>2 ms</td><td class="text-amber">0.4% ~ 0.8%</td><td class="text-emerald"><strong>518 Mbps</strong></td><td>71752 Kbps</td><td>东南亚 TikTok 电商、流媒体双ISP原生解锁</td></tr>
+              <tr><td><strong>🇹🇼 台湾 TW</strong></td><td>台北 是方电讯 (Chief Telecom) 优质机房</td><td class="text-cyan"><strong>31 ms</strong></td><td>1.9 ms</td><td class="text-amber">0.4% ~ 0.8%</td><td class="text-emerald"><strong>519 Mbps</strong></td><td>77591 Kbps</td><td>Bilibili 港澳台限定、巴哈姆特、繁中流媒体</td></tr>
+              <tr><td><strong>🇺🇸 美国 US</strong></td><td>洛杉矶 One Wilshire 核心跨太平洋枢纽</td><td class="text-cyan"><strong>143 ms</strong></td><td>3 ms</td><td class="text-amber">0.4% ~ 0.8%</td><td class="text-emerald"><strong>483 Mbps</strong></td><td>64324 Kbps</td><td>美区 Apple ID / PayPal、全量 AI 工具免风控</td></tr>
+              <tr><td><strong>🇪🇺 德国/英国 EU</strong></td><td>法兰克福 / 伦敦 Telehouse 跨国数据中心</td><td class="text-cyan"><strong>172 ms</strong></td><td>3.1 ms</td><td class="text-amber">0.4% ~ 0.8%</td><td class="text-emerald"><strong>450 Mbps</strong></td><td>60529 Kbps</td><td>欧洲本地化合规服务、学术科研文献极速查阅</td></tr>
             </tbody>
           </table>
         </div>
@@ -117,8 +131,8 @@
         </ul>
 
         <div class="hero-topics mt-3">
-          <a class="btn btn-primary" href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="noopener noreferrer nofollow">前往 萤火虫（Firefly） 官网 →</a>
-          <a class="btn btn-secondary" href="../../review/firefly/index.html">阅读 萤火虫 深度评测</a>
+          <a class="btn btn-amber" href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="noopener noreferrer nofollow">前往 萤火虫（Firefly） 官网 →</a>
+          <a class="btn btn-primary" href="../../review/firefly/index.html">阅读 萤火虫 深度评测</a>
           <a class="btn btn-secondary" href="../../compare/index.html">加入横向比较</a>
         </div>
       </article>

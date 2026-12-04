@@ -1234,7 +1234,7 @@ window.FASTVPN_SEARCH_INDEX = [
     "title": "机场推荐与VPN节点选购指南（2026实据资料库）- FastVPN.world",
     "url": "index.html",
     "type": "核心枢纽",
-    "keywords": "FastVPN.world 汇总 14 家机场推荐、性价比机场每 GB 成本核算、IEPL/IPLC 专线节点、多维排行榜与新手教程，拒绝虚构测速截图，帮你理性"
+    "keywords": "FastVPN.world 汇总 14 家机场推荐、性价比机场每 GB 成本核算、IEPL/IPLC 专线节点测速参考、多维排行榜、100 篇深度文章与 30 "
   },
   {
     "title": "隐私政策 - FastVPN.world",
