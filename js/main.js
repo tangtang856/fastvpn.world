@@ -66,6 +66,19 @@
     });
   });
 
+  // Make multi-button .card-hover cards clickable anywhere outside explicit buttons/links
+  document.querySelectorAll(".card-hover").forEach(function (card) {
+    card.addEventListener("click", function (e) {
+      if (e.target.closest("a, button")) return;
+      var sel = window.getSelection ? window.getSelection().toString() : "";
+      if (sel) return;
+      var primary = card.querySelector("h2 a, h3 a, .card-footer a");
+      if (primary && primary.getAttribute("href")) {
+        window.location.href = primary.getAttribute("href");
+      }
+    });
+  });
+
   // Interactive ranking matrix filter on homepage
   var filterBtns = document.querySelectorAll("[data-rank-filter]");
   var rankSearch = document.getElementById("rank-quick-filter");

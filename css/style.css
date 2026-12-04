@@ -905,13 +905,33 @@ code {
   flex-direction: column;
 }
 
-.card-hover { transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease; }
+.card-hover {
+  position: relative;
+  cursor: pointer;
+  transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+}
 
 .card-hover:hover {
   border-color: var(--cyan-border);
   background: var(--surface-2);
   box-shadow: var(--shadow), var(--glow-cyan);
   transform: translateY(-2px);
+}
+
+/* Single-destination cards: stretch primary heading link across full card surface */
+.card-hover:not(:has(.card-footer a + a)) h2 a::after,
+.card-hover:not(:has(.card-footer a + a)) h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.card-hover .card-footer a,
+.card-hover .card-footer button {
+  position: relative;
+  z-index: 2;
 }
 
 .card-featured {
