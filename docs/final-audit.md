@@ -2,7 +2,7 @@
 
 - **项目域名：** `https://fastvpn.world/`
 - **GitHub 仓库：** `https://github.com/tangtang856/fastvpn.world`
-- **核验与构建日期：** `2026-12-04`
+- **核验与构建日期：** `2027-12-04`
 - **收录品牌：** 14 家机场品牌（微风网络 Breezenet、暮光网络、飞猫云、无忧、灵猫、闪跃 FlashLeap、萤火虫 Firefly、跨界、隐形人、飞V、梯子云 LadderCloud、浪网 WaveNet、灵动云、全球云），均已按指定 1–14 顺位排序并绑定专属推荐链接（`rel="noopener noreferrer nofollow"`）
 - **内容规模：** 100 篇博客与选购指南 + 30 篇全平台实操教程 + 14 家机场档案 + 14 篇独立评测 + 7 推荐专题 + 5 排行榜 + 6 知识百科 + 横向比较 + 站内搜索 + 政策页，总计 **189 个 HTML 页面**（含 **187 个可索引页面**）
 - **视觉架构：** 极客暗夜护眼指令门户（Geek Dark Eye-Care Command Portal），深邃石板/墨黑底色搭配霓虹青/琥珀/翡翠数据高亮、分屏终端 Hero HUD、交互式首页榜单筛选矩阵、KPI 五联指标条与非对称 Bento 布局

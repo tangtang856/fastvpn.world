@@ -17,7 +17,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["¥8/月低起步门槛享 200GB 大流量", "IEPL/IPLC 专线架构", "支持 VLESS、SS、Trojan 三协议"],
     disadvantages: ["大促期部分入门节点可能拥挤", "本地晚高峰速率尚未实测"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "muguang",
@@ -37,7 +37,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["专线节点架构，连接平稳", "120GB 起步配额充裕", "全面支持 VLESS 协议"],
     disadvantages: ["限制 4–6 台设备", "无免费试用通道"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "feimaoyun",
@@ -57,7 +57,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["单位流量单价极低（约 ¥0.046–¥0.047/GB）", "IEPL/IPLC 与优质中转混合调度", "覆盖日韩港台新美"],
     disadvantages: ["¥7/月需年付折算，单月付 ¥16 起", "小众冷门地区节点较少"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "wuyou",
@@ -77,7 +77,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["¥19/月亲民 IPLC 专线月付门槛", "100GB 均衡配额", "支持 SS 与 V2Ray"],
     disadvantages: ["基础版 400 Mbps 带宽中等", "暂未支持 VLESS"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "lingmao",
@@ -97,7 +97,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["纯正 IPLC 专线物理链路", "150GB 起步月流量充裕", "原生流媒体与 AI 解锁方向"],
     disadvantages: ["起步月费 ¥25 属专线常规价位", "本地晚高峰表现尚未实测"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "flashleap",
@@ -117,7 +117,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["IPLC 纯专线骨干，主打低延迟", "150GB 起步大流量", "支持 SS/Trojan/V2Ray 三协议"],
     disadvantages: ["热门节点偶有售罄排队", "月付起步 ¥24"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "firefly",
@@ -137,7 +137,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["年付折算低至 ¥8/月起", "VLESS + Trojan 现代加密协议", "标准月付每 GB 仅 ¥0.10"],
     disadvantages: ["60GB 起步档仅适合轻中度用户", "非纯 IPLC 专线架构"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "kuajiecloud",
@@ -157,7 +157,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["全专线架构抗阻断定位", "120GB 均衡配额", "SS 轻量协议移动端省电"],
     disadvantages: ["月付套餐偶有售罄", "暂未支持 VLESS"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "yinxingren",
@@ -177,7 +177,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["IEPL 纯专线架构与 5–8 台设备高并发", "支持 Hysteria2 / SS / Trojan", "144GB 起步配额与 7 大主流地区"],
     disadvantages: ["起步价 ¥24 高于纯公网中转机场", "不支持免费试用"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "feiv",
@@ -197,7 +197,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["¥4.9/月极低试错成本", "提供 ¥29/200GB 永不清零不限时包", "Trojan + V2Ray 支持"],
     disadvantages: ["入门带宽限 300 Mbps", "非 IEPL 纯专线"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "laddercloud",
@@ -217,7 +217,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["中转与专线兼顾，支持最高 500GB 大流量方案", "支持 SS/Trojan/V2Ray 全协议", "千兆端口高阶档"],
     disadvantages: ["基础档 ¥0.20/GB 单价较常规", "本地晚高峰表现尚未实测"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "wavenet",
@@ -237,7 +237,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["配套自研客户端优化线路", "VLESS + Trojan 先进协议", "5–8 台设备高并发"],
     disadvantages: ["月付 ¥30 起步门槛较高", "本地实测尚未开展"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "lingdongcloud",
@@ -257,7 +257,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["套餐梯度清晰简单", "Trojan 安全加密协议", "支持 4–6 台设备"],
     disadvantages: ["单位流量成本高于低价大流量档", "促销折扣较少"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   },
   {
     id: "quanqiuyun",
@@ -277,7 +277,7 @@ window.FASTVPN_AIRPORTS = [
     advantages: ["深度优化中转架构", "¥20/120GB 均衡实用", "VLESS 与 Trojan 双主流协议"],
     disadvantages: ["理论延迟略高于纯 IPLC 专线", "本地实测尚未开展"],
     testStatus: "official-data",
-    lastVerified: "2026-12-04"
+    lastVerified: "2027-12-04"
   }
 ];
 
@@ -391,8 +391,8 @@ window.FASTVPN_SEARCH_INDEX = [
     "keywords": "分析大流量档位（微风网络 200/500GB、飞猫云 350GB、隐形人/灵猫 350GB、闪跃/浪网 360GB、梯子云 500GB）的适用群体。"
   },
   {
-    "title": "2026 年中文机场选购方法论总结：从零到稳定使用的完整闭环",
-    "url": "blog/2026-airport-selection-methodology-summary/index.html",
+    "title": "2027 年中文机场选购方法论总结：从零到稳定使用的完整闭环",
+    "url": "blog/2027-airport-selection-methodology-summary/index.html",
     "type": "文章指南",
     "keywords": "串联预算核算、14 家品牌对比、客户端安全安装与主备容灾思路，形成一套长期可用的选型闭环。"
   },
@@ -1225,13 +1225,13 @@ window.FASTVPN_SEARCH_INDEX = [
     "keywords": "解决强制关机或异常退出机场客户端后，浏览器无法打开任何网页、提示代理服务器拒绝连接的 Windows 网络修复步骤。"
   },
   {
-    "title": "Windows 电脑机场与 VPN 客户端配置教程（2026新版）",
+    "title": "Windows 电脑机场与 VPN 客户端配置教程（2027新版）",
     "url": "guides/windows/index.html",
     "type": "使用教程",
     "keywords": "Windows 10/11 机场节点与 VPN 客户端配置教程：选择 Clash Verge Rev（Mihomo）或官方 App、导入订阅、开启系统代理与常见"
   },
   {
-    "title": "机场推荐与梯子推荐（2026高性价比节点资料库）- FastVPN.world",
+    "title": "机场推荐与梯子推荐（2027高性价比节点资料库）- FastVPN.world",
     "url": "index.html",
     "type": "核心枢纽",
     "keywords": "FastVPN.world 汇总 14 家机场推荐与梯子推荐、性价比机场每 GB 成本核算、IEPL/IPLC 专线节点测速参考、多维排行榜、100 篇深度文章"
@@ -1258,7 +1258,7 @@ window.FASTVPN_SEARCH_INDEX = [
     "title": "VPN机场综合排行榜（14 家精选机场客观测评）",
     "url": "ranking/overall/index.html",
     "type": "排行榜",
-    "keywords": "FastVPN.world 2026 机场综合排行榜：涵盖微风网络 Breezenet、隐形人、飞猫云、闪跃、飞V、无忧、暮光网络、灵猫、跨界、全球云、萤火虫、"
+    "keywords": "FastVPN.world 2027 机场综合排行榜：涵盖微风网络 Breezenet、隐形人、飞猫云、闪跃、飞V、无忧、暮光网络、灵猫、跨界、全球云、萤火虫、"
   },
   {
     "title": "机场与VPN稳定性排行榜 - 专线架构与协议冗余评估",
@@ -1315,31 +1315,31 @@ window.FASTVPN_SEARCH_INDEX = [
     "keywords": "汇总适合 Netflix 4K、Disney+ 与 YouTube 4K 跨区观影的大流量机场方案（微风网络 Breezenet、飞猫云、隐形人、闪跃、梯子云）"
   },
   {
-    "title": "微风网络如何？2026微风网络 Breezenet机场套餐价格、流量与节点测速深度评测",
+    "title": "微风网络如何？2027微风网络 Breezenet机场套餐价格、流量与节点测速深度评测",
     "url": "review/breezenet/index.html",
     "type": "独立评测",
     "keywords": "微风网络机场怎么样？汇总微风网络 Breezenet最新套餐价格（微风入门版 ¥8/月（200GB），约¥0.04/GB）、IEPL/IPLC架构、VLESS/"
   },
   {
-    "title": "飞猫云如何？2026飞猫云机场套餐价格、流量与节点测速深度评测",
+    "title": "飞猫云如何？2027飞猫云机场套餐价格、流量与节点测速深度评测",
     "url": "review/feimaoyun/index.html",
     "type": "独立评测",
     "keywords": "飞猫云机场怎么样？汇总飞猫云最新套餐价格（特惠年付折算约 ¥7/月（150GB）；月付畅享版 ¥16/月（350GB），约¥0.047/GB）、IEPL/IPL"
   },
   {
-    "title": "飞V如何？2026飞V机场套餐价格、流量与节点测速深度评测",
+    "title": "飞V如何？2027飞V机场套餐价格、流量与节点测速深度评测",
     "url": "review/feiv/index.html",
     "type": "独立评测",
     "keywords": "飞V机场怎么样？汇总飞V最新套餐价格（轻量入门版 ¥4.9/月（100GB）；另有 ¥29 不限时 200GB，约¥0.049/GB）、优化线路架构、Troja"
   },
   {
-    "title": "萤火虫如何？2026萤火虫（Firefly）机场套餐价格、流量与节点测速深度评测",
+    "title": "萤火虫如何？2027萤火虫（Firefly）机场套餐价格、流量与节点测速深度评测",
     "url": "review/firefly/index.html",
     "type": "独立评测",
     "keywords": "萤火虫机场怎么样？汇总萤火虫（Firefly）最新套餐价格（特惠年付折算约 ¥8/月（60GB）；标准月付 ¥16/月（160GB），约¥0.133/GB）、优"
   },
   {
-    "title": "闪跃如何？2026闪跃 FlashLeap机场套餐价格、流量与节点测速深度评测",
+    "title": "闪跃如何？2027闪跃 FlashLeap机场套餐价格、流量与节点测速深度评测",
     "url": "review/flashleap/index.html",
     "type": "独立评测",
     "keywords": "闪跃机场怎么样？汇总闪跃 FlashLeap最新套餐价格（纯专线入门版 ¥24/月（150GB），约¥0.16/GB）、IPLC纯专线架构、Shadowsock"
@@ -1351,55 +1351,55 @@ window.FASTVPN_SEARCH_INDEX = [
     "keywords": "阅读 FastVPN.world 14 家机场独立评测：包含微风网络 Breezenet、飞V、飞猫云、隐形人、闪跃、灵猫、暮光网络、无忧、萤火虫、跨界、梯子云"
   },
   {
-    "title": "跨界如何？2026跨界机场套餐价格、流量与节点测速深度评测",
+    "title": "跨界如何？2027跨界机场套餐价格、流量与节点测速深度评测",
     "url": "review/kuajiecloud/index.html",
     "type": "独立评测",
     "keywords": "跨界机场怎么样？汇总跨界最新套餐价格（全专线基础版 ¥20/月（120GB），约¥0.167/GB）、全专线架构架构、Shadowsocks/Trojan协议、"
   },
   {
-    "title": "梯子云如何？2026梯子云 LadderCloud机场套餐价格、流量与节点测速深度评测",
+    "title": "梯子云如何？2027梯子云 LadderCloud机场套餐价格、流量与节点测速深度评测",
     "url": "review/laddercloud/index.html",
     "type": "独立评测",
     "keywords": "梯子云机场怎么样？汇总梯子云 LadderCloud最新套餐价格（中转基础版 ¥25/月（125GB），约¥0.2/GB）、优化中转/专线架构、Shadowso"
   },
   {
-    "title": "灵动云如何？2026灵动云机场套餐价格、流量与节点测速深度评测",
+    "title": "灵动云如何？2027灵动云机场套餐价格、流量与节点测速深度评测",
     "url": "review/lingdongcloud/index.html",
     "type": "独立评测",
     "keywords": "灵动云机场怎么样？汇总灵动云最新套餐价格（均衡基础版 ¥20/月（100GB），约¥0.2/GB）、优化节点架构、Trojan/Shadowsocks协议、4–"
   },
   {
-    "title": "灵猫如何？2026灵猫机场套餐价格、流量与节点测速深度评测",
+    "title": "灵猫如何？2027灵猫机场套餐价格、流量与节点测速深度评测",
     "url": "review/lingmao/index.html",
     "type": "独立评测",
     "keywords": "灵猫机场怎么样？汇总灵猫最新套餐价格（IPLC 专线版 ¥25/月（150GB），约¥0.167/GB）、IPLC架构、V2Ray/Shadowsocks协议、"
   },
   {
-    "title": "暮光网络如何？2026暮光网络机场套餐价格、流量与节点测速深度评测",
+    "title": "暮光网络如何？2027暮光网络机场套餐价格、流量与节点测速深度评测",
     "url": "review/muguang/index.html",
     "type": "独立评测",
     "keywords": "暮光网络机场怎么样？汇总暮光网络最新套餐价格（专线基础月付 ¥20/月（120GB），约¥0.167/GB）、专线节点架构、VLESS/Shadowsocks协"
   },
   {
-    "title": "全球云如何？2026全球云机场套餐价格、流量与节点测速深度评测",
+    "title": "全球云如何？2027全球云机场套餐价格、流量与节点测速深度评测",
     "url": "review/quanqiuyun/index.html",
     "type": "独立评测",
     "keywords": "全球云机场怎么样？汇总全球云最新套餐价格（中转经典版 ¥20/月（120GB），约¥0.167/GB）、中转优化架构、VLESS/Trojan协议、4–6 台设"
   },
   {
-    "title": "浪网如何？2026浪网 WaveNet机场套餐价格、流量与节点测速深度评测",
+    "title": "浪网如何？2027浪网 WaveNet机场套餐价格、流量与节点测速深度评测",
     "url": "review/wavenet/index.html",
     "type": "独立评测",
     "keywords": "浪网机场怎么样？汇总浪网 WaveNet最新套餐价格（自研优化版 ¥30/月（150GB），约¥0.2/GB）、自研客户端优化线路架构、VLESS/Trojan"
   },
   {
-    "title": "无忧如何？2026无忧机场套餐价格、流量与节点测速深度评测",
+    "title": "无忧如何？2027无忧机场套餐价格、流量与节点测速深度评测",
     "url": "review/wuyou/index.html",
     "type": "独立评测",
     "keywords": "无忧机场怎么样？汇总无忧最新套餐价格（无忧基础版 ¥19/月（100GB），约¥0.19/GB）、IPLC架构、Shadowsocks/V2Ray协议、4–6 "
   },
   {
-    "title": "隐形人如何？2026隐形人机场套餐价格、流量与节点测速深度评测",
+    "title": "隐形人如何？2027隐形人机场套餐价格、流量与节点测速深度评测",
     "url": "review/yinxingren/index.html",
     "type": "独立评测",
     "keywords": "隐形人机场怎么样？汇总隐形人最新套餐价格（纯专线入门版 ¥24/月（144GB），约¥0.167/GB）、IEPL纯专线架构、Shadowsocks/Troja"

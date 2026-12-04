@@ -111,7 +111,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["新手入门第一站", "高性价比大流量日常用户", "流媒体与 AI 工具日常访问用户"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "价格、月度流量、带宽上限、协议与地区清单采集自参考站点公开资料；本站尚未对本地三网晚高峰速率与实时解锁率开展实测。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 平台解锁稳定性"]
@@ -173,7 +173,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["预算 20 元档专线用户", "日常高清视频与办公需求"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "套餐定价、流量、协议与地区资料提取自参考站点公开页面；本地实际测速尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 解锁率"]
@@ -235,7 +235,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["看重流量单价的实用主义用户", "预算有限的学生党与新手"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "年付折算与月付价格已明确区分标注；参数提取自参考站点公开页面，本地实测尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 解锁率"]
@@ -297,7 +297,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["20 元内想尝试 IPLC 专线的月付用户", "日常稳定办公用户"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "套餐规格与专线属性采集自参考站点公开页面；本地实际测速尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 解锁率"]
@@ -359,7 +359,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["看重 IPLC 专线与流媒体解锁的进阶用户", "高频率 AI 办公群体"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "套餐、协议与地区采集自参考站点公开页面；本地实测尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 解锁率"]
@@ -421,7 +421,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["外服联机游戏玩家", "对晚高峰延迟稳定性要求高的人群"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "套餐定价、协议与设备数采集自参考站点公开页面；本地实测尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测延迟与丢包", "实时流媒体与 AI 解锁率"]
@@ -483,7 +483,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["轻中度浏览与学术检索用户", "预算较低的新手群体"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "套餐定价（年付折算与月付区分）、流量与协议采集自参考站点公开页面；本地实测尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 解锁率"]
@@ -545,7 +545,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["注重全专线稳定性与移动端省电体验的用户", "日常流媒体与办公用户"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "套餐规格与协议采集自参考站点公开页面；本地实际测速尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 解锁率"]
@@ -607,7 +607,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["跨境电商与涉外办公团队", "ChatGPT/Claude 重度使用者与多设备家庭"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "价格、流量、协议与设备数采集自参考站点公开页面；晚高峰速度与原生双 ISP 解锁率尚未在本站本地实测。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时 AI 与流媒体双 ISP 解锁率"]
@@ -668,7 +668,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["超低预算新手入门", "寻找不限时流量包的备用节点用户"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "已按规范将月付档（¥4.9/100GB）与不限时流量包（¥29/200GB）明确区分；本地实测尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 解锁率"]
@@ -730,7 +730,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["大文件同步与高流量消耗用户", "多设备日常家庭分享"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "套餐定价与协议信息采集自参考站点公开页面；本地实际测速尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 解锁率"]
@@ -792,7 +792,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["高码率视频与进阶办公用户", "希望搭配优化客户端省心使用的多设备群体"],
     clientsSupported: ["官方优化客户端", "Clash Verge Rev", "Shadowrocket", "Stash", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "套餐定价与特性采集自参考站点公开页面；本地实际测速尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 解锁率"]
@@ -854,7 +854,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["流量需求适中、希望配置简单的日常用户"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "套餐定价与特性采集自参考站点公开页面；本地实际测速尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 解锁率"]
@@ -916,7 +916,7 @@ export const AIRPORTS: Airport[] = [
     suitableFor: ["注重均衡实用与 VLESS 协议的日常用户", "流媒体与日常办公人群"],
     clientsSupported: ["Clash Verge Rev", "Shadowrocket", "Stash", "Clash Meta for Android", "v2rayN"],
     sources: ["品牌公开套餐资料与第三方参考测速汇总"],
-    lastVerified: "2026-12-04",
+    lastVerified: "2027-12-04",
     testStatus: "official-data",
     verificationNotes: "套餐定价与协议特性采集自参考站点公开页面；本地实际测速尚未开展。",
     unverifiedFields: ["国内三网晚高峰本地实测速度", "实时流媒体与 AI 解锁率"]
