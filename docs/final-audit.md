@@ -6,7 +6,7 @@
 - **收录品牌：** 14 家机场品牌（微风网络 Breezenet、暮光网络、飞猫云、无忧、灵猫、闪跃 FlashLeap、萤火虫 Firefly、跨界、隐形人、飞V、梯子云 LadderCloud、浪网 WaveNet、灵动云、全球云），均已按指定 1–14 顺位排序并绑定专属推荐链接（`rel="noopener noreferrer nofollow"`）
 - **内容规模：** 100 篇博客与选购指南 + 30 篇全平台实操教程 + 14 家机场档案 + 14 篇独立评测 + 7 推荐专题 + 5 排行榜 + 6 知识百科 + 横向比较 + 站内搜索 + 政策页，总计 **189 个 HTML 页面**（含 **187 个可索引页面**）
 - **视觉架构：** 极客暗夜护眼指令门户（Geek Dark Eye-Care Command Portal），深邃石板/墨黑底色搭配霓虹青/琥珀/翡翠数据高亮、分屏终端 Hero HUD、交互式首页榜单筛选矩阵、KPI 五联指标条与非对称 Bento 布局
-- **构建产物：** 纯静态 HTML + 原生 CSS（`css/style.css` 24,313 B）+ 轻量级原生 JS（无重型前端框架/构建器；全部站内链接与资源严格采用相对路径，`file://` 与公网域名均可直接运行）
+- **构建产物：** 纯静态 HTML + 原生 CSS（`css/style.css` 27,623 B）+ 轻量级原生 JS（无重型前端框架/构建器；全部站内链接与资源严格采用相对路径，`file://` 与公网域名均可直接运行）
 
 ---
 
@@ -21,7 +21,7 @@
 | Canonical 规范检查 | **PASS** | 187 个可索引页面及 `/search/` 均指向 `https://fastvpn.world/...` 正式域名 |
 | Robots Meta 检查 | **PASS** | 187 个正文页面为 `index, follow`；`search/index.html` 为 `noindex, follow`；`404.html` 为 `noindex, nofollow` |
 | 严格相对路径检查（禁止 `/` 开头） | **PASS** | `audit-seo.ts` 扫描全部 `href`/`src` 属性，0 根绝对路径，兼容本地 `file://` 双击 |
-| 失效内链与孤岛页面检查 | **PASS** | `check-links.ts` 核验 6,934 条站内相对引用，0 断链、0 目录直连、0 孤岛页面 |
+| 失效内链与孤岛页面检查 | **PASS** | `check-links.ts` 核验 8,994 条站内相对引用，0 断链、0 目录直连、0 孤岛页面 |
 | 空白/薄内容与重复文章检查 | **PASS** | `validate-content.ts` 核验 189 个 HTML 页面及 14 个品牌，0 空白页、0 重复正文、0 占位词 |
 | 未替换模板变量检查 | **PASS** | `audit-seo.ts` 扫描全站无 `{{...}}` 及非教程残留测试域名 |
 | Sitemap 规范检查 | **PASS** | `sitemap-index.xml` 与 `sitemap.xml` 仅包含 187 个可索引正式 URL，已排除 `404.html` 与 `search/` |
