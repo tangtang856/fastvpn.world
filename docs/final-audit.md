@@ -21,7 +21,7 @@
 | Canonical 规范检查 | **PASS** | 187 个可索引页面及 `/search/` 均指向 `https://fastvpn.world/...` 正式域名 |
 | Robots Meta 检查 | **PASS** | 187 个正文页面为 `index, follow`；`search/index.html` 为 `noindex, follow`；`404.html` 为 `noindex, nofollow` |
 | 严格相对路径检查（禁止 `/` 开头） | **PASS** | `audit-seo.ts` 扫描全部 `href`/`src` 属性，0 根绝对路径，兼容本地 `file://` 双击 |
-| 失效内链与孤岛页面检查 | **PASS** | `check-links.ts` 核验 8,994 条站内相对引用，0 断链、0 目录直连、0 孤岛页面 |
+| 失效内链与孤岛页面检查 | **PASS** | `check-links.ts` 核验 9,302 条站内相对引用，0 断链、0 目录直连、0 孤岛页面 |
 | 空白/薄内容与重复文章检查 | **PASS** | `validate-content.ts` 核验 189 个 HTML 页面及 14 个品牌，0 空白页、0 重复正文、0 占位词 |
 | 未替换模板变量检查 | **PASS** | `audit-seo.ts` 扫描全站无 `{{...}}` 及非教程残留测试域名 |
 | Sitemap 规范检查 | **PASS** | `sitemap-index.xml` 与 `sitemap.xml` 仅包含 187 个可索引正式 URL，已排除 `404.html` 与 `search/` |

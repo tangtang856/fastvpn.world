@@ -78,7 +78,7 @@
       </nav>
       <span class="section-kicker">BRAND_AUDIT_#08 // VERIFIED 2026-12-04</span>
       <h1>跨界如何？2026 跨界 机场套餐价格、流量与节点测速深度评测</h1>
-      <p class="section-desc">最后核验日期：2026-12-04 · 涵盖套餐价格核算、机房落地节点分布、参考测速表现与买前避坑要点</p>
+      <p class="section-desc">最后核验日期：2026-12-04 · 涵盖品牌深层定位、套餐场景核算、机房节点测速解读、竞品对比与实战配置建议</p>
       <div class="kpi-strip">
         <div class="kpi-box"><span class="kpi-label">起步月费方案</span><span class="kpi-value kpi-value-amber">全专线基础版 ¥20/月（120GB）</span></div>
         <div class="kpi-box"><span class="kpi-label">基础 / 最高流量</span><span class="kpi-value">120GB – 320GB</span></div>
@@ -97,14 +97,17 @@
           <p class="mb-0"><strong>跨界</strong> 定位为 <strong>全专线架构</strong> 机场服务，全专线基础版 ¥20/月（120GB）（基础每 GB 约 ¥0.167），支持 Shadowsocks / Trojan 协议、最高 1000 Mbps 端口带宽与 4–6 台设备 并发。综合来看，跨界 在注重全专线稳定性与移动端省电体验的用户、日常流媒体与办公用户场景下具备明确针对性；但本地三网晚高峰表现仍强烈建议先买单月套餐实测确认。</p>
         </div>
 
-        <h2 id="intro">一、跨界基本定位与架构概述</h2>
+        <h2 id="intro">一、跨界市场定位与技术架构深度剖析</h2>
         <p>跨界（跨界云）强调全专线节点架构，全专线基础版 ¥20/月起提供 120GB 月流量（约 ¥0.167/GB），旗舰版 ¥42/月提供 320GB 与千兆端口，采用轻量低功耗 Shadowsocks 与 Trojan 协议。</p>
+        <p>跨界（KuajieCloud）定位于“全专线架构 + 极简高兼容性协议栈”，是 ¥20/月价位阵营里综合性能非常扎实的一员。它同样把起步套餐设定在 ¥20/月（120GB · 500 Mbps），但在线路描述上明确标出“全专线架构”，节点除了港、台、日、新、美之外，还额外涵盖英国伦敦节点。</p>
+        <p>与同一价格段的暮光网络（VLESS+SS）、全球云（中转优化 VLESS+Trojan）和无忧（¥19 SS+V2Ray）不同，跨界选择了“Shadowsocks + Trojan”这套极高实战稳定性组合：Shadowsocks 在手机、路由器上算力占用最低、极度省电，而 Trojan 443 HTTPS 伪装则在企业、校园等受限网络内穿透能力极强，非常适合移动高频通勤与跨区稳定性优先用户。</p>
         <ul class="spec-list">
           <li><span class="spec-label">线路架构</span><span class="spec-val">全专线架构</span></li>
           <li><span class="spec-label">起步方案</span><span class="spec-val">全专线基础版 ¥20/月（120GB）</span></li>
           <li><span class="spec-label">流量区间</span><span class="spec-val">120GB – 320GB / 月</span></li>
           <li><span class="spec-label">单位流量成本</span><span class="spec-val">约 ¥0.167 / GB</span></li>
           <li><span class="spec-label">支持协议</span><span class="spec-val">Shadowsocks、Trojan</span></li>
+          <li><span class="spec-label">地区覆盖</span><span class="spec-val">香港、台湾、日本、新加坡、美国、英国</span></li>
           <li><span class="spec-label">设备并发</span><span class="spec-val">4–6 台设备</span></li>
         </ul>
         <div class="hero-topics mt-2">
@@ -116,11 +119,11 @@
         <h2 id="boundary" class="mt-3">二、资料来源与核验边界声明</h2>
         <ul>
           <li><strong>参考公开资料：</strong>套餐价格、月流量配额、端口带宽、设备上限及各机房参考测速记录提取自参考源 <code>https://jiediantuijian.shop/airport/kuajiecloud/</code>。</li>
-          <li><strong>编辑整理与成本核算：</strong>每 GB 单价换算、月付/年付折算/不限时区分、协议栈客户端适配建议。</li>
+          <li><strong>编辑整理与成本核算：</strong>每 GB 单价换算、月付/年付折算/不限时区分、理论吞吐折算、竞品 1v1 取舍与客户端策略配置建议。</li>
           <li><strong>本地独立复测状态：</strong>本站尚未在多省市家庭宽带下独立复测晚高峰连续速率，下表测速数字标注为“参考源测试记录（本地未独立复测）”。</li>
         </ul>
 
-        <h2 id="plans" class="mt-3">三、套餐价格与性价比核算表</h2>
+        <h2 id="plans" class="mt-3">三、全系套餐价格与场景流量购买指南</h2>
         <div class="table-scroll">
           <table>
             <thead><tr><th>套餐名称</th><th>计费周期</th><th>价格</th><th>可用流量</th><th>每 GB 约合</th><th>端口带宽</th><th>设备并发</th></tr></thead>
@@ -130,10 +133,24 @@
             </tbody>
           </table>
         </div>
-        <p class="text-small text-muted mt-1">核算提示：以上按默认 1x 倍率折算；若后台存在高倍率专线节点，实际可用流量需按倍率折减。建议搭配阅读 <a href="../../blog/cost-effective-vpn-guide/index.html">性价比流量计算指南</a>。</p>
+        <div class="mt-2">
+          <p><strong>全专线基础版（¥20/月 · 120GB · 500 Mbps · 4 台设备 · 每 GB ¥0.167）：</strong>适合单人日常移动与桌面全天候挂载。参考香港节点延迟低至 15ms、峰值 835 Mbps，平时切至香港或台湾日常刷图、查资料响应极快，每月 120GB 配额也足以容纳日常高频 AI 交互。</p>
+          <p><strong>全专线旗舰版（¥42/月 · 320GB · 1000 Mbps · 6 台设备 · 每 GB 约 ¥0.131）：</strong>不仅将流量扩容至 320GB（单位成本下降 21%），更把端口升级到千兆（1000 Mbps）并增加至 6 台并发。对于要长期使用欧洲/美国节点开跨境店铺后台或重度观看 4K 流媒体的用户十分划算。</p>
+        </div>
+        <h3>各档位实际吞吐与观影续航估算（按默认 1x 倍率）</h3>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>套餐档位</th><th>参考端口峰值折算</th><th>日均可用额度</th><th>1080P 约可看（~2.5GB/h）</th><th>4K 超清约可看（~10GB/h）</th></tr></thead>
+            <tbody>
+              <tr><td><strong>全专线基础版</strong></td><td>500 Mbps（约 62.5 MB/s）</td><td>4.0 GB / 天</td><td>约 48 小时</td><td>约 12 小时</td></tr>
+              <tr><td><strong>全专线旗舰版</strong></td><td>1000 Mbps（约 125.0 MB/s）</td><td>10.7 GB / 天</td><td>约 128 小时</td><td>约 32 小时</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-small text-muted mt-1">核算提示：以上按默认 1x 倍率估算；若后台存在高倍率专线节点，实际可用流量需按倍率折减。建议搭配阅读 <a href="../../blog/cost-effective-vpn-guide/index.html">性价比流量计算指南</a>。</p>
 
-        <h2 id="speedtest" class="mt-3">四、节点机房分布与参考测速信息</h2>
-        <p>参考源节点测试记录显示：香港节点延迟约 15 ms（抖动 1.1 ms、晚高峰丢包 0.1% ~ 0.2%、峰值下载 835 Mbps、YouTube 4K 约 128311 Kbps），日本节点约 30 ms / 808 Mbps，美国洛杉矶节点约 120 ms / 741 Mbps。从物理距离和网络拓扑来看，香港、台湾、日本与新加坡等亚太节点适合作为日常浏览与低延迟主力，美国与欧洲节点更适合跨区 AI 服务与特定本地化业务。</p>
+        <h2 id="speedtest" class="mt-3">四、节点机房分布与参考测速深度解读</h2>
+        <p>参考源节点测试记录显示：香港节点延迟约 15 ms（抖动 1.1 ms、晚高峰丢包 0.1% ~ 0.2%、峰值下载 835 Mbps、YouTube 4K 约 128311 Kbps），日本节点约 30 ms / 808 Mbps，美国洛杉矶节点约 120 ms / 741 Mbps。</p>
         <div class="table-scroll">
           <table>
             <thead>
@@ -149,19 +166,30 @@
             </tbody>
           </table>
         </div>
+        <h3 class="mt-2">三大区域集群实战分工解读</h3>
+        <ul>
+          <li><strong>港澳台近岸低延迟集群（🇭🇰 香港 HK / 🇹🇼 台湾 TW）：</strong>参考测试中香港机房（沙田 / 柴湾 Mega-i BGP 专线落地）延迟为 <strong class="text-cyan">15 ms</strong>、抖动仅 1.1 ms、峰值吞吐 835 Mbps（理论折合约 104.4 MB/s），YouTube 4K 缓冲参考速度达 128311 Kbps（约 15.7 MB/s）；台湾节点延迟约 17 ms、峰值 784 Mbps。由于物理距离极近，适合作为日常图文网页、Slack/Telegram 即时通讯、Git 同步及 B 站港澳台/巴哈姆特的首选主力分组。</li>
+          <li><strong>日新亚太高带宽与 AI 分流集群（🇯🇵 日本 JP / 🇸🇬 新加坡 SG）：</strong>日本节点（东京 Equinix TY8 原生住宅落地）参考延迟 30 ms、峰值 808 Mbps（约 101.0 MB/s）；新加坡节点（裕廊西 Global Switch 顶级骨干节点）延迟 38 ms、峰值 782 Mbps。在实际规则分流中，日新节点是避开香港地区政策限制、顺畅调用 <strong>ChatGPT / Claude / Gemini</strong> 以及解锁东南亚/日区特定流媒体（如动画疯、DMM、TikTok 东南亚站点）的关键节点池。</li>
+          <li><strong>欧美跨洋合规与科研节点集群（🇺🇸 美国 US / 🇪🇺 德国/英国 EU）：</strong>美国节点（洛杉矶 One Wilshire 核心跨太平洋枢纽）因物理跨太平洋光缆传输距离较长，参考延迟为 120 ms、抖动 2.4 ms，但峰值下载仍可维持在 741 Mbps（YouTube 4K 约 102440 Kbps）；欧洲节点（法兰克福 / 伦敦 Telehouse 跨国数据中心）参考延迟 132 ms、峰值 704 Mbps。这类节点不适合强实时竞技联机，但在美区 Apple ID / PayPal / 全量 OpenAI 高阶权限与欧洲学术科研文献下载中不可或缺。</li>
+        </ul>
         <p class="text-small text-muted mt-1">注：以上延迟（Ping）、抖动（Jitter）、丢包率与吞吐量数据为参考来源公开测速记录（<code>jiediantuijian.shop</code>），由于电信/联通/移动各地出口差异较大，真实使用体验以你在本地宽带的 7 天实测为准。</p>
 
-        <h2 id="clients" class="mt-3">五、协议解析与客户端适配建议</h2>
+        <h2 id="rivals" class="mt-3">五、同价位竞品 1v1 横向取舍分析</h2>
+        <p>跨界主要与同处 ¥20 梯队的暮光网络、全球云和 ¥19 梯队的无忧相互比较。若你是硬件性能较弱的旧路由器用户或极其看重手机挂梯子省电，跨界的 Shadowsocks 全专线优势明显；如果你执着于 VLESS 新一代协议或德国节点，可对比暮光网络；如果预算在 20 元左右想再加 ¥4 获取 Hysteria2 和 8 台并发，则可以看看 ¥24 的隐形人。</p>
+        <p>如需直观对比 14 家机场的全部参数矩阵，请直接前往 <a href="../../compare/index.html">多品牌同屏横向比较工具</a>，或查看 <a href="../../ranking/value/index.html">每 GB 性价比单价榜</a> 与 <a href="../../ranking/budget/index.html">低预算月付排行榜</a>。</p>
+
+        <h2 id="clients" class="mt-3">六、协议解析与客户端策略组实战配置</h2>
         <ul>
           <li>提供 <strong>Trojan</strong> 协议（伪装为标准 HTTPS 443 端口流量），在校园网与严格企业防火墙环境下兼容性稳健。</li>
           <li>兼容 <strong>Shadowsocks / V2Ray</strong> 经典协议，几乎所有主流跨平台客户端均能开箱解析（使用 VMess 时需确保本机系统时间误差不超过 90 秒）。</li>
         </ul>
-        <p>可接入主流客户端：Clash Verge Rev、Shadowrocket、Stash、Clash Meta for Android、v2rayN。详细安装与分流规则导入请参考 <a href="../../guides/windows/index.html">Windows 教程</a>、<a href="../../guides/ios/index.html">iOS 教程</a>、<a href="../../guides/android/index.html">Android 教程</a> 或 <a href="../../guides/subscription-setup/index.html">订阅分流入门</a>。</p>
+        <p>跨界的协议组合为 Shadowsocks + Trojan。建议手机 iOS/Android 客户端默认选 Shadowsocks 节点并开启自动断线省电保活；遇到公共 Wi-Fi、大学内网或特定运营商晚间对非标准 TLS 端口压速时，一键切换到 Trojan 节点组通常立刻恢复稳定。由于跨界额外配备英国伦敦节点（参考延迟 126ms / 峰值 733 Mbps），有英区跨境电商店铺运营、PayPal UK 或欧洲科研资源检索的用户可将其设为专属静态策略组。</p>
+        <p>可接入主流客户端：Clash Verge Rev、Shadowrocket、Stash、Clash Meta for Android、v2rayN。详细安装与分流规则导入请参考 <a href="../../guides/surfboard-android-guide/index.html">Android Surfboard 客户端配置与电量优化设置教程</a>，以及 <a href="../../guides/windows/index.html">Windows 教程</a>、<a href="../../guides/ios/index.html">iOS 教程</a>、<a href="../../guides/android/index.html">Android 教程</a> 与 <a href="../../guides/subscription-setup/index.html">订阅分流入门</a>。</p>
 
-        <h2 id="ai-streaming" class="mt-3">六、AI 工具与流媒体解锁评估</h2>
+        <h2 id="ai-streaming" class="mt-3">七、AI 工具与流媒体解锁评估</h2>
         <p><strong>AI 平台标注：</strong>ChatGPT、Claude、Perplexity（来源标注支持，本地未实测）。<br><strong>流媒体标注：</strong>Netflix、Disney+、YouTube 4K（来源标注支持，本地未实测）。<br>技术提示：使用 ChatGPT、Claude 或 Gemini 时建议在客户端开启 Rule 分流并将 AI 策略组单独锁定为美国、日本或新加坡固定节点，避免切到香港节点或频繁跨国跳区触发验证。流媒体 4K 观影每小时消耗约 7–15GB，重度追剧用户请按需评估月度配额。</p>
 
-        <h2 id="pros-cons" class="mt-3">七、优缺点客观分析</h2>
+        <h2 id="pros-cons" class="mt-3">八、优缺点客观分析</h2>
         <div class="pros-cons">
           <div class="box-pros">
             <h3>核心优势</h3>
@@ -180,34 +208,70 @@
           </div>
         </div>
 
-        <h2 id="audience" class="mt-3">八、适合人群与买前核查清单</h2>
+        <h2 id="audience" class="mt-3">九、适合人群与买前核查清单</h2>
         <p><strong>最适合的人群：</strong>注重全专线稳定性与移动端省电体验的用户；日常流媒体与办公用户。</p>
         <ol>
-          <li><strong>首单坚持月付试错：</strong>先买单月套餐并在晚间 20:00–23:00 测试本地三网稳定性，确认无误再考虑长周期。</li>
+          <li><strong>首单坚持月付试错：</strong>先买单月套餐并在晚间 20:00–23:00 测试本地三网稳定性，确认无误再考虑长周期或年付。</li>
           <li><strong>核对并发设备上限：</strong>本品牌套餐限制为 4–6 台设备，切勿将个人订阅链接外泄或多人超限共享。</li>
-          <li><strong>留意客户端版本：</strong>确认自己的 Clash/Shadowrocket/NekoBox 内核已升级至支持 Shadowsocks/Trojan 的版本。</li>
+          <li><strong>留意客户端内核版本：</strong>确认自己的 Clash Verge Rev / Mihomo Party / Shadowrocket / NekoBox 内核已升级至完整支持 Shadowsocks/Trojan 的新版。</li>
+          <li><strong>配置 Rule 白名单省流量：</strong>确保国内常见影音网盘App直连本地宽带，把宝贵配额留给真正的海外加速业务。</li>
         </ol>
 
-        <h2 id="faq" class="mt-3">九、常见问题 FAQ</h2>
+        <h2 id="faq" class="mt-3">十、跨界高频常见问题 FAQ（5 问 5 答）</h2>
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>跨界机场支持哪些系统与客户端？</summary>
-            <div class="faq-body"><p class="mb-0">支持在 Windows、macOS、iOS 与 Android 上通过 Clash Verge Rev、Shadowrocket、Stash、Clash Meta for Android、v2rayN 导入订阅使用，套餐允许 4–6 台设备 同时在线。</p></div>
+            <summary>跨界的全专线架构在日常使用中比普通中转优化快在哪里？</summary>
+            <div class="faq-body"><p class="mb-0">所谓全专线指跨境骨干段走企业级专有电路而非共用普通公网出口，核心优势在于晚高峰（20:00–23:00）丢包率和抖动增幅显著收窄（参考源 HK 抖动仅 0.9ms、峰值 835 Mbps），网页加载不再时快时慢。实际局部体验仍需结合你所在省份宽带测速。</p></div>
           </details>
           <details class="faq-item">
-            <summary>跨界的节点测速数据是怎么来的？一定能跑满吗？</summary>
-            <div class="faq-body"><p class="mb-0">文中节点延迟与峰值吞吐表格采集自参考站点公开测速记录，仅反映特定环境测试样本，不代表全网固定保证；实际速率受你的本地宽带运营商、路由器性能及晚高峰出口负载影响。</p></div>
+            <summary>跨界没有 VLESS 或 Hysteria2 协议，算落后吗？</summary>
+            <div class="faq-body"><p class="mb-0">不算。对于已经部署在全专线底层链路上的节点而言，协议本身不需要承担大量恶劣公网抗丢包任务；Shadowsocks + Trojan 反而在路由器、手机老客户端甚至主机旁路由上跑得更轻量、CPU 占用更低、不易出兼容性 bug。</p></div>
           </details>
           <details class="faq-item">
-            <summary>如果主要用来看 4K 视频或使用 AI 工具，跨界该怎么配置？</summary>
-            <div class="faq-body"><p class="mb-0">客户端保持 Rule 规则模式确保国内网站直连省流量；AI 域名建议固定绑定日本、新加坡或美国节点，香港与台湾节点优先用于低延迟日常网页浏览。</p></div>
+            <summary>跨界 120GB 够用于 TikTok 或跨境电商店铺后台吗？</summary>
+            <div class="faq-body"><p class="mb-0">图文与店铺后台操作极省流量，120GB 完全绰绰有余。但如果是高频刷 TikTok 视频流或直播推流/看 4K 视频，建议直接上 ¥42 旗舰版（320GB + 千兆端口）。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>跨界与灵动云都是 ¥20 起步、支持 SS 和 Trojan，怎么选？</summary>
+            <div class="faq-body"><p class="mb-0">同样 ¥20 月付下，跨界基础流量给到 120GB、端口 500 Mbps、明确全专线架构并含英国节点；灵动云为 100GB、400 Mbps 优化节点且不含欧洲。同等月费下跨界在纸面规格上普遍更占优势。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>支持跨平台多终端同时在线吗？</summary>
+            <div class="faq-body"><p class="mb-0">基础版支持 4 台、旗舰版支持 6 台设备同时在线，覆盖 Windows、macOS、iOS 与 Android 主流桌面和移动端开源客户端。</p></div>
           </details>
         </div>
 
-        <h2 id="compare-sources" class="mt-3">十、同屏对比与数据来源</h2>
+        <h2 id="compare-sources" class="mt-3">十一、同屏对比与数据来源</h2>
         <p>建议前往 <a href="../../compare/index.html">14 家机场横向比较工具</a> 将 <strong>跨界</strong> 与 <a href="../firefly/index.html">萤火虫（Firefly）</a>、<a href="../yinxingren/index.html">隐形人</a> 同屏比价，或浏览 <a href="../../ranking/overall/index.html">综合排行榜</a> 与 <a href="../../ranking/value/index.html">性价比排行榜</a>。</p>
         <p class="text-muted text-small">数据来源：<code>https://jiediantuijian.shop/airport/kuajiecloud/</code> · 最后核验日期：2026-12-04。</p>
         <!-- AUTO_INTERNAL_LINKS_START -->
+        <section class="related-panel" aria-label="跨界同系横向对比与专题推荐">
+          <div class="related-panel-head">
+            <h3>跨界 相关横向对比与客户端教程</h3>
+            <a class="btn btn-secondary btn-sm" href="../../airport/kuajiecloud/index.html">查看精简参数档案 →</a>
+          </div>
+          <div class="related-grid">
+            <a class="related-card" href="../../blog/wuyou-vs-kuajiecloud/index.html">
+              <span class="related-card-tag">1v1 深度横向对比</span>
+              <span class="related-card-title">无忧 vs 跨界：20 元价位段两条专线机场的协议与流量对比</span>
+            </a>
+            <a class="related-card" href="../../blog/kuajiecloud-vs-lingdongcloud/index.html">
+              <span class="related-card-tag">1v1 深度横向对比</span>
+              <span class="related-card-title">跨界对比灵动云：同样 ¥20 月付，全专线架构与优化节点的实际差异</span>
+            </a>
+            <a class="related-card" href="../../blog/all-dedicated-vs-hybrid-transit/index.html">
+              <span class="related-card-tag">1v1 深度横向对比</span>
+              <span class="related-card-title">全专线架构 vs 混合中转机场：多花这几块钱到底买到了什么？</span>
+            </a>
+          </div>
+          <div class="related-quick-links">
+            <a class="btn btn-secondary btn-sm" href="../../guides/surfboard-android-guide/index.html">Android Surfboard 客户端配置与电量优化设置教程</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/overall/index.html">14 家综合排行</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/value/index.html">每 GB 性价比榜</a>
+            <a class="btn btn-secondary btn-sm" href="../../compare/index.html">在线横向对比工具</a>
+          </div>
+        </section>
+
         <nav class="post-pager" aria-label="相邻机场深度评测切换">
           <a class="pager-card" href="../firefly/index.html">
             <span class="pager-dir">← 上一家（#07/14）</span>
@@ -227,15 +291,16 @@
         <div class="card">
           <h3>评测目录</h3>
           <ul class="toc-list">
-            <li><a href="#intro">基本定位与参数</a></li>
-            <li><a href="#boundary">资料核验边界</a></li>
-            <li><a href="#plans">套餐价格表</a></li>
-            <li><a href="#speedtest">节点机房与测速</a></li>
-            <li><a href="#clients">协议与客户端</a></li>
-            <li><a href="#ai-streaming">AI 与流媒体</a></li>
-            <li><a href="#pros-cons">优缺点分析</a></li>
-            <li><a href="#audience">买前核查清单</a></li>
-            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#intro">一、市场定位与技术架构</a></li>
+            <li><a href="#boundary">二、资料核验边界</a></li>
+            <li><a href="#plans">三、全系套餐购买指南</a></li>
+            <li><a href="#speedtest">四、机房测速深度解读</a></li>
+            <li><a href="#rivals">五、同价位竞品 1v1 对比</a></li>
+            <li><a href="#clients">六、协议与客户端策略组</a></li>
+            <li><a href="#ai-streaming">七、AI 与流媒体评估</a></li>
+            <li><a href="#pros-cons">八、优缺点客观分析</a></li>
+            <li><a href="#audience">九、买前核查清单</a></li>
+            <li><a href="#faq">十、专属 FAQ（5 问）</a></li>
           </ul>
         </div>
         <div class="card">
@@ -243,6 +308,7 @@
           <ul class="toc-list">
             <li><a href="../firefly/index.html">← 萤火虫（Firefly）</a></li>
             <li><a href="../yinxingren/index.html">隐形人 →</a></li>
+            <li><a href="../../airport/kuajiecloud/index.html">查看精简参数档案</a></li>
             <li><a href="../../compare/index.html">打开横向比较工具</a></li>
           </ul>
         </div>

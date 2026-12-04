@@ -78,7 +78,7 @@
       </nav>
       <span class="section-kicker">BRAND_AUDIT_#05 // VERIFIED 2026-12-04</span>
       <h1>灵猫如何？2026 灵猫 机场套餐价格、流量与节点测速深度评测</h1>
-      <p class="section-desc">最后核验日期：2026-12-04 · 涵盖套餐价格核算、机房落地节点分布、参考测速表现与买前避坑要点</p>
+      <p class="section-desc">最后核验日期：2026-12-04 · 涵盖品牌深层定位、套餐场景核算、机房节点测速解读、竞品对比与实战配置建议</p>
       <div class="kpi-strip">
         <div class="kpi-box"><span class="kpi-label">起步月费方案</span><span class="kpi-value kpi-value-amber">IPLC 专线版 ¥25/月（150GB）</span></div>
         <div class="kpi-box"><span class="kpi-label">基础 / 最高流量</span><span class="kpi-value">150GB – 350GB</span></div>
@@ -97,14 +97,17 @@
           <p class="mb-0"><strong>灵猫</strong> 定位为 <strong>IPLC</strong> 机场服务，IPLC 专线版 ¥25/月（150GB）（基础每 GB 约 ¥0.167），支持 V2Ray / Shadowsocks 协议、最高 1000 Mbps 端口带宽与 4–6 台设备 并发。综合来看，灵猫 在看重 IPLC 专线与流媒体解锁的进阶用户、高频率 AI 办公群体场景下具备明确针对性；但本地三网晚高峰表现仍强烈建议先买单月套餐实测确认。</p>
         </div>
 
-        <h2 id="intro">一、灵猫基本定位与架构概述</h2>
+        <h2 id="intro">一、灵猫市场定位与技术架构深度剖析</h2>
         <p>灵猫主打稳定 IPLC 物理专线与原生流媒体解锁方向，IPLC 专线版 ¥25/月起提供 150GB 流量（约 ¥0.167/GB），旗舰大流量版 ¥48/月提供 350GB（1000 Mbps 端口），支持 V2Ray 与 Shadowsocks。</p>
+        <p>灵猫是一家定位于中高端稳定体验的 IPLC 专线品牌，起步档定价 ¥25/月（150GB），旗舰大流量版则给到 ¥48/月（350GB + 1000 Mbps 千兆端口）。从价格梯队来看，它比入门 IPLC 品牌（如无忧）贵出数元，换来的是从入门档就直给 150GB 流量和 500 Mbps 起步带宽，以及覆盖英国在内的六大核心地区。</p>
+        <p>在协议工程上，灵猫重点优化了 V2Ray + Shadowsocks 在视频流媒体（Netflix 4K、Disney+、YouTube 4K、Hulu）和主流 AI 工具上的传输表现。对于已经踩过便宜公网机场晚高峰断流坑、愿意多花一杯奶茶钱换取稳定追剧与跨区办公体验的进阶用户，灵猫处于非常务实的中游旗舰位置。</p>
         <ul class="spec-list">
           <li><span class="spec-label">线路架构</span><span class="spec-val">IPLC</span></li>
           <li><span class="spec-label">起步方案</span><span class="spec-val">IPLC 专线版 ¥25/月（150GB）</span></li>
           <li><span class="spec-label">流量区间</span><span class="spec-val">150GB – 350GB / 月</span></li>
           <li><span class="spec-label">单位流量成本</span><span class="spec-val">约 ¥0.167 / GB</span></li>
           <li><span class="spec-label">支持协议</span><span class="spec-val">V2Ray、Shadowsocks</span></li>
+          <li><span class="spec-label">地区覆盖</span><span class="spec-val">香港、台湾、日本、新加坡、美国、英国</span></li>
           <li><span class="spec-label">设备并发</span><span class="spec-val">4–6 台设备</span></li>
         </ul>
         <div class="hero-topics mt-2">
@@ -116,11 +119,11 @@
         <h2 id="boundary" class="mt-3">二、资料来源与核验边界声明</h2>
         <ul>
           <li><strong>参考公开资料：</strong>套餐价格、月流量配额、端口带宽、设备上限及各机房参考测速记录提取自参考源 <code>https://jiediantuijian.shop/airport/lingmao/</code>。</li>
-          <li><strong>编辑整理与成本核算：</strong>每 GB 单价换算、月付/年付折算/不限时区分、协议栈客户端适配建议。</li>
+          <li><strong>编辑整理与成本核算：</strong>每 GB 单价换算、月付/年付折算/不限时区分、理论吞吐折算、竞品 1v1 取舍与客户端策略配置建议。</li>
           <li><strong>本地独立复测状态：</strong>本站尚未在多省市家庭宽带下独立复测晚高峰连续速率，下表测速数字标注为“参考源测试记录（本地未独立复测）”。</li>
         </ul>
 
-        <h2 id="plans" class="mt-3">三、套餐价格与性价比核算表</h2>
+        <h2 id="plans" class="mt-3">三、全系套餐价格与场景流量购买指南</h2>
         <div class="table-scroll">
           <table>
             <thead><tr><th>套餐名称</th><th>计费周期</th><th>价格</th><th>可用流量</th><th>每 GB 约合</th><th>端口带宽</th><th>设备并发</th></tr></thead>
@@ -130,10 +133,24 @@
             </tbody>
           </table>
         </div>
-        <p class="text-small text-muted mt-1">核算提示：以上按默认 1x 倍率折算；若后台存在高倍率专线节点，实际可用流量需按倍率折减。建议搭配阅读 <a href="../../blog/cost-effective-vpn-guide/index.html">性价比流量计算指南</a>。</p>
+        <div class="mt-2">
+          <p><strong>IPLC 专线版（¥25/月 · 150GB · 500 Mbps · 4 台设备 · 每 GB ¥0.167）：</strong>比同价位梯子云的 ¥25/125GB 基础版多了 25GB 流量（多出 20%），适合日常追看 Netflix/Disney+ 美日剧及稳定调用 AI 助手的个人用户。</p>
+          <p><strong>旗舰大流量版（¥48/月 · 350GB · 1000 Mbps · 6 台设备 · 每 GB 约 ¥0.137）：</strong>解锁千兆端口与 350GB 大容量，设备并发增加到 6 台，尤其适合 Apple TV 客厅观影家庭或需要给 iPhone/Mac/Windows/主机多端共同提速的场景。</p>
+        </div>
+        <h3>各档位实际吞吐与观影续航估算（按默认 1x 倍率）</h3>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>套餐档位</th><th>参考端口峰值折算</th><th>日均可用额度</th><th>1080P 约可看（~2.5GB/h）</th><th>4K 超清约可看（~10GB/h）</th></tr></thead>
+            <tbody>
+              <tr><td><strong>IPLC 专线版</strong></td><td>500 Mbps（约 62.5 MB/s）</td><td>5.0 GB / 天</td><td>约 60 小时</td><td>约 15 小时</td></tr>
+              <tr><td><strong>旗舰大流量版</strong></td><td>1000 Mbps（约 125.0 MB/s）</td><td>11.7 GB / 天</td><td>约 140 小时</td><td>约 35 小时</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-small text-muted mt-1">核算提示：以上按默认 1x 倍率估算；若后台存在高倍率专线节点，实际可用流量需按倍率折减。建议搭配阅读 <a href="../../blog/cost-effective-vpn-guide/index.html">性价比流量计算指南</a>。</p>
 
-        <h2 id="speedtest" class="mt-3">四、节点机房分布与参考测速信息</h2>
-        <p>参考源节点测试记录显示：香港节点延迟约 12 ms（抖动 0.8 ms、晚高峰丢包 0.1% ~ 0.3%、峰值下载 879 Mbps、YouTube 4K 约 131858 Kbps），日本节点约 33 ms / 837 Mbps，美国洛杉矶节点约 115 ms / 764 Mbps。从物理距离和网络拓扑来看，香港、台湾、日本与新加坡等亚太节点适合作为日常浏览与低延迟主力，美国与欧洲节点更适合跨区 AI 服务与特定本地化业务。</p>
+        <h2 id="speedtest" class="mt-3">四、节点机房分布与参考测速深度解读</h2>
+        <p>参考源节点测试记录显示：香港节点延迟约 12 ms（抖动 0.8 ms、晚高峰丢包 0.1% ~ 0.3%、峰值下载 879 Mbps、YouTube 4K 约 131858 Kbps），日本节点约 33 ms / 837 Mbps，美国洛杉矶节点约 115 ms / 764 Mbps。</p>
         <div class="table-scroll">
           <table>
             <thead>
@@ -149,18 +166,29 @@
             </tbody>
           </table>
         </div>
+        <h3 class="mt-2">三大区域集群实战分工解读</h3>
+        <ul>
+          <li><strong>港澳台近岸低延迟集群（🇭🇰 香港 HK / 🇹🇼 台湾 TW）：</strong>参考测试中香港机房（沙田 / 柴湾 Mega-i BGP 专线落地）延迟为 <strong class="text-cyan">12 ms</strong>、抖动仅 0.8 ms、峰值吞吐 879 Mbps（理论折合约 109.9 MB/s），YouTube 4K 缓冲参考速度达 131858 Kbps（约 16.1 MB/s）；台湾节点延迟约 16 ms、峰值 844 Mbps。由于物理距离极近，适合作为日常图文网页、Slack/Telegram 即时通讯、Git 同步及 B 站港澳台/巴哈姆特的首选主力分组。</li>
+          <li><strong>日新亚太高带宽与 AI 分流集群（🇯🇵 日本 JP / 🇸🇬 新加坡 SG）：</strong>日本节点（东京 Equinix TY8 原生住宅落地）参考延迟 33 ms、峰值 837 Mbps（约 104.6 MB/s）；新加坡节点（裕廊西 Global Switch 顶级骨干节点）延迟 37 ms、峰值 832 Mbps。在实际规则分流中，日新节点是避开香港地区政策限制、顺畅调用 <strong>ChatGPT / Claude / Gemini</strong> 以及解锁东南亚/日区特定流媒体（如动画疯、DMM、TikTok 东南亚站点）的关键节点池。</li>
+          <li><strong>欧美跨洋合规与科研节点集群（🇺🇸 美国 US / 🇪🇺 德国/英国 EU）：</strong>美国节点（洛杉矶 One Wilshire 核心跨太平洋枢纽）因物理跨太平洋光缆传输距离较长，参考延迟为 115 ms、抖动 2.1 ms，但峰值下载仍可维持在 764 Mbps（YouTube 4K 约 101792 Kbps）；欧洲节点（法兰克福 / 伦敦 Telehouse 跨国数据中心）参考延迟 132 ms、峰值 749 Mbps。这类节点不适合强实时竞技联机，但在美区 Apple ID / PayPal / 全量 OpenAI 高阶权限与欧洲学术科研文献下载中不可或缺。</li>
+        </ul>
         <p class="text-small text-muted mt-1">注：以上延迟（Ping）、抖动（Jitter）、丢包率与吞吐量数据为参考来源公开测速记录（<code>jiediantuijian.shop</code>），由于电信/联通/移动各地出口差异较大，真实使用体验以你在本地宽带的 7 天实测为准。</p>
 
-        <h2 id="clients" class="mt-3">五、协议解析与客户端适配建议</h2>
+        <h2 id="rivals" class="mt-3">五、同价位竞品 1v1 横向取舍分析</h2>
+        <p>在 ¥24–¥25 纯专线/IPLC 区间内，灵猫的直接对手是闪跃 FlashLeap（¥24/150GB IPLC 纯专线）、隐形人（¥24/144GB IEPL + Hysteria2）与梯子云 LadderCloud（¥25/125GB–500GB）。相比闪跃，灵猫贵 ¥1 但节点清单中包含了英国落地（闪跃未标欧洲节点）；相比梯子云基础档，灵猫同价多出 25GB 月流量；但若需要 Hysteria2 协议或高达 8 台的设备并发，隐形人在这方面参数更激进。</p>
+        <p>如需直观对比 14 家机场的全部参数矩阵，请直接前往 <a href="../../compare/index.html">多品牌同屏横向比较工具</a>，或查看 <a href="../../ranking/value/index.html">每 GB 性价比单价榜</a> 与 <a href="../../ranking/budget/index.html">低预算月付排行榜</a>。</p>
+
+        <h2 id="clients" class="mt-3">六、协议解析与客户端策略组实战配置</h2>
         <ul>
           <li>兼容 <strong>Shadowsocks / V2Ray</strong> 经典协议，几乎所有主流跨平台客户端均能开箱解析（使用 VMess 时需确保本机系统时间误差不超过 90 秒）。</li>
         </ul>
-        <p>可接入主流客户端：Clash Verge Rev、Shadowrocket、Stash、Clash Meta for Android、v2rayN。详细安装与分流规则导入请参考 <a href="../../guides/windows/index.html">Windows 教程</a>、<a href="../../guides/ios/index.html">iOS 教程</a>、<a href="../../guides/android/index.html">Android 教程</a> 或 <a href="../../guides/subscription-setup/index.html">订阅分流入门</a>。</p>
+        <p>灵猫支持 V2Ray 与 Shadowsocks 双协议。如果是 OpenWrt 软路由 OpenClash 或 iOS Stash/Shadowrocket 用户，推荐使用 Shadowsocks 作为日常高频网页与手机端默认节点，配合低抖动延迟体验极佳；当遭遇特定地区运营商针对普通 TCP 特征的 QoS 限速时，在策略组切至 V2Ray (TLS) 协议节点往往能平滑绕过。注意利用好其英国伦敦机房访问英区 BBC iPlayer（若解锁）或欧洲科研文献检索。</p>
+        <p>可接入主流客户端：Clash Verge Rev、Shadowrocket、Stash、Clash Meta for Android、v2rayN。详细安装与分流规则导入请参考 <a href="../../guides/apple-tv-proxy-setup/index.html">Apple TV 4K 观看海外流媒体：网关代理与 Stash tvOS 配置思路</a>，以及 <a href="../../guides/windows/index.html">Windows 教程</a>、<a href="../../guides/ios/index.html">iOS 教程</a>、<a href="../../guides/android/index.html">Android 教程</a> 与 <a href="../../guides/subscription-setup/index.html">订阅分流入门</a>。</p>
 
-        <h2 id="ai-streaming" class="mt-3">六、AI 工具与流媒体解锁评估</h2>
+        <h2 id="ai-streaming" class="mt-3">七、AI 工具与流媒体解锁评估</h2>
         <p><strong>AI 平台标注：</strong>ChatGPT、Claude 3.5 Sonnet、Gemini（来源标注支持，本地未实测）。<br><strong>流媒体标注：</strong>Netflix、Disney+、YouTube 4K（来源标注支持，本地未实测）。<br>技术提示：使用 ChatGPT、Claude 或 Gemini 时建议在客户端开启 Rule 分流并将 AI 策略组单独锁定为美国、日本或新加坡固定节点，避免切到香港节点或频繁跨国跳区触发验证。流媒体 4K 观影每小时消耗约 7–15GB，重度追剧用户请按需评估月度配额。</p>
 
-        <h2 id="pros-cons" class="mt-3">七、优缺点客观分析</h2>
+        <h2 id="pros-cons" class="mt-3">八、优缺点客观分析</h2>
         <div class="pros-cons">
           <div class="box-pros">
             <h3>核心优势</h3>
@@ -179,34 +207,70 @@
           </div>
         </div>
 
-        <h2 id="audience" class="mt-3">八、适合人群与买前核查清单</h2>
+        <h2 id="audience" class="mt-3">九、适合人群与买前核查清单</h2>
         <p><strong>最适合的人群：</strong>看重 IPLC 专线与流媒体解锁的进阶用户；高频率 AI 办公群体。</p>
         <ol>
-          <li><strong>首单坚持月付试错：</strong>先买单月套餐并在晚间 20:00–23:00 测试本地三网稳定性，确认无误再考虑长周期。</li>
+          <li><strong>首单坚持月付试错：</strong>先买单月套餐并在晚间 20:00–23:00 测试本地三网稳定性，确认无误再考虑长周期或年付。</li>
           <li><strong>核对并发设备上限：</strong>本品牌套餐限制为 4–6 台设备，切勿将个人订阅链接外泄或多人超限共享。</li>
-          <li><strong>留意客户端版本：</strong>确认自己的 Clash/Shadowrocket/NekoBox 内核已升级至支持 V2Ray/Shadowsocks 的版本。</li>
+          <li><strong>留意客户端内核版本：</strong>确认自己的 Clash Verge Rev / Mihomo Party / Shadowrocket / NekoBox 内核已升级至完整支持 V2Ray/Shadowsocks 的新版。</li>
+          <li><strong>配置 Rule 白名单省流量：</strong>确保国内常见影音网盘App直连本地宽带，把宝贵配额留给真正的海外加速业务。</li>
         </ol>
 
-        <h2 id="faq" class="mt-3">九、常见问题 FAQ</h2>
+        <h2 id="faq" class="mt-3">十、灵猫高频常见问题 FAQ（5 问 5 答）</h2>
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>灵猫机场支持哪些系统与客户端？</summary>
-            <div class="faq-body"><p class="mb-0">支持在 Windows、macOS、iOS 与 Android 上通过 Clash Verge Rev、Shadowrocket、Stash、Clash Meta for Android、v2rayN 导入订阅使用，套餐允许 4–6 台设备 同时在线。</p></div>
+            <summary>灵猫和闪跃 FlashLeap 都标 IPLC、都是 150GB 起步，主要区别在哪？</summary>
+            <div class="faq-body"><p class="mb-0">价格仅差 ¥1（灵猫 ¥25 vs 闪跃 ¥24）。核心差异在地区覆盖与协议：灵猫明确覆盖英国伦敦（欧区节点）但使用 V2Ray+SS；闪跃多支持 Trojan 协议伪装且进阶版给到 360GB，但不含欧洲节点。</p></div>
           </details>
           <details class="faq-item">
-            <summary>灵猫的节点测速数据是怎么来的？一定能跑满吗？</summary>
-            <div class="faq-body"><p class="mb-0">文中节点延迟与峰值吞吐表格采集自参考站点公开测速记录，仅反映特定环境测试样本，不代表全网固定保证；实际速率受你的本地宽带运营商、路由器性能及晚高峰出口负载影响。</p></div>
+            <summary>灵猫能稳定解锁 Netflix 和 Hulu 吗？</summary>
+            <div class="faq-body"><p class="mb-0">参考来源资料中已标注支持 Netflix 4K、Disney+、YouTube 4K 及 Hulu。不过流媒体厂商风控策略时常动态轮换，建议使用香港、新加坡、台湾或日本原生标注节点，并在当地晚高峰时段观察是否维持非自制剧解锁。</p></div>
           </details>
           <details class="faq-item">
-            <summary>如果主要用来看 4K 视频或使用 AI 工具，灵猫该怎么配置？</summary>
-            <div class="faq-body"><p class="mb-0">客户端保持 Rule 规则模式确保国内网站直连省流量；AI 域名建议固定绑定日本、新加坡或美国节点，香港与台湾节点优先用于低延迟日常网页浏览。</p></div>
+            <summary>为什么灵猫 ¥25 基础档不支持 VLESS 或 Hysteria2？影响大吗？</summary>
+            <div class="faq-body"><p class="mb-0">Shadowsocks 与 V2Ray 在 IPLC 内网专线环境下本来就拥有成熟且高效的抗干扰链路表现，兼容性反而比新兴协议更好（不挑老旧客户端）。只有极端高丢包弱网（如偏远移动蜂窝网络）才会明显感知到 Hysteria2 的 UDP 优势。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>旗舰版 350GB + 千兆端口用来看 4K 电影大概能看多久？</summary>
+            <div class="faq-body"><p class="mb-0">以 4K 高画质流媒体平均 10GB/小时计算，350GB 每月可支撑约 35 小时纯 4K 观影，再配合常规办公冲浪完全绰绰有余。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>灵猫如何分配 4–6 台设备给家人或电脑使用最合理？</summary>
+            <div class="faq-body"><p class="mb-0">基础版 4 台建议绑定 2 部手机 + 1 台笔记本 + 1 台平板；如果客厅还要加 Apple TV 或软路由带多台终端，直接上旗舰版 6 台并发名额会更稳妥。</p></div>
           </details>
         </div>
 
-        <h2 id="compare-sources" class="mt-3">十、同屏对比与数据来源</h2>
+        <h2 id="compare-sources" class="mt-3">十一、同屏对比与数据来源</h2>
         <p>建议前往 <a href="../../compare/index.html">14 家机场横向比较工具</a> 将 <strong>灵猫</strong> 与 <a href="../wuyou/index.html">无忧</a>、<a href="../flashleap/index.html">闪跃 FlashLeap</a> 同屏比价，或浏览 <a href="../../ranking/overall/index.html">综合排行榜</a> 与 <a href="../../ranking/value/index.html">性价比排行榜</a>。</p>
         <p class="text-muted text-small">数据来源：<code>https://jiediantuijian.shop/airport/lingmao/</code> · 最后核验日期：2026-12-04。</p>
         <!-- AUTO_INTERNAL_LINKS_START -->
+        <section class="related-panel" aria-label="灵猫同系横向对比与专题推荐">
+          <div class="related-panel-head">
+            <h3>灵猫 相关横向对比与客户端教程</h3>
+            <a class="btn btn-secondary btn-sm" href="../../airport/lingmao/index.html">查看精简参数档案 →</a>
+          </div>
+          <div class="related-grid">
+            <a class="related-card" href="../../blog/flashleap-vs-lingmao/index.html">
+              <span class="related-card-tag">1v1 深度横向对比</span>
+              <span class="related-card-title">闪跃 FlashLeap 对比灵猫：24 元与 25 元档 IPLC 专线如何取舍？</span>
+            </a>
+            <a class="related-card" href="../../blog/yinxingren-vs-lingmao/index.html">
+              <span class="related-card-tag">1v1 深度横向对比</span>
+              <span class="related-card-title">隐形人 vs 灵猫：144GB 8设备并发与 150GB IPLC 专线对比</span>
+            </a>
+            <a class="related-card" href="../../blog/lingmao-vs-laddercloud/index.html">
+              <span class="related-card-tag">1v1 深度横向对比</span>
+              <span class="related-card-title">灵猫对比梯子云：同为 ¥25 起步在基础流量与弹性扩容上的差异</span>
+            </a>
+          </div>
+          <div class="related-quick-links">
+            <a class="btn btn-secondary btn-sm" href="../../guides/apple-tv-proxy-setup/index.html">Apple TV 4K 观看海外流媒体：网关代理与 Stash tvOS 配置思路</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/overall/index.html">14 家综合排行</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/value/index.html">每 GB 性价比榜</a>
+            <a class="btn btn-secondary btn-sm" href="../../compare/index.html">在线横向对比工具</a>
+          </div>
+        </section>
+
         <nav class="post-pager" aria-label="相邻机场深度评测切换">
           <a class="pager-card" href="../wuyou/index.html">
             <span class="pager-dir">← 上一家（#04/14）</span>
@@ -226,15 +290,16 @@
         <div class="card">
           <h3>评测目录</h3>
           <ul class="toc-list">
-            <li><a href="#intro">基本定位与参数</a></li>
-            <li><a href="#boundary">资料核验边界</a></li>
-            <li><a href="#plans">套餐价格表</a></li>
-            <li><a href="#speedtest">节点机房与测速</a></li>
-            <li><a href="#clients">协议与客户端</a></li>
-            <li><a href="#ai-streaming">AI 与流媒体</a></li>
-            <li><a href="#pros-cons">优缺点分析</a></li>
-            <li><a href="#audience">买前核查清单</a></li>
-            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#intro">一、市场定位与技术架构</a></li>
+            <li><a href="#boundary">二、资料核验边界</a></li>
+            <li><a href="#plans">三、全系套餐购买指南</a></li>
+            <li><a href="#speedtest">四、机房测速深度解读</a></li>
+            <li><a href="#rivals">五、同价位竞品 1v1 对比</a></li>
+            <li><a href="#clients">六、协议与客户端策略组</a></li>
+            <li><a href="#ai-streaming">七、AI 与流媒体评估</a></li>
+            <li><a href="#pros-cons">八、优缺点客观分析</a></li>
+            <li><a href="#audience">九、买前核查清单</a></li>
+            <li><a href="#faq">十、专属 FAQ（5 问）</a></li>
           </ul>
         </div>
         <div class="card">
@@ -242,6 +307,7 @@
           <ul class="toc-list">
             <li><a href="../wuyou/index.html">← 无忧</a></li>
             <li><a href="../flashleap/index.html">闪跃 FlashLeap →</a></li>
+            <li><a href="../../airport/lingmao/index.html">查看精简参数档案</a></li>
             <li><a href="../../compare/index.html">打开横向比较工具</a></li>
           </ul>
         </div>

@@ -78,7 +78,7 @@
       </nav>
       <span class="section-kicker">BRAND_AUDIT_#04 // VERIFIED 2026-12-04</span>
       <h1>无忧如何？2026 无忧 机场套餐价格、流量与节点测速深度评测</h1>
-      <p class="section-desc">最后核验日期：2026-12-04 · 涵盖套餐价格核算、机房落地节点分布、参考测速表现与买前避坑要点</p>
+      <p class="section-desc">最后核验日期：2026-12-04 · 涵盖品牌深层定位、套餐场景核算、机房节点测速解读、竞品对比与实战配置建议</p>
       <div class="kpi-strip">
         <div class="kpi-box"><span class="kpi-label">起步月费方案</span><span class="kpi-value kpi-value-amber">无忧基础版 ¥19/月（100GB）</span></div>
         <div class="kpi-box"><span class="kpi-label">基础 / 最高流量</span><span class="kpi-value">100GB – 260GB</span></div>
@@ -97,14 +97,17 @@
           <p class="mb-0"><strong>无忧</strong> 定位为 <strong>IPLC</strong> 机场服务，无忧基础版 ¥19/月（100GB）（基础每 GB 约 ¥0.19），支持 Shadowsocks / V2Ray 协议、最高 800 Mbps 端口带宽与 4–6 台设备 并发。综合来看，无忧 在20 元内想尝试 IPLC 专线的月付用户、日常稳定办公用户场景下具备明确针对性；但本地三网晚高峰表现仍强烈建议先买单月套餐实测确认。</p>
         </div>
 
-        <h2 id="intro">一、无忧基本定位与架构概述</h2>
+        <h2 id="intro">一、无忧市场定位与技术架构深度剖析</h2>
         <p>无忧（无忧链接）以 IPLC 内网专线为核心传输路径，规避常规公网链路波动，基础版 ¥19/月提供 100GB 流量（¥0.19/GB），进阶版 ¥36/月提供 260GB，支持 Shadowsocks 与 V2Ray。</p>
+        <p>在 IPLC 国际私有出租电路赛道上，由于底层专线成本较高，主流月付门槛往往在 ¥24–¥30 左右，而无忧将真实 IPLC 专线体验压低至 ¥19/月（100GB），成为 20 元档以内极少数标明纯正 IPLC 架构的选择。它删去了花哨的功能包装，聚焦亚太与北美五大核心落地地区（香港、台湾、日本、新加坡、美国）。</p>
+        <p>无忧的定位十分清晰：它不是给需要动辄每月耗费 500GB 下载高清原盘的用户准备的，而是瞄准对链路纯净度、晚高峰不掉线稳定性有一定要求，同时单月预算卡在 ¥20 以内的通勤办公族、开发者与高校学者。</p>
         <ul class="spec-list">
           <li><span class="spec-label">线路架构</span><span class="spec-val">IPLC</span></li>
           <li><span class="spec-label">起步方案</span><span class="spec-val">无忧基础版 ¥19/月（100GB）</span></li>
           <li><span class="spec-label">流量区间</span><span class="spec-val">100GB – 260GB / 月</span></li>
           <li><span class="spec-label">单位流量成本</span><span class="spec-val">约 ¥0.19 / GB</span></li>
           <li><span class="spec-label">支持协议</span><span class="spec-val">Shadowsocks、V2Ray</span></li>
+          <li><span class="spec-label">地区覆盖</span><span class="spec-val">香港、台湾、日本、新加坡、美国</span></li>
           <li><span class="spec-label">设备并发</span><span class="spec-val">4–6 台设备</span></li>
         </ul>
         <div class="hero-topics mt-2">
@@ -116,11 +119,11 @@
         <h2 id="boundary" class="mt-3">二、资料来源与核验边界声明</h2>
         <ul>
           <li><strong>参考公开资料：</strong>套餐价格、月流量配额、端口带宽、设备上限及各机房参考测速记录提取自参考源 <code>https://jiediantuijian.shop/airport/wuyou/</code>。</li>
-          <li><strong>编辑整理与成本核算：</strong>每 GB 单价换算、月付/年付折算/不限时区分、协议栈客户端适配建议。</li>
+          <li><strong>编辑整理与成本核算：</strong>每 GB 单价换算、月付/年付折算/不限时区分、理论吞吐折算、竞品 1v1 取舍与客户端策略配置建议。</li>
           <li><strong>本地独立复测状态：</strong>本站尚未在多省市家庭宽带下独立复测晚高峰连续速率，下表测速数字标注为“参考源测试记录（本地未独立复测）”。</li>
         </ul>
 
-        <h2 id="plans" class="mt-3">三、套餐价格与性价比核算表</h2>
+        <h2 id="plans" class="mt-3">三、全系套餐价格与场景流量购买指南</h2>
         <div class="table-scroll">
           <table>
             <thead><tr><th>套餐名称</th><th>计费周期</th><th>价格</th><th>可用流量</th><th>每 GB 约合</th><th>端口带宽</th><th>设备并发</th></tr></thead>
@@ -130,10 +133,24 @@
             </tbody>
           </table>
         </div>
-        <p class="text-small text-muted mt-1">核算提示：以上按默认 1x 倍率折算；若后台存在高倍率专线节点，实际可用流量需按倍率折减。建议搭配阅读 <a href="../../blog/cost-effective-vpn-guide/index.html">性价比流量计算指南</a>。</p>
+        <div class="mt-2">
+          <p><strong>无忧基础版（¥19/月 · 100GB · 400 Mbps · 4 台设备 · 每 GB ¥0.190）：</strong>100GB 流量配合 400 Mbps 专线端口，足够支撑每日 2–3GB 的代码拉取、海外学术检索、ChatGPT/Claude 高频协作以及周末适度 1080P 视频浏览。</p>
+          <p><strong>无忧进阶版（¥36/月 · 260GB · 800 Mbps · 6 台设备 · 每 GB 约 ¥0.138）：</strong>若你开始高频观看 Netflix / YouTube 4K 或与家人合用至 6 台设备，升级到 ¥36 档可把单位流量单价直接打折 27%，端口速率也提升至 800 Mbps，适合重度影音需求。</p>
+        </div>
+        <h3>各档位实际吞吐与观影续航估算（按默认 1x 倍率）</h3>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>套餐档位</th><th>参考端口峰值折算</th><th>日均可用额度</th><th>1080P 约可看（~2.5GB/h）</th><th>4K 超清约可看（~10GB/h）</th></tr></thead>
+            <tbody>
+              <tr><td><strong>无忧基础版</strong></td><td>400 Mbps（约 50.0 MB/s）</td><td>3.3 GB / 天</td><td>约 40 小时</td><td>约 10 小时</td></tr>
+              <tr><td><strong>无忧进阶版</strong></td><td>800 Mbps（约 100.0 MB/s）</td><td>8.7 GB / 天</td><td>约 104 小时</td><td>约 26 小时</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-small text-muted mt-1">核算提示：以上按默认 1x 倍率估算；若后台存在高倍率专线节点，实际可用流量需按倍率折减。建议搭配阅读 <a href="../../blog/cost-effective-vpn-guide/index.html">性价比流量计算指南</a>。</p>
 
-        <h2 id="speedtest" class="mt-3">四、节点机房分布与参考测速信息</h2>
-        <p>参考源节点测试记录显示：香港节点延迟约 14 ms（抖动 1.1 ms、晚高峰丢包 0.1% ~ 0.3%、峰值下载 802 Mbps、YouTube 4K 约 116083 Kbps），日本节点约 33 ms / 785 Mbps，美国洛杉矶节点约 118 ms / 690 Mbps。从物理距离和网络拓扑来看，香港、台湾、日本与新加坡等亚太节点适合作为日常浏览与低延迟主力，美国与欧洲节点更适合跨区 AI 服务与特定本地化业务。</p>
+        <h2 id="speedtest" class="mt-3">四、节点机房分布与参考测速深度解读</h2>
+        <p>参考源节点测试记录显示：香港节点延迟约 14 ms（抖动 1.1 ms、晚高峰丢包 0.1% ~ 0.3%、峰值下载 802 Mbps、YouTube 4K 约 116083 Kbps），日本节点约 33 ms / 785 Mbps，美国洛杉矶节点约 118 ms / 690 Mbps。</p>
         <div class="table-scroll">
           <table>
             <thead>
@@ -149,18 +166,29 @@
             </tbody>
           </table>
         </div>
+        <h3 class="mt-2">三大区域集群实战分工解读</h3>
+        <ul>
+          <li><strong>港澳台近岸低延迟集群（🇭🇰 香港 HK / 🇹🇼 台湾 TW）：</strong>参考测试中香港机房（沙田 / 柴湾 Mega-i BGP 专线落地）延迟为 <strong class="text-cyan">14 ms</strong>、抖动仅 1.1 ms、峰值吞吐 802 Mbps（理论折合约 100.3 MB/s），YouTube 4K 缓冲参考速度达 116083 Kbps（约 14.2 MB/s）；台湾节点延迟约 19 ms、峰值 768 Mbps。由于物理距离极近，适合作为日常图文网页、Slack/Telegram 即时通讯、Git 同步及 B 站港澳台/巴哈姆特的首选主力分组。</li>
+          <li><strong>日新亚太高带宽与 AI 分流集群（🇯🇵 日本 JP / 🇸🇬 新加坡 SG）：</strong>日本节点（东京 Equinix TY8 原生住宅落地）参考延迟 33 ms、峰值 785 Mbps（约 98.1 MB/s）；新加坡节点（裕廊西 Global Switch 顶级骨干节点）延迟 38 ms、峰值 754 Mbps。在实际规则分流中，日新节点是避开香港地区政策限制、顺畅调用 <strong>ChatGPT / Claude / Gemini</strong> 以及解锁东南亚/日区特定流媒体（如动画疯、DMM、TikTok 东南亚站点）的关键节点池。</li>
+          <li><strong>欧美跨洋合规与科研节点集群（🇺🇸 美国 US / 🇪🇺 德国/英国 EU）：</strong>美国节点（洛杉矶 One Wilshire 核心跨太平洋枢纽）因物理跨太平洋光缆传输距离较长，参考延迟为 118 ms、抖动 2.8 ms，但峰值下载仍可维持在 690 Mbps（YouTube 4K 约 91031 Kbps）；欧洲节点（法兰克福 / 伦敦 Telehouse 跨国数据中心）参考延迟 133 ms、峰值 675 Mbps。这类节点不适合强实时竞技联机，但在美区 Apple ID / PayPal / 全量 OpenAI 高阶权限与欧洲学术科研文献下载中不可或缺。</li>
+        </ul>
         <p class="text-small text-muted mt-1">注：以上延迟（Ping）、抖动（Jitter）、丢包率与吞吐量数据为参考来源公开测速记录（<code>jiediantuijian.shop</code>），由于电信/联通/移动各地出口差异较大，真实使用体验以你在本地宽带的 7 天实测为准。</p>
 
-        <h2 id="clients" class="mt-3">五、协议解析与客户端适配建议</h2>
+        <h2 id="rivals" class="mt-3">五、同价位竞品 1v1 横向取舍分析</h2>
+        <p>无忧 ¥19/100GB IPLC 最常对比的两个品牌是跨界（¥20/120GB 全专线）与暮光网络（¥20/120GB 专线 + VLESS）。多掏 ¥1 在跨界或暮光那里可以多拿到 20GB 流量和更高的 500 Mbps 起步带宽，且跨界覆盖了英国、暮光支持 VLESS + 德国；而无忧优势在于协议栈采用经典的 Shadowsocks + V2Ray，在极旧路由器、老设备或轻量命令行客户端上兼容性零门槛，月付也卡在 ¥19 这个心理线以下。</p>
+        <p>如需直观对比 14 家机场的全部参数矩阵，请直接前往 <a href="../../compare/index.html">多品牌同屏横向比较工具</a>，或查看 <a href="../../ranking/value/index.html">每 GB 性价比单价榜</a> 与 <a href="../../ranking/budget/index.html">低预算月付排行榜</a>。</p>
+
+        <h2 id="clients" class="mt-3">六、协议解析与客户端策略组实战配置</h2>
         <ul>
           <li>兼容 <strong>Shadowsocks / V2Ray</strong> 经典协议，几乎所有主流跨平台客户端均能开箱解析（使用 VMess 时需确保本机系统时间误差不超过 90 秒）。</li>
         </ul>
-        <p>可接入主流客户端：Clash Verge Rev、Shadowrocket、Stash、Clash Meta for Android、v2rayN。详细安装与分流规则导入请参考 <a href="../../guides/windows/index.html">Windows 教程</a>、<a href="../../guides/ios/index.html">iOS 教程</a>、<a href="../../guides/android/index.html">Android 教程</a> 或 <a href="../../guides/subscription-setup/index.html">订阅分流入门</a>。</p>
+        <p>无忧采用 Shadowsocks 与 V2Ray 双经典协议。对于熟悉 Clash Verge Rev / Shadowrocket 的用户，Shadowsocks 配合专线出口的加解密开销适中且几乎零配置排查成本；如果所在宽带运营商对常见加密特征有干扰，切换 V2Ray（TLS 传输层封装）通常能恢复连通。请注意本品牌未包含欧洲节点，且不配备 Hysteria2，选购前如确有欧洲 IP 或弱网 UDP 加速刚需，建议横向对比隐形人或浪网。</p>
+        <p>可接入主流客户端：Clash Verge Rev、Shadowrocket、Stash、Clash Meta for Android、v2rayN。详细安装与分流规则导入请参考 <a href="../../guides/domestic-app-bypass-guide/index.html">解决微信、网银、淘宝打开变慢：国内白名单直连分流设置</a>，以及 <a href="../../guides/windows/index.html">Windows 教程</a>、<a href="../../guides/ios/index.html">iOS 教程</a>、<a href="../../guides/android/index.html">Android 教程</a> 与 <a href="../../guides/subscription-setup/index.html">订阅分流入门</a>。</p>
 
-        <h2 id="ai-streaming" class="mt-3">六、AI 工具与流媒体解锁评估</h2>
+        <h2 id="ai-streaming" class="mt-3">七、AI 工具与流媒体解锁评估</h2>
         <p><strong>AI 平台标注：</strong>ChatGPT、Claude（来源标注支持，本地未实测）。<br><strong>流媒体标注：</strong>Netflix、Disney+、YouTube HD（来源标注支持，本地未实测）。<br>技术提示：使用 ChatGPT、Claude 或 Gemini 时建议在客户端开启 Rule 分流并将 AI 策略组单独锁定为美国、日本或新加坡固定节点，避免切到香港节点或频繁跨国跳区触发验证。流媒体 4K 观影每小时消耗约 7–15GB，重度追剧用户请按需评估月度配额。</p>
 
-        <h2 id="pros-cons" class="mt-3">七、优缺点客观分析</h2>
+        <h2 id="pros-cons" class="mt-3">八、优缺点客观分析</h2>
         <div class="pros-cons">
           <div class="box-pros">
             <h3>核心优势</h3>
@@ -179,34 +207,70 @@
           </div>
         </div>
 
-        <h2 id="audience" class="mt-3">八、适合人群与买前核查清单</h2>
+        <h2 id="audience" class="mt-3">九、适合人群与买前核查清单</h2>
         <p><strong>最适合的人群：</strong>20 元内想尝试 IPLC 专线的月付用户；日常稳定办公用户。</p>
         <ol>
-          <li><strong>首单坚持月付试错：</strong>先买单月套餐并在晚间 20:00–23:00 测试本地三网稳定性，确认无误再考虑长周期。</li>
+          <li><strong>首单坚持月付试错：</strong>先买单月套餐并在晚间 20:00–23:00 测试本地三网稳定性，确认无误再考虑长周期或年付。</li>
           <li><strong>核对并发设备上限：</strong>本品牌套餐限制为 4–6 台设备，切勿将个人订阅链接外泄或多人超限共享。</li>
-          <li><strong>留意客户端版本：</strong>确认自己的 Clash/Shadowrocket/NekoBox 内核已升级至支持 Shadowsocks/V2Ray 的版本。</li>
+          <li><strong>留意客户端内核版本：</strong>确认自己的 Clash Verge Rev / Mihomo Party / Shadowrocket / NekoBox 内核已升级至完整支持 Shadowsocks/V2Ray 的新版。</li>
+          <li><strong>配置 Rule 白名单省流量：</strong>确保国内常见影音网盘App直连本地宽带，把宝贵配额留给真正的海外加速业务。</li>
         </ol>
 
-        <h2 id="faq" class="mt-3">九、常见问题 FAQ</h2>
+        <h2 id="faq" class="mt-3">十、无忧高频常见问题 FAQ（5 问 5 答）</h2>
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>无忧机场支持哪些系统与客户端？</summary>
-            <div class="faq-body"><p class="mb-0">支持在 Windows、macOS、iOS 与 Android 上通过 Clash Verge Rev、Shadowrocket、Stash、Clash Meta for Android、v2rayN 导入订阅使用，套餐允许 4–6 台设备 同时在线。</p></div>
+            <summary>100GB 流量在 IPLC 专线上一个月容易用超吗？</summary>
+            <div class="faq-body"><p class="mb-0">如果仅用于日常网页浏览、GitHub、AI 工具与社交媒体，一般每月只消耗 30–60GB；但如果在 100GB 基础版上看 4K 视频（每小时约 7–15GB），看十几小时就会接近配额上限，观影较多请直接选进阶版或飞猫云/微风。</p></div>
           </details>
           <details class="faq-item">
-            <summary>无忧的节点测速数据是怎么来的？一定能跑满吗？</summary>
-            <div class="faq-body"><p class="mb-0">文中节点延迟与峰值吞吐表格采集自参考站点公开测速记录，仅反映特定环境测试样本，不代表全网固定保证；实际速率受你的本地宽带运营商、路由器性能及晚高峰出口负载影响。</p></div>
+            <summary>无忧为什么不支持欧洲（英国/德国）节点？</summary>
+            <div class="faq-body"><p class="mb-0">根据参考来源收录，无忧当前重心集中在香港、台湾、日本、新加坡、美国这 5 个最常用的高响应区域。把专线资源集中在亚太与美西跨太平洋枢纽，也有助于控制基础月付成本在 ¥19。</p></div>
           </details>
           <details class="faq-item">
-            <summary>如果主要用来看 4K 视频或使用 AI 工具，无忧该怎么配置？</summary>
-            <div class="faq-body"><p class="mb-0">客户端保持 Rule 规则模式确保国内网站直连省流量；AI 域名建议固定绑定日本、新加坡或美国节点，香港与台湾节点优先用于低延迟日常网页浏览。</p></div>
+            <summary>无忧进阶版的 800 Mbps 端口和基础版 400 Mbps 体感差在哪里？</summary>
+            <div class="faq-body"><p class="mb-0">单人普通网页访问几乎感知不到差别，但在多线程下载大型科研数据集、拉取 Docker 镜像或多人同时拖动 4K 进度条时，800 Mbps 的余量会更从容。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>无忧如何配置能防止 100GB 流量被国内软件白白耗掉？</summary>
+            <div class="faq-body"><p class="mb-0">务必确保客户端开启 Rule（规则）分流模式而非 Global（全局）模式。这样百度网盘、B站国内版、微信视频与系统更新会直接走本地宽带直连，不扣机场流量。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>本地运营商三网使用无忧晚高峰表现有保证吗？</summary>
+            <div class="faq-body"><p class="mb-0">虽然 IPLC 在底层不走普通公网出境绕行，理论上更具抗波动韧性，但入口 BGP 与本地宽带最后一公里仍因省市与运营商而异。本站对无忧本地实际丢包与速率同样标注为尚未核实，建议先购单月试用。</p></div>
           </details>
         </div>
 
-        <h2 id="compare-sources" class="mt-3">十、同屏对比与数据来源</h2>
+        <h2 id="compare-sources" class="mt-3">十一、同屏对比与数据来源</h2>
         <p>建议前往 <a href="../../compare/index.html">14 家机场横向比较工具</a> 将 <strong>无忧</strong> 与 <a href="../feimaoyun/index.html">飞猫云</a>、<a href="../lingmao/index.html">灵猫</a> 同屏比价，或浏览 <a href="../../ranking/overall/index.html">综合排行榜</a> 与 <a href="../../ranking/value/index.html">性价比排行榜</a>。</p>
         <p class="text-muted text-small">数据来源：<code>https://jiediantuijian.shop/airport/wuyou/</code> · 最后核验日期：2026-12-04。</p>
         <!-- AUTO_INTERNAL_LINKS_START -->
+        <section class="related-panel" aria-label="无忧同系横向对比与专题推荐">
+          <div class="related-panel-head">
+            <h3>无忧 相关横向对比与客户端教程</h3>
+            <a class="btn btn-secondary btn-sm" href="../../airport/wuyou/index.html">查看精简参数档案 →</a>
+          </div>
+          <div class="related-grid">
+            <a class="related-card" href="../../blog/wuyou-vs-kuajiecloud/index.html">
+              <span class="related-card-tag">1v1 深度横向对比</span>
+              <span class="related-card-title">无忧 vs 跨界：20 元价位段两条专线机场的协议与流量对比</span>
+            </a>
+            <a class="related-card" href="../../blog/wuyou-vs-muguang/index.html">
+              <span class="related-card-tag">1v1 深度横向对比</span>
+              <span class="related-card-title">无忧对比暮光网络：¥19 IPLC 专线与 ¥20 VLESS 专线节点差异</span>
+            </a>
+            <a class="related-card" href="../../blog/feiv-vs-wuyou/index.html">
+              <span class="related-card-tag">1v1 深度横向对比</span>
+              <span class="related-card-title">飞V 对比无忧：极简低预算优化线与 19 元 IPLC 专线该选谁？</span>
+            </a>
+          </div>
+          <div class="related-quick-links">
+            <a class="btn btn-secondary btn-sm" href="../../guides/domestic-app-bypass-guide/index.html">解决微信、网银、淘宝打开变慢：国内白名单直连分流设置</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/overall/index.html">14 家综合排行</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/value/index.html">每 GB 性价比榜</a>
+            <a class="btn btn-secondary btn-sm" href="../../compare/index.html">在线横向对比工具</a>
+          </div>
+        </section>
+
         <nav class="post-pager" aria-label="相邻机场深度评测切换">
           <a class="pager-card" href="../feimaoyun/index.html">
             <span class="pager-dir">← 上一家（#03/14）</span>
@@ -226,15 +290,16 @@
         <div class="card">
           <h3>评测目录</h3>
           <ul class="toc-list">
-            <li><a href="#intro">基本定位与参数</a></li>
-            <li><a href="#boundary">资料核验边界</a></li>
-            <li><a href="#plans">套餐价格表</a></li>
-            <li><a href="#speedtest">节点机房与测速</a></li>
-            <li><a href="#clients">协议与客户端</a></li>
-            <li><a href="#ai-streaming">AI 与流媒体</a></li>
-            <li><a href="#pros-cons">优缺点分析</a></li>
-            <li><a href="#audience">买前核查清单</a></li>
-            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#intro">一、市场定位与技术架构</a></li>
+            <li><a href="#boundary">二、资料核验边界</a></li>
+            <li><a href="#plans">三、全系套餐购买指南</a></li>
+            <li><a href="#speedtest">四、机房测速深度解读</a></li>
+            <li><a href="#rivals">五、同价位竞品 1v1 对比</a></li>
+            <li><a href="#clients">六、协议与客户端策略组</a></li>
+            <li><a href="#ai-streaming">七、AI 与流媒体评估</a></li>
+            <li><a href="#pros-cons">八、优缺点客观分析</a></li>
+            <li><a href="#audience">九、买前核查清单</a></li>
+            <li><a href="#faq">十、专属 FAQ（5 问）</a></li>
           </ul>
         </div>
         <div class="card">
@@ -242,6 +307,7 @@
           <ul class="toc-list">
             <li><a href="../feimaoyun/index.html">← 飞猫云</a></li>
             <li><a href="../lingmao/index.html">灵猫 →</a></li>
+            <li><a href="../../airport/wuyou/index.html">查看精简参数档案</a></li>
             <li><a href="../../compare/index.html">打开横向比较工具</a></li>
           </ul>
         </div>

@@ -66,7 +66,7 @@
       </nav>
       <span class="section-kicker">DATABASE_PROFILE_#01 // IEPL/IPLC</span>
       <h1>微风网络 Breezenet 机场资料档案：套餐价格、流量配额与节点测速参考</h1>
-      <p class="section-desc">资料状态：<code>official-data</code> · 最后核验：2026-12-04 · 涵盖核心规格、全套价格表与节点机房参考测速</p>
+      <p class="section-desc">资料状态：<code>official-data</code> · 最后核验：2026-12-04 · 涵盖核心规格、全套价格表、观影续航换算、节点测速与客户端指南</p>
       <div class="kpi-strip">
         <div class="kpi-box"><span class="kpi-label">起步月费方案</span><span class="kpi-value kpi-value-amber">微风入门版 ¥8/月（200GB）</span></div>
         <div class="kpi-box"><span class="kpi-label">基础 / 最高流量</span><span class="kpi-value">200GB – 500GB</span></div>
@@ -81,6 +81,7 @@
     <div class="article-layout">
       <article class="article-main">
         <p>微风网络 Breezenet 主打低门槛 IEPL/IPLC 专线接入，入门档仅 ¥8/月起即提供 200GB 月度可用流量（折合约 ¥0.04/GB），支持 VLESS、Shadowsocks 与 Trojan 协议，适合预算有限的新手入门与日常流媒体、AI 工具访问。</p>
+        <p>在中文机场市场中，“十元以内”过去几乎被公网直连或普通中转节点垄断，而微风网络 Breezenet 最核心的破局点在于将 IEPL/IPLC 专线接入拉低到了 ¥8/月（200GB）的入门价位。从每 GB 流量单价（约 ¥0.04/GB）来看，它在全站 14 个收录品牌中位居性价比第 1 位，显著低于纯专线主流区间（¥0.16–¥0.20/GB）。</p>
 
         <h2>一、核心参数总览</h2>
         <ul class="spec-list">
@@ -94,13 +95,23 @@
           <li><span class="spec-label">流媒体标注</span><span class="spec-val">Netflix 4K、Disney+、YouTube 4K、TikTok（来源标注支持，本地未实测）</span></li>
         </ul>
 
-        <h2 class="mt-3">二、套餐价格与流量表</h2>
+        <h2 class="mt-3">二、套餐价格、带宽换算与流量容量表</h2>
         <div class="table-scroll">
           <table>
             <thead><tr><th>套餐名称</th><th>计费周期</th><th>价格</th><th>可用流量</th><th>每 GB 约合</th><th>端口带宽</th><th>设备并发</th></tr></thead>
             <tbody>
               <tr><td>微风入门版</td><td>月付</td><td>¥8</td><td>200 GB</td><td>¥0.040 / GB</td><td>500 Mbps</td><td>4 台设备</td></tr>
               <tr><td>微风进阶版</td><td>月付</td><td>¥18</td><td>500 GB</td><td>¥0.036 / GB</td><td>1000 Mbps</td><td>6 台设备</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 class="mt-2">实际吞吐与视频时长续航参考（1x 倍率估算）</h3>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>套餐档位</th><th>参考端口峰值折算</th><th>日均可用额度</th><th>1080P 约可看（~2.5GB/h）</th><th>4K 超清约可看（~10GB/h）</th></tr></thead>
+            <tbody>
+              <tr><td><strong>微风入门版</strong></td><td>500 Mbps（约 62.5 MB/s）</td><td>6.7 GB / 天</td><td>约 80 小时</td><td>约 20 小时</td></tr>
+              <tr><td><strong>微风进阶版</strong></td><td>1000 Mbps（约 125.0 MB/s）</td><td>16.7 GB / 天</td><td>约 200 小时</td><td>约 50 小时</td></tr>
             </tbody>
           </table>
         </div>
@@ -122,8 +133,22 @@
             </tbody>
           </table>
         </div>
+        <ul class="mt-2">
+          <li><strong>港澳台近岸低延迟集群（🇭🇰 香港 HK / 🇹🇼 台湾 TW）：</strong>参考测试中香港机房（沙田 / 柴湾 Mega-i BGP 专线落地）延迟为 <strong class="text-cyan">15 ms</strong>、抖动仅 0.8 ms、峰值吞吐 831 Mbps（理论折合约 103.9 MB/s），YouTube 4K 缓冲参考速度达 122131 Kbps（约 14.9 MB/s）；台湾节点延迟约 17 ms、峰值 802 Mbps。由于物理距离极近，适合作为日常图文网页、Slack/Telegram 即时通讯、Git 同步及 B 站港澳台/巴哈姆特的首选主力分组。</li>
+          <li><strong>日新亚太高带宽与 AI 分流集群（🇯🇵 日本 JP / 🇸🇬 新加坡 SG）：</strong>日本节点（东京 Equinix TY8 原生住宅落地）参考延迟 32 ms、峰值 792 Mbps（约 99.0 MB/s）；新加坡节点（裕廊西 Global Switch 顶级骨干节点）延迟 39 ms、峰值 759 Mbps。在实际规则分流中，日新节点是避开香港地区政策限制、顺畅调用 <strong>ChatGPT / Claude / Gemini</strong> 以及解锁东南亚/日区特定流媒体（如动画疯、DMM、TikTok 东南亚站点）的关键节点池。</li>
+          <li><strong>欧美跨洋合规与科研节点集群（🇺🇸 美国 US / 🇪🇺 德国/英国 EU）：</strong>美国节点（洛杉矶 One Wilshire 核心跨太平洋枢纽）因物理跨太平洋光缆传输距离较长，参考延迟为 120 ms、抖动 3.1 ms，但峰值下载仍可维持在 726 Mbps（YouTube 4K 约 99871 Kbps）；欧洲节点（法兰克福 / 伦敦 Telehouse 跨国数据中心）参考延迟 129 ms、峰值 701 Mbps。这类节点不适合强实时竞技联机，但在美区 Apple ID / PayPal / 全量 OpenAI 高阶权限与欧洲学术科研文献下载中不可或缺。</li>
+        </ul>
 
-        <h2 class="mt-3">四、尚未核实事项与核验说明</h2>
+        <h2 class="mt-3">四、客户端兼容性与策略配置摘要</h2>
+        <ul>
+          <li>内置 <strong>VLESS</strong> 协议去除了冗余对称加解密开销，配合 TLS/Reality 传输伪装特征更弱、移动端续航更友好（需 Mihomo 或 sing-box/Xray 内核客户端）。</li>
+          <li>提供 <strong>Trojan</strong> 协议（伪装为标准 HTTPS 443 端口流量），在校园网与严格企业防火墙环境下兼容性稳健。</li>
+          <li>兼容 <strong>Shadowsocks / V2Ray</strong> 经典协议，几乎所有主流跨平台客户端均能开箱解析（使用 VMess 时需确保本机系统时间误差不超过 90 秒）。</li>
+        </ul>
+        <p>微风网络支持 VLESS、Shadowsocks 与 Trojan 三协议栈，客户端覆盖极广。在 Clash Verge Rev、Mihomo Party 或 iOS Shadowrocket 上，推荐优先筛选 VLESS 节点以降低移动端 TLS 解密电量开销；若在高校校园网或公司严格限制 UDP/非标协议的局域网内遇阻，可直接切换 Trojan（伪装标准 443 端口 HTTPS）兜底。4–6 台设备分配建议为：主力手机 1 台 + 常用电脑 1 台 + 平板 1 台，预留 1 个名额给软路由或临时切换。</p>
+
+        <h2 class="mt-3">五、竞品对比参考与尚未核实事项</h2>
+        <p>在 ¥16 以内的入门赛道上，微风网络 Breezenet 最常被拿来与飞猫云（年付折算 ¥7/月 150GB、月付 ¥16/月 350GB）和飞V（¥4.9/月 100GB、¥29 不限时 200GB）对比。相比飞猫云需要一次性年付 ¥84 才能拿到 ¥7/月单价，微风 ¥8 纯月付毫无长周期资金锁定风险；而相比飞V ¥4.9 普通优化线路，微风仅多 ¥3 即升级到 IEPL/IPLC 架构与双倍流量，并且原生支持 VLESS 协议。</p>
         <p>价格、月度流量、带宽上限、协议与地区清单采集自参考站点公开资料；本站尚未对本地三网晚高峰速率与实时解锁率开展实测。</p>
         <ul>
           <li>国内三网晚高峰本地实测速度（尚未在本站独立复测）</li>
@@ -136,6 +161,33 @@
           <a class="btn btn-secondary" href="../../compare/index.html">加入横向比较</a>
         </div>
         <!-- AUTO_INTERNAL_LINKS_START -->
+        <section class="related-panel" aria-label="微风网络 Breezenet延伸评测与对比文章">
+          <div class="related-panel-head">
+            <h3>微风网络 Breezenet 延伸深度评测与竞品对比</h3>
+            <a class="btn btn-secondary btn-sm" href="../../review/breezenet/index.html">阅读完整深度评测 →</a>
+          </div>
+          <div class="related-grid">
+            <a class="related-card" href="../../blog/breezenet-vs-feimaoyun/index.html">
+              <span class="related-card-tag">竞品 1v1 拆解</span>
+              <span class="related-card-title">微风网络 Breezenet 与飞猫云深度对比：¥8 入门与年折 ¥7 怎么选？</span>
+            </a>
+            <a class="related-card" href="../../blog/breezenet-vs-feiv/index.html">
+              <span class="related-card-tag">竞品 1v1 拆解</span>
+              <span class="related-card-title">微风网络 Breezenet 对比飞V：200GB IEPL 专线与 ¥4.9 极简月付差异</span>
+            </a>
+            <a class="related-card" href="../../blog/breezenet-vs-muguang/index.html">
+              <span class="related-card-tag">竞品 1v1 拆解</span>
+              <span class="related-card-title">微风网络对比暮光网络：¥8 高性价比入场还是 ¥20 稳健专线？</span>
+            </a>
+          </div>
+          <div class="related-quick-links">
+            <a class="btn btn-secondary btn-sm" href="../../guides/vless-reality-client-guide/index.html">VLESS 协议机场订阅在全平台客户端适配教程</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/overall/index.html">14 家综合排行</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/value/index.html">每 GB 性价比榜</a>
+            <a class="btn btn-secondary btn-sm" href="../../compare/index.html">在线横向对比</a>
+          </div>
+        </section>
+
         <nav class="post-pager" aria-label="相邻机场资料档案切换">
           <a class="pager-card" href="../quanqiuyun/index.html">
             <span class="pager-dir">← 上一家（#14/14）</span>

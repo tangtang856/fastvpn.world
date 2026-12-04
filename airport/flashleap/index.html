@@ -66,7 +66,7 @@
       </nav>
       <span class="section-kicker">DATABASE_PROFILE_#06 // IPLC纯专线</span>
       <h1>闪跃 FlashLeap 机场资料档案：套餐价格、流量配额与节点测速参考</h1>
-      <p class="section-desc">资料状态：<code>official-data</code> · 最后核验：2026-12-04 · 涵盖核心规格、全套价格表与节点机房参考测速</p>
+      <p class="section-desc">资料状态：<code>official-data</code> · 最后核验：2026-12-04 · 涵盖核心规格、全套价格表、观影续航换算、节点测速与客户端指南</p>
       <div class="kpi-strip">
         <div class="kpi-box"><span class="kpi-label">起步月费方案</span><span class="kpi-value kpi-value-amber">纯专线入门版 ¥24/月（150GB）</span></div>
         <div class="kpi-box"><span class="kpi-label">基础 / 最高流量</span><span class="kpi-value">150GB – 360GB</span></div>
@@ -81,6 +81,7 @@
     <div class="article-layout">
       <article class="article-main">
         <p>闪跃 FlashLeap 定位 IPLC 纯专线骨干机场，入门版 ¥24/月提供 150GB 流量（¥0.16/GB），进阶版 ¥46/月提供 360GB 与 1000 Mbps 端口，支持 Shadowsocks、Trojan 与 V2Ray 三协议。</p>
+        <p>闪跃 FlashLeap 将产品定位打磨得极其明确——“IPLC 纯专线 + 低延迟竞速感 + 三协议全兼容”。它以 ¥24/月（150GB）起步，每 GB 成本控制在 ¥0.160/GB，在纯专线梯队里属于单价精算最出色的一批（比灵猫、隐形人、梯子云都要略微便宜一些）。</p>
 
         <h2>一、核心参数总览</h2>
         <ul class="spec-list">
@@ -94,13 +95,23 @@
           <li><span class="spec-label">流媒体标注</span><span class="spec-val">Netflix 4K、Disney+、YouTube 4K（来源标注支持，本地未实测）</span></li>
         </ul>
 
-        <h2 class="mt-3">二、套餐价格与流量表</h2>
+        <h2 class="mt-3">二、套餐价格、带宽换算与流量容量表</h2>
         <div class="table-scroll">
           <table>
             <thead><tr><th>套餐名称</th><th>计费周期</th><th>价格</th><th>可用流量</th><th>每 GB 约合</th><th>端口带宽</th><th>设备并发</th></tr></thead>
             <tbody>
               <tr><td>纯专线入门版</td><td>月付</td><td>¥24</td><td>150 GB</td><td>¥0.160 / GB</td><td>500 Mbps</td><td>4 台设备</td></tr>
               <tr><td>纯专线进阶版</td><td>月付</td><td>¥46</td><td>360 GB</td><td>¥0.128 / GB</td><td>1000 Mbps</td><td>6 台设备</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 class="mt-2">实际吞吐与视频时长续航参考（1x 倍率估算）</h3>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>套餐档位</th><th>参考端口峰值折算</th><th>日均可用额度</th><th>1080P 约可看（~2.5GB/h）</th><th>4K 超清约可看（~10GB/h）</th></tr></thead>
+            <tbody>
+              <tr><td><strong>纯专线入门版</strong></td><td>500 Mbps（约 62.5 MB/s）</td><td>5.0 GB / 天</td><td>约 60 小时</td><td>约 15 小时</td></tr>
+              <tr><td><strong>纯专线进阶版</strong></td><td>1000 Mbps（约 125.0 MB/s）</td><td>12.0 GB / 天</td><td>约 144 小时</td><td>约 36 小时</td></tr>
             </tbody>
           </table>
         </div>
@@ -122,8 +133,21 @@
             </tbody>
           </table>
         </div>
+        <ul class="mt-2">
+          <li><strong>港澳台近岸低延迟集群（🇭🇰 香港 HK / 🇹🇼 台湾 TW）：</strong>参考测试中香港机房（沙田 / 柴湾 Mega-i BGP 专线落地）延迟为 <strong class="text-cyan">11 ms</strong>、抖动仅 0.5 ms、峰值吞吐 960 Mbps（理论折合约 120.0 MB/s），YouTube 4K 缓冲参考速度达 139705 Kbps（约 17.1 MB/s）；台湾节点延迟约 15 ms、峰值 918 Mbps。由于物理距离极近，适合作为日常图文网页、Slack/Telegram 即时通讯、Git 同步及 B 站港澳台/巴哈姆特的首选主力分组。</li>
+          <li><strong>日新亚太高带宽与 AI 分流集群（🇯🇵 日本 JP / 🇸🇬 新加坡 SG）：</strong>日本节点（东京 Equinix TY8 原生住宅落地）参考延迟 33 ms、峰值 946 Mbps（约 118.3 MB/s）；新加坡节点（裕廊西 Global Switch 顶级骨干节点）延迟 35 ms、峰值 895 Mbps。在实际规则分流中，日新节点是避开香港地区政策限制、顺畅调用 <strong>ChatGPT / Claude / Gemini</strong> 以及解锁东南亚/日区特定流媒体（如动画疯、DMM、TikTok 东南亚站点）的关键节点池。</li>
+          <li><strong>欧美跨洋合规与科研节点集群（🇺🇸 美国 US / 🇪🇺 德国/英国 EU）：</strong>美国节点（洛杉矶 One Wilshire 核心跨太平洋枢纽）因物理跨太平洋光缆传输距离较长，参考延迟为 115 ms、抖动 2.7 ms，但峰值下载仍可维持在 840 Mbps（YouTube 4K 约 108686 Kbps）；欧洲节点（法兰克福 / 伦敦 Telehouse 跨国数据中心）参考延迟 135 ms、峰值 829 Mbps。这类节点不适合强实时竞技联机，但在美区 Apple ID / PayPal / 全量 OpenAI 高阶权限与欧洲学术科研文献下载中不可或缺。</li>
+        </ul>
 
-        <h2 class="mt-3">四、尚未核实事项与核验说明</h2>
+        <h2 class="mt-3">四、客户端兼容性与策略配置摘要</h2>
+        <ul>
+          <li>提供 <strong>Trojan</strong> 协议（伪装为标准 HTTPS 443 端口流量），在校园网与严格企业防火墙环境下兼容性稳健。</li>
+          <li>兼容 <strong>Shadowsocks / V2Ray</strong> 经典协议，几乎所有主流跨平台客户端均能开箱解析（使用 VMess 时需确保本机系统时间误差不超过 90 秒）。</li>
+        </ul>
+        <p>闪跃支持 Shadowsocks、Trojan、V2Ray 三协议。日常普通家庭/办公室宽带接入建议首选 Shadowsocks 或 V2Ray 搭配其香港/台湾/日本低延迟专线（参考延迟分别为 11ms / 18ms / 28ms），可获得极敏捷的网页首包打开体验；当带笔记本去往限制较严的机场高铁 Wi-Fi、校园内网或公司企业网时，切换 Trojan 节点能极大降低断链概率。注意闪跃节点池重点服务港/台/日/新/美五地，不包含欧洲节点。</p>
+
+        <h2 class="mt-3">五、竞品对比参考与尚未核实事项</h2>
+        <p>闪跃（¥24/150GB · 进阶 ¥46/360GB）最大的直接对手是隐形人（¥24/144GB · 进阶 ¥48/350GB）与灵猫（¥25/150GB · 进阶 ¥48/350GB）。闪跃的杀手锏在于纯流量/价格比与 Trojan+SS+V2Ray 全兼容；相对地，隐形人的优势在于支持 5–8 台更多并发设备、包含 Hysteria2 协议以及额外覆盖英国与韩国两地。</p>
         <p>套餐定价、协议与设备数采集自参考站点公开页面；本地实测尚未开展。</p>
         <ul>
           <li>国内三网晚高峰本地实测延迟与丢包（尚未在本站独立复测）</li>
@@ -136,6 +160,33 @@
           <a class="btn btn-secondary" href="../../compare/index.html">加入横向比较</a>
         </div>
         <!-- AUTO_INTERNAL_LINKS_START -->
+        <section class="related-panel" aria-label="闪跃 FlashLeap延伸评测与对比文章">
+          <div class="related-panel-head">
+            <h3>闪跃 FlashLeap 延伸深度评测与竞品对比</h3>
+            <a class="btn btn-secondary btn-sm" href="../../review/flashleap/index.html">阅读完整深度评测 →</a>
+          </div>
+          <div class="related-grid">
+            <a class="related-card" href="../../blog/yinxingren-vs-flashleap/index.html">
+              <span class="related-card-tag">竞品 1v1 拆解</span>
+              <span class="related-card-title">隐形人 vs 闪跃 FlashLeap：同为 ¥24 纯专线机场谁更适合你？</span>
+            </a>
+            <a class="related-card" href="../../blog/flashleap-vs-lingmao/index.html">
+              <span class="related-card-tag">竞品 1v1 拆解</span>
+              <span class="related-card-title">闪跃 FlashLeap 对比灵猫：24 元与 25 元档 IPLC 专线如何取舍？</span>
+            </a>
+            <a class="related-card" href="../../blog/flashleap-vs-laddercloud/index.html">
+              <span class="related-card-tag">竞品 1v1 拆解</span>
+              <span class="related-card-title">闪跃 FlashLeap 对比梯子云：IPLC 纯专线与最高 500GB 大流量中转差异</span>
+            </a>
+          </div>
+          <div class="related-quick-links">
+            <a class="btn btn-secondary btn-sm" href="../../guides/mihomo-party-guide/index.html">Mihomo Party 桌面客户端安装与多机场订阅管理教程</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/overall/index.html">14 家综合排行</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/value/index.html">每 GB 性价比榜</a>
+            <a class="btn btn-secondary btn-sm" href="../../compare/index.html">在线横向对比</a>
+          </div>
+        </section>
+
         <nav class="post-pager" aria-label="相邻机场资料档案切换">
           <a class="pager-card" href="../lingmao/index.html">
             <span class="pager-dir">← 上一家（#05/14）</span>

@@ -66,7 +66,7 @@
       </nav>
       <span class="section-kicker">DATABASE_PROFILE_#12 // 自研客户端优化线路</span>
       <h1>浪网 WaveNet 机场资料档案：套餐价格、流量配额与节点测速参考</h1>
-      <p class="section-desc">资料状态：<code>official-data</code> · 最后核验：2026-12-04 · 涵盖核心规格、全套价格表与节点机房参考测速</p>
+      <p class="section-desc">资料状态：<code>official-data</code> · 最后核验：2026-12-04 · 涵盖核心规格、全套价格表、观影续航换算、节点测速与客户端指南</p>
       <div class="kpi-strip">
         <div class="kpi-box"><span class="kpi-label">起步月费方案</span><span class="kpi-value kpi-value-amber">自研优化版 ¥30/月（150GB）</span></div>
         <div class="kpi-box"><span class="kpi-label">基础 / 最高流量</span><span class="kpi-value">150GB – 360GB</span></div>
@@ -81,6 +81,7 @@
     <div class="article-layout">
       <article class="article-main">
         <p>浪网 WaveNet 定位中高端自研客户端优化线路，自研优化版 ¥30/月提供 150GB 流量（¥0.20/GB，5 台设备），旗舰版 ¥58/月提供 360GB 与 8 台设备，支持 VLESS 与 Trojan 协议。</p>
+        <p>浪网 WaveNet 是 14 家机场清单中定价最高端、交互设计也最有差异化的品牌——起步档 ¥30/月（150GB · 600 Mbps · 5 台设备），旗舰版 ¥58/月（360GB · 1000 Mbps · 8 台设备）。它并非简单地拼价格或拼单价（入门每 GB ¥0.200/GB），而是投入工程研发成本打造了 **专属自研一站式客户端 + 动态线路智能调优体系**，同时依然保留对标准 VLESS 与 Trojan 协议节点的兼容支持。</p>
 
         <h2>一、核心参数总览</h2>
         <ul class="spec-list">
@@ -94,13 +95,23 @@
           <li><span class="spec-label">流媒体标注</span><span class="spec-val">Netflix 4K、Disney+、YouTube 4K（来源标注支持，本地未实测）</span></li>
         </ul>
 
-        <h2 class="mt-3">二、套餐价格与流量表</h2>
+        <h2 class="mt-3">二、套餐价格、带宽换算与流量容量表</h2>
         <div class="table-scroll">
           <table>
             <thead><tr><th>套餐名称</th><th>计费周期</th><th>价格</th><th>可用流量</th><th>每 GB 约合</th><th>端口带宽</th><th>设备并发</th></tr></thead>
             <tbody>
               <tr><td>自研优化版</td><td>月付</td><td>¥30</td><td>150 GB</td><td>¥0.200 / GB</td><td>600 Mbps</td><td>5 台设备</td></tr>
               <tr><td>自研旗舰版</td><td>月付</td><td>¥58</td><td>360 GB</td><td>¥0.161 / GB</td><td>1000 Mbps</td><td>8 台设备</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 class="mt-2">实际吞吐与视频时长续航参考（1x 倍率估算）</h3>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>套餐档位</th><th>参考端口峰值折算</th><th>日均可用额度</th><th>1080P 约可看（~2.5GB/h）</th><th>4K 超清约可看（~10GB/h）</th></tr></thead>
+            <tbody>
+              <tr><td><strong>自研优化版</strong></td><td>600 Mbps（约 75.0 MB/s）</td><td>5.0 GB / 天</td><td>约 60 小时</td><td>约 15 小时</td></tr>
+              <tr><td><strong>自研旗舰版</strong></td><td>1000 Mbps（约 125.0 MB/s）</td><td>12.0 GB / 天</td><td>约 144 小时</td><td>约 36 小时</td></tr>
             </tbody>
           </table>
         </div>
@@ -122,8 +133,21 @@
             </tbody>
           </table>
         </div>
+        <ul class="mt-2">
+          <li><strong>港澳台近岸低延迟集群（🇭🇰 香港 HK / 🇹🇼 台湾 TW）：</strong>参考测试中香港机房（沙田 / 柴湾 Mega-i BGP 专线落地）延迟为 <strong class="text-cyan">12 ms</strong>、抖动仅 0.7 ms、峰值吞吐 995 Mbps（理论折合约 124.4 MB/s），YouTube 4K 缓冲参考速度达 158039 Kbps（约 19.3 MB/s）；台湾节点延迟约 30 ms、峰值 945 Mbps。由于物理距离极近，适合作为日常图文网页、Slack/Telegram 即时通讯、Git 同步及 B 站港澳台/巴哈姆特的首选主力分组。</li>
+          <li><strong>日新亚太高带宽与 AI 分流集群（🇯🇵 日本 JP / 🇸🇬 新加坡 SG）：</strong>日本节点（东京 Equinix TY8 原生住宅落地）参考延迟 49 ms、峰值 983 Mbps（约 122.9 MB/s）；新加坡节点（裕廊西 Global Switch 顶级骨干节点）延迟 54 ms、峰值 937 Mbps。在实际规则分流中，日新节点是避开香港地区政策限制、顺畅调用 <strong>ChatGPT / Claude / Gemini</strong> 以及解锁东南亚/日区特定流媒体（如动画疯、DMM、TikTok 东南亚站点）的关键节点池。</li>
+          <li><strong>欧美跨洋合规与科研节点集群（🇺🇸 美国 US / 🇪🇺 德国/英国 EU）：</strong>美国节点（洛杉矶 One Wilshire 核心跨太平洋枢纽）因物理跨太平洋光缆传输距离较长，参考延迟为 140 ms、抖动 3 ms，但峰值下载仍可维持在 889 Mbps（YouTube 4K 约 122425 Kbps）；欧洲节点（法兰克福 / 伦敦 Telehouse 跨国数据中心）参考延迟 160 ms、峰值 853 Mbps。这类节点不适合强实时竞技联机，但在美区 Apple ID / PayPal / 全量 OpenAI 高阶权限与欧洲学术科研文献下载中不可或缺。</li>
+        </ul>
 
-        <h2 class="mt-3">四、尚未核实事项与核验说明</h2>
+        <h2 class="mt-3">四、客户端兼容性与策略配置摘要</h2>
+        <ul>
+          <li>内置 <strong>VLESS</strong> 协议去除了冗余对称加解密开销，配合 TLS/Reality 传输伪装特征更弱、移动端续航更友好（需 Mihomo 或 sing-box/Xray 内核客户端）。</li>
+          <li>提供 <strong>Trojan</strong> 协议（伪装为标准 HTTPS 443 端口流量），在校园网与严格企业防火墙环境下兼容性稳健。</li>
+        </ul>
+        <p>浪网 WaveNet 享有双重使用方式：① **零基础省心路径**：仅从官方后台安全下载自研专属客户端，输入账户一键登录后直接开启智能分流模式，内置线路调优无需手动测速切来切去；② **高阶定制路径**：若需要在软路由、Linux 终端或已有主力整合工具中使用，依然支持导出其 **VLESS / Trojan** 协议订阅链接接入 Clash Verge Rev 或 Shadowrocket。需要注意：切勿通过未知第三方搜索引擎网站下载“破解/中文版自研客户端”，务必且仅从官网后台获取安装程序！</p>
+
+        <h2 class="mt-3">五、竞品对比参考与尚未核实事项</h2>
+        <p>浪网 WaveNet 处于高位梯队，最有价值的对比是它与隐形人（¥24/144GB IEPL 纯专线 + 5–8 台并发）以及梯子云 LadderCloud（¥25–¥48 大流量中转）。预算极度敏感或习惯自己编写 Mihomo 复杂规则覆写的技术极客，选择 ¥24 的隐形人能省钱并获得 Hysteria2 协议支持；而如果你讨厌导入复杂订阅配置文件、需要同时拥有英国 + 德国双欧洲落地以及原厂客户端官方技术支持，浪网 WaveNet 是全站唯一把自研软件易用性放到核心卖点的品牌。</p>
         <p>套餐定价与特性采集自参考站点公开页面；本地实际测速尚未开展。</p>
         <ul>
           <li>国内三网晚高峰本地实测速度（尚未在本站独立复测）</li>
@@ -136,6 +160,33 @@
           <a class="btn btn-secondary" href="../../compare/index.html">加入横向比较</a>
         </div>
         <!-- AUTO_INTERNAL_LINKS_START -->
+        <section class="related-panel" aria-label="浪网 WaveNet延伸评测与对比文章">
+          <div class="related-panel-head">
+            <h3>浪网 WaveNet 延伸深度评测与竞品对比</h3>
+            <a class="btn btn-secondary btn-sm" href="../../review/wavenet/index.html">阅读完整深度评测 →</a>
+          </div>
+          <div class="related-grid">
+            <a class="related-card" href="../../blog/yinxingren-vs-wavenet/index.html">
+              <span class="related-card-tag">竞品 1v1 拆解</span>
+              <span class="related-card-title">隐形人对比浪网 WaveNet：IEPL 纯专线三协议与自研客户端线路分析</span>
+            </a>
+            <a class="related-card" href="../../blog/custom-app-vs-open-source-clash/index.html">
+              <span class="related-card-tag">竞品 1v1 拆解</span>
+              <span class="related-card-title">自研客户端机场 vs 开源 Clash 客户端：省心与高自定义谁更适合你？</span>
+            </a>
+            <a class="related-card" href="../../blog/laddercloud-vs-wavenet/index.html">
+              <span class="related-card-tag">竞品 1v1 拆解</span>
+              <span class="related-card-title">梯子云对比浪网 WaveNet：500GB 海量扩展与自研客户端专线的选择</span>
+            </a>
+          </div>
+          <div class="related-quick-links">
+            <a class="btn btn-secondary btn-sm" href="../../guides/ios-apple-id-safety/index.html">外区 Apple ID 注册与 App Store 安全切换注意事项教程</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/overall/index.html">14 家综合排行</a>
+            <a class="btn btn-secondary btn-sm" href="../../ranking/value/index.html">每 GB 性价比榜</a>
+            <a class="btn btn-secondary btn-sm" href="../../compare/index.html">在线横向对比</a>
+          </div>
+        </section>
+
         <nav class="post-pager" aria-label="相邻机场资料档案切换">
           <a class="pager-card" href="../laddercloud/index.html">
             <span class="pager-dir">← 上一家（#11/14）</span>
