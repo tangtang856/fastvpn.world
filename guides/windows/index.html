@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Windows 电脑机场与 VPN 客户端配置教程（2026新版） | FastVPN.world</title>
+  <meta name="description" content="Windows 10/11 机场节点与 VPN 客户端配置教程：选择 Clash Verge Rev（Mihomo）或官方 App、导入订阅、开启系统代理与常见断流排查。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastvpn.world/guides/windows/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FastVPN.world">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Windows 电脑机场与 VPN 客户端配置教程 | FastVPN.world">
+  <meta property="og:description" content="Windows 客户端安装、订阅导入与系统代理设置指南。">
+  <meta property="og:url" content="https://fastvpn.world/guides/windows/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Windows 机场配置教程 | FastVPN.world">
+  <meta name="twitter:description" content="Clash Verge Rev 与官方 VPN 客户端快速配置。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://fastvpn.world/" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://fastvpn.world/guides/" },
+          { "@type": "ListItem", "position": 3, "name": "Windows 教程", "item": "https://fastvpn.world/guides/windows/" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Windows 端机场节点与 VPN 客户端配置教程",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "publisher": { "@type": "Organization", "name": "FastVPN.world" },
+        "mainEntityOfPage": "https://fastvpn.world/guides/windows/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">FV</span><span>FastVPN.world</span></a>
+      <nav class="main-nav" id="main-nav" data-main-nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="../../index.html">首页</a></li>
+          <li><a href="../../recommend/index.html">机场推荐</a></li>
+          <li><a href="../../ranking/overall/index.html">机场排行</a></li>
+          <li><a href="../../review/index.html">机场评测</a></li>
+          <li><a href="../../compare/index.html">机场对比</a></li>
+          <li><a href="../index.html" aria-current="page">使用教程</a></li>
+          <li><a href="../../blog/index.html">博客文章</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn-search" href="../../search/index.html">🔍 搜索</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <a href="../../index.html">首页</a> <span>/</span> <a href="../index.html">使用教程</a> <span>/</span> <span>Windows</span>
+      </nav>
+      <h1>Windows 端机场节点与 VPN 客户端配置教程</h1>
+      <p class="section-desc">发布/更新日期：2026-12-04 · 适用系统：Windows 10 / Windows 11</p>
+    </div>
+  </div>
+
+  <main id="main-content" class="container">
+    <div class="article-layout">
+      <article class="article-main">
+        <div class="callout">
+          <div class="callout-title">直接结论</div>
+          <p class="mb-0">使用第三方代理机场（如 Just My Socks）时，Windows 端推荐安装开源、支持 Mihomo 内核的 <strong>Clash Verge Rev</strong> 或 <strong>v2rayN</strong>；若使用 Proton VPN、Mullvad、Windscribe 等传统 VPN，直接安装官网提供的 Windows 客户端即可，切勿在来路不明的第三方镜像站下载安装包。</p>
+        </div>
+
+        <h2 id="step1">一、确认你的工具类型并核对安装包来源</h2>
+        <ul>
+          <li><strong>机场订阅类：</strong>从 GitHub 官方开源仓库获取 Clash Verge Rev（<code>x64-setup.exe</code>）或 v2rayN 安装包，避免搜索引擎广告中的山寨“中文官网”携带木马。</li>
+          <li><strong>商业 VPN 类：</strong>仅从品牌官网（如 <code>protonvpn.com</code>、<code>mullvad.net</code>）下载客户端。</li>
+        </ul>
+
+        <h2 id="step2">二、Clash Verge Rev 配置 4 步骤</h2>
+        <ol>
+          <li><strong>复制订阅地址：</strong>登录机场后台，复制 Clash / Mihomo 专用订阅链接（注意不要泄露给他人）。</li>
+          <li><strong>导入配置文件：</strong>打开 Clash Verge Rev → 左侧栏点击“订阅 (Profiles)” → 将链接粘贴到顶部输入框 → 点击“导入 (Import)”，并选中启用该配置。</li>
+          <li><strong>选择节点与模式：</strong>进入“代理 (Proxies)”页，保持模式为 <strong>规则 (Rule)</strong>，在节点组中对所需地区进行延迟测试后点选可用节点。</li>
+          <li><strong>开启系统代理：</strong>进入“设置 (Settings)”，打开 <strong>系统代理 (System Proxy)</strong> 开关；如部分命令行或游戏客户端不走系统代理，可按需开启 <strong>TUN 模式（虚拟网卡）</strong>。</li>
+        </ol>
+
+        <h2 id="troubleshoot">三、常见异常排查</h2>
+        <ul>
+          <li><strong>系统时间偏差：</strong>VMess 等协议要求系统时间与标准时间误差不超过 90 秒，请确保 Windows 已开启“自动设置时间”。</li>
+          <li><strong>浏览器扩展冲突：</strong>关闭旧的代理浏览器插件（如 SwitchyOmega 冲突规则）或其他同时运行的加速器，避免端口占用。</li>
+        </ul>
+
+        <h2 id="glossary">四、相关基础知识与延伸阅读</h2>
+        <ul>
+          <li><a href="../../glossary/subscription-link/index.html">知识百科：什么是机场订阅链接与 Mihomo 配置文件？</a></li>
+          <li><a href="../../glossary/protocols-comparison/index.html">知识百科：Shadowsocks、Trojan、VLESS 与 WireGuard 协议区别</a></li>
+          <li><a href="../subscription-setup/index.html">进阶教程：订阅导入、节点测速与规则分流入门</a></li>
+        </ul>
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="card">
+          <h3>教程目录</h3>
+          <ul class="toc-list">
+            <li><a href="#step1">核对安装包来源</a></li>
+            <li><a href="#step2">Clash Verge Rev 4 步配置</a></li>
+            <li><a href="#troubleshoot">常见异常排查</a></li>
+            <li><a href="#glossary">相关基础知识</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>其他平台教程</h3>
+          <ul class="toc-list">
+            <li><a href="../android/index.html">Android 教程</a></li>
+            <li><a href="../ios/index.html">iOS / iPadOS 教程</a></li>
+            <li><a href="../macos/index.html">macOS 教程</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>FastVPN.world</h3><p class="mb-0">中文机场节点资料库与客观选购指南。</p></div>
+        <div><h3>核心导航</h3><ul class="footer-links"><li><a href="../../recommend/index.html">机场推荐</a></li><li><a href="../../ranking/overall/index.html">综合排行榜</a></li><li><a href="../../compare/index.html">机场对比</a></li></ul></div>
+        <div><h3>资料与内容</h3><ul class="footer-links"><li><a href="../../airport/index.html">机场资料库</a></li><li><a href="../../review/index.html">独立评测</a></li><li><a href="../index.html">使用教程</a></li></ul></div>
+        <div><h3>站点与政策</h3><ul class="footer-links"><li><a href="../../about/index.html">关于我们</a></li><li><a href="../../editorial-policy/index.html">编辑政策</a></li><li><a href="../../privacy-policy/index.html">隐私政策</a></li><li><a href="../../disclaimer/index.html">免责声明</a></li><li><a href="../../sitemap-index.xml">Sitemap</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 FastVPN.world</span><span>更新时间：2026-12-04。</span></div>
+    </div>
+  </footer>
+  <script src="../../js/main.js" defer></script>
+</body>
+</html>

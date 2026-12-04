@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iOS / iPadOS 机场节点与 VPN 客户端配置教程 | FastVPN.world</title>
+  <meta name="description" content="iPhone 与 iPad 机场节点配置指南：说明外区 Apple ID 登录 App Store 安全事项、Shadowrocket 与 Stash 安装及订阅导入。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastvpn.world/guides/ios/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FastVPN.world">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="iOS / iPadOS 机场节点与 VPN 客户端配置教程 | FastVPN.world">
+  <meta property="og:description" content="苹果手机和平板配置代理与 VPN 的安全步骤。">
+  <meta property="og:url" content="https://fastvpn.world/guides/ios/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="iOS 机场配置教程 | FastVPN.world">
+  <meta name="twitter:description" content="Shadowrocket、Stash 与外区 Apple ID 安全提示。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://fastvpn.world/" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://fastvpn.world/guides/" },
+          { "@type": "ListItem", "position": 3, "name": "iOS 教程", "item": "https://fastvpn.world/guides/ios/" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "iOS / iPadOS 端客户端安装与节点订阅教程",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "publisher": { "@type": "Organization", "name": "FastVPN.world" },
+        "mainEntityOfPage": "https://fastvpn.world/guides/ios/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">FV</span><span>FastVPN.world</span></a>
+      <nav class="main-nav" id="main-nav" data-main-nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="../../index.html">首页</a></li>
+          <li><a href="../../recommend/index.html">机场推荐</a></li>
+          <li><a href="../../ranking/overall/index.html">机场排行</a></li>
+          <li><a href="../../review/index.html">机场评测</a></li>
+          <li><a href="../../compare/index.html">机场对比</a></li>
+          <li><a href="../index.html" aria-current="page">使用教程</a></li>
+          <li><a href="../../blog/index.html">博客文章</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn-search" href="../../search/index.html">🔍 搜索</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <a href="../../index.html">首页</a> <span>/</span> <a href="../index.html">使用教程</a> <span>/</span> <span>iOS</span>
+      </nav>
+      <h1>iOS / iPadOS 端客户端安装与节点订阅教程</h1>
+      <p class="section-desc">发布/更新日期：2026-12-04 · 适用设备：iPhone / iPad</p>
+    </div>
+  </div>
+
+  <main id="main-content" class="container">
+    <div class="article-layout">
+      <article class="article-main">
+        <div class="callout callout-warn">
+          <div class="callout-title">最高优先级安全提醒：绝不要在系统“设置 → iCloud”登录他人提供的 Apple ID</div>
+          <p class="mb-0">获取海外 App Store 中的代理客户端（如 Shadowrocket、Stash 或 Proton VPN 官方 App）时，仅可在 <strong>App Store 商店内部右上角</strong> 退出并切换非国区个人 Apple ID，千万不要在系统设置顶部 iCloud 登录陌生共享账号，以防设备被远程锁定。</p>
+        </div>
+
+        <h2 id="clients">一、iOS 主流客户端选择</h2>
+        <ul>
+          <li><strong>Shadowrocket（小火箭）：</strong>海外区 App Store 付费买断（约 $2.99），协议兼容性极强，支持 Shadowsocks、VMess、VLESS、Trojan、Hysteria 2 与 WireGuard。</li>
+          <li><strong>Stash / Loon / Surge：</strong>支持更完善的 Clash 规则或高级重写脚本，但定价高于 Shadowrocket。</li>
+          <li><strong>官方 App：</strong>Proton VPN、Mullvad、Windscribe 与 IVPN 均有独立外区 iOS 客户端，免费下载登录账号即可使用。</li>
+        </ul>
+
+        <h2 id="setup">二、导入订阅与连接步骤（以 Shadowrocket 为例）</h2>
+        <ol>
+          <li>在 Safari 浏览器登录机场后台，复制订阅链接或点击“一键导入到 Shadowrocket”。</li>
+          <li>若手动添加：打开 Shadowrocket → 右上角“+” → 类型选择 <strong>Subscribe（订阅）</strong> → 粘贴 URL 并保存。</li>
+          <li>回到首页，在“全局路由”保持默认的 <strong>配置 (Config)</strong>，点击“连通性测试”选择延迟正常的节点，打开顶部总开关并确认系统 VPN 配置权限即可。</li>
+        </ol>
+
+        <h2 id="glossary">三、相关基础知识</h2>
+        <ul>
+          <li><a href="../../glossary/subscription-link/index.html">什么是机场订阅链接与配置文件？</a></li>
+          <li><a href="../../glossary/native-ip-and-unlock/index.html">什么是原生 IP 与流媒体解锁？</a></li>
+          <li><a href="../subscription-setup/index.html">通用订阅导入与分流规则入门</a></li>
+        </ul>
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="card">
+          <h3>教程目录</h3>
+          <ul class="toc-list">
+            <li><a href="#clients">iOS 主流客户端</a></li>
+            <li><a href="#setup">导入订阅与连接</a></li>
+            <li><a href="#glossary">相关基础知识</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>其他平台教程</h3>
+          <ul class="toc-list">
+            <li><a href="../windows/index.html">Windows 教程</a></li>
+            <li><a href="../android/index.html">Android 教程</a></li>
+            <li><a href="../macos/index.html">macOS 教程</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>FastVPN.world</h3><p class="mb-0">中文机场节点资料库与客观选购指南。</p></div>
+        <div><h3>核心导航</h3><ul class="footer-links"><li><a href="../../recommend/index.html">机场推荐</a></li><li><a href="../../ranking/overall/index.html">综合排行榜</a></li><li><a href="../../compare/index.html">机场对比</a></li></ul></div>
+        <div><h3>资料与内容</h3><ul class="footer-links"><li><a href="../../airport/index.html">机场资料库</a></li><li><a href="../../review/index.html">独立评测</a></li><li><a href="../index.html">使用教程</a></li></ul></div>
+        <div><h3>站点与政策</h3><ul class="footer-links"><li><a href="../../about/index.html">关于我们</a></li><li><a href="../../editorial-policy/index.html">编辑政策</a></li><li><a href="../../privacy-policy/index.html">隐私政策</a></li><li><a href="../../disclaimer/index.html">免责声明</a></li><li><a href="../../sitemap-index.xml">Sitemap</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 FastVPN.world</span><span>更新时间：2026-12-04。</span></div>
+    </div>
+  </footer>
+  <script src="../../js/main.js" defer></script>
+</body>
+</html>

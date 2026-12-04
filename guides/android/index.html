@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Android 安卓手机梯子与机场订阅配置教程 | FastVPN.world</title>
+  <meta name="description" content="Android 安卓端梯子与机场节点配置教程：选择 Clash Meta for Android 或官方 VPN 客户端，导入订阅、开启绕过局域网与后台保活。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastvpn.world/guides/android/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FastVPN.world">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Android 安卓手机梯子与机场订阅配置教程 | FastVPN.world">
+  <meta property="og:description" content="安卓端 Clash Meta、Surfboard 与官方 App 配置要点。">
+  <meta property="og:url" content="https://fastvpn.world/guides/android/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Android 机场配置教程 | FastVPN.world">
+  <meta name="twitter:description" content="安卓客户端安装、订阅导入与防杀后台设置。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://fastvpn.world/" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://fastvpn.world/guides/" },
+          { "@type": "ListItem", "position": 3, "name": "Android 教程", "item": "https://fastvpn.world/guides/android/" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Android 安卓端机场订阅与客户端使用教程",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "publisher": { "@type": "Organization", "name": "FastVPN.world" },
+        "mainEntityOfPage": "https://fastvpn.world/guides/android/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">FV</span><span>FastVPN.world</span></a>
+      <nav class="main-nav" id="main-nav" data-main-nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="../../index.html">首页</a></li>
+          <li><a href="../../recommend/index.html">机场推荐</a></li>
+          <li><a href="../../ranking/overall/index.html">机场排行</a></li>
+          <li><a href="../../review/index.html">机场评测</a></li>
+          <li><a href="../../compare/index.html">机场对比</a></li>
+          <li><a href="../index.html" aria-current="page">使用教程</a></li>
+          <li><a href="../../blog/index.html">博客文章</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn-search" href="../../search/index.html">🔍 搜索</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <a href="../../index.html">首页</a> <span>/</span> <a href="../index.html">使用教程</a> <span>/</span> <span>Android</span>
+      </nav>
+      <h1>Android 安卓端机场订阅与客户端使用教程</h1>
+      <p class="section-desc">发布/更新日期：2026-12-04 · 适用设备：Android 手机 / 平板</p>
+    </div>
+  </div>
+
+  <main id="main-content" class="container">
+    <div class="article-layout">
+      <article class="article-main">
+        <div class="callout">
+          <div class="callout-title">直接结论</div>
+          <p class="mb-0">安卓手机使用机场订阅推荐开源客户端 <strong>Clash Meta for Android（CMFA）</strong> 或 <strong>Surfboard</strong>；商业 VPN 用户在 Google Play 或官网下载对应 APK 即可。安装后记得关闭系统“省电优化”，否则锁屏后极易断线。</p>
+        </div>
+
+        <h2 id="steps">一、Android 客户端配置流程</h2>
+        <ol>
+          <li><strong>选择正确架构的安装包：</strong>现代安卓手机优先下载 <code>arm64-v8a</code> 版本（通用兜底可选 universal 包）。</li>
+          <li><strong>添加配置订阅：</strong>打开 Clash Meta for Android → 点击“配置 (Profiles)” → 右上角“+” → “从 URL 导入” → 填写名称与订阅链接，建议开启“自动更新（如 1440 分钟）”。</li>
+          <li><strong>开启代理开关：</strong>返回主界面点击“已停止”切换为“运行中”，首次运行允许系统弹出“建立 VPN 连接”权限请求。</li>
+          <li><strong>选择节点与分流：</strong>进入“代理”选项卡，选择“规则模式”并挑选对应地区节点。</li>
+        </ol>
+
+        <h2 id="tips">二、安卓端常见实用优化</h2>
+        <ul>
+          <li><strong>绕过局域网与私有网络：</strong>确保开启“绕过私有网络地址”，避免影响家里局域网 NAS 或路由器后台访问。</li>
+          <li><strong>分应用代理（访问控制）：</strong>如果国内银行、网银或外卖 App 走代理导致异常，可在客户端的“访问控制”中选择“黑名单模式”将其排除。</li>
+          <li><strong>防止锁屏断连：</strong>进入手机系统设置 → 应用管理 → 将客户端电池策略改为“无限制”。</li>
+        </ul>
+
+        <h2 id="glossary">三、相关基础知识</h2>
+        <ul>
+          <li><a href="../../glossary/subscription-link/index.html">什么是机场订阅链接与 Mihomo 配置文件？</a></li>
+          <li><a href="../subscription-setup/index.html">订阅导入、测速与规则分流入门</a></li>
+          <li><a href="../../recommend/beginner/index.html">新手入门梯子推荐</a></li>
+        </ul>
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="card">
+          <h3>教程目录</h3>
+          <ul class="toc-list">
+            <li><a href="#steps">配置流程</a></li>
+            <li><a href="#tips">安卓端实用优化</a></li>
+            <li><a href="#glossary">相关基础知识</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>其他平台教程</h3>
+          <ul class="toc-list">
+            <li><a href="../windows/index.html">Windows 教程</a></li>
+            <li><a href="../ios/index.html">iOS 教程</a></li>
+            <li><a href="../macos/index.html">macOS 教程</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>FastVPN.world</h3><p class="mb-0">中文机场节点资料库与客观选购指南。</p></div>
+        <div><h3>核心导航</h3><ul class="footer-links"><li><a href="../../recommend/index.html">机场推荐</a></li><li><a href="../../ranking/overall/index.html">综合排行榜</a></li><li><a href="../../compare/index.html">机场对比</a></li></ul></div>
+        <div><h3>资料与内容</h3><ul class="footer-links"><li><a href="../../airport/index.html">机场资料库</a></li><li><a href="../../review/index.html">独立评测</a></li><li><a href="../index.html">使用教程</a></li></ul></div>
+        <div><h3>站点与政策</h3><ul class="footer-links"><li><a href="../../about/index.html">关于我们</a></li><li><a href="../../editorial-policy/index.html">编辑政策</a></li><li><a href="../../privacy-policy/index.html">隐私政策</a></li><li><a href="../../disclaimer/index.html">免责声明</a></li><li><a href="../../sitemap-index.xml">Sitemap</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 FastVPN.world</span><span>更新时间：2026-12-04。</span></div>
+    </div>
+  </footer>
+  <script src="../../js/main.js" defer></script>
+</body>
+</html>

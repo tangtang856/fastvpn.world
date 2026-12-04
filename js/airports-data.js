@@ -1,0 +1,190 @@
+window.FASTVPN_AIRPORTS = [
+  {
+    id: "just-my-socks",
+    name: "Just My Socks",
+    slug: "just-my-socks",
+    category: "代理机场 (IT7 官方)",
+    startingPriceText: "$5.88 / 月起",
+    planSummary: "LA 500 ($5.88/500GB) · LA 1000 ($9.88/1TB) · HK CMI 500 ($8.99/500GB) · IPLC HK 300 ($21/300GB)",
+    dataLimitText: "100GB – 1TB / 月（按所选套餐定额）",
+    perGbCostText: "LA 1000 约 $0.0099/GB；LA 500 约 $0.0118/GB",
+    regions: ["美国洛杉矶 (CN2 GIA)", "中国香港 (CMI / IPLC)", "日本东京", "英国伦敦"],
+    protocols: ["Shadowsocks", "V2Ray (VMess)"],
+    deviceLimit: "入门套餐 3–5 台；LA 1000 等高阶档不限设备",
+    aiSupport: "尚未核实（部分共享出口可能触发风控）",
+    streamingSupport: "尚未核实（官方未提供流媒体解锁 SLA）",
+    advantages: [
+      "IT7 / 搬瓦工官方直营，历史透明度高",
+      "支持被阻断 IP 自动替换，降低维护成本",
+      "明码标示月流量与带宽上限，每 GB 单价可精确核算",
+      "支持支付宝、PayPal、银联及 7 天退款政策"
+    ],
+    disadvantages: [
+      "单一套餐通常绑定单个地区组，非全区混合节点",
+      "需配合 Clash Verge Rev / Shadowrocket 等第三方客户端",
+      "暂未提供 VLESS Reality 或 Hysteria 2 协议"
+    ],
+    testStatus: "official-data",
+    lastVerified: "2026-12-04"
+  },
+  {
+    id: "proton-vpn",
+    name: "Proton VPN",
+    slug: "proton-vpn",
+    category: "瑞士隐私 VPN",
+    startingPriceText: "免费 $0 / Plus 月付 $9.99（长周期 ~$3.49/月）",
+    planSummary: "Free ($0/无限流量/1设备) · Plus 月付 $9.99 · 1年付 $3.99/月 · 2年付 $3.49/月",
+    dataLimitText: "不限流量（Unlimited）",
+    perGbCostText: "不限流量套餐（按月/年周期折算）",
+    regions: ["瑞士", "美国", "日本", "新加坡", "英国", "德国等全球多国"],
+    protocols: ["WireGuard", "OpenVPN (UDP/TCP)", "Stealth (HTTPS 混淆)"],
+    deviceLimit: "免费版 1 台；Plus 版同时 10 台设备",
+    aiSupport: "尚未核实（官方未作专项承诺）",
+    streamingSupport: "Plus 版官方支持 Netflix、Disney+、Prime Video、Max",
+    advantages: [
+      "瑞士司法管辖，全平台客户端开源并通过安全审计",
+      "免费版不限总流量，适合零成本入门验证",
+      "自带 Stealth 抗审查混淆协议与 30 天退款保证",
+      "Plus 版支持 10 台设备且明确支持主流流媒体"
+    ],
+    disadvantages: [
+      "单月短付 $9.99 偏贵，低价需 1–2 年周期",
+      "无针对大陆三网优化的 CN2 GIA / IPLC 专线",
+      "不支持直接导出 Clash 机场订阅"
+    ],
+    testStatus: "official-data",
+    lastVerified: "2026-12-04"
+  },
+  {
+    id: "mullvad-vpn",
+    name: "Mullvad VPN",
+    slug: "mullvad-vpn",
+    category: "瑞典隐私 VPN",
+    startingPriceText: "固定 €5 / 月（加密货币享 9 折）",
+    planSummary: "全系统一计时 €5/月（约 $5.50），无年付套路差价",
+    dataLimitText: "不限流量（Unlimited）",
+    perGbCostText: "不限流量套餐（固定 €5/月）",
+    regions: ["瑞典", "美国", "日本", "新加坡", "英国", "德国等全区开放"],
+    protocols: ["WireGuard", "WireGuard + UDP-over-TCP", "QUIC / LWO 反审查混淆"],
+    deviceLimit: "最多 5 台设备（5 组 WireGuard 密钥）",
+    aiSupport: "尚未核实（共享数据中心 IP 易遇验证）",
+    streamingSupport: "尚未核实（官方不主打流媒体解锁）",
+    advantages: [
+      "固定 €5/月无续费涨价套路，按月即享最低单价",
+      "无需邮箱即可生成数字账号，支持现金与 XMR/BTC 9 折支付",
+      "专注 WireGuard 并内置 UDP-over-TCP / QUIC 抗干扰"
+    ],
+    disadvantages: [
+      "官方不以跨区流媒体解锁作为服务目标",
+      "无大陆中转专线，也不支持支付宝/微信",
+      "无 Clash 订阅链接，主要使用官方客户端或 WG 配置"
+    ],
+    testStatus: "official-data",
+    lastVerified: "2026-12-04"
+  },
+  {
+    id: "windscribe",
+    name: "Windscribe",
+    slug: "windscribe",
+    category: "灵活低预算 VPN",
+    startingPriceText: "免费 10GB / 自选 $3/月起 / Pro $9/月",
+    planSummary: "Free ($0/10GB) · Build A Plan ($3/月起含无限流量选项) · Pro ($9/月或 $69/年)",
+    dataLimitText: "免费版 10GB/月；Build A Plan 及 Pro 可选不限流量",
+    perGbCostText: "免费 10GB ($0)；付费档为不限流量",
+    regions: ["美国", "英国", "加拿大", "日本", "新加坡", "香港等 69+ 国家/地区"],
+    protocols: ["WireGuard", "OpenVPN", "IKEv2", "WSTunnel", "Stealth"],
+    deviceLimit: "不限同时在线设备数量",
+    aiSupport: "尚未核实（不同自选节点风控表现不同）",
+    streamingSupport: "Pro 及对应 Build A Plan 地区支持 Netflix / BBC iPlayer / Disney+",
+    advantages: [
+      "Build A Plan 最低 $3/月起（2 地区 + 无限流量），低预算门栏极低",
+      "全系不限设备数量，适合多设备个人用户",
+      "同时支持 WSTunnel 与 Stealth 混淆协议"
+    ],
+    disadvantages: [
+      "属于加拿大管辖区（五眼联盟成员）",
+      "退款门槛较严格（3 天内且用量低于 10GB）",
+      "非大陆专线机场，直连稳定性取决于本地运营商"
+    ],
+    testStatus: "official-data",
+    lastVerified: "2026-12-04"
+  },
+  {
+    id: "ivpn",
+    name: "IVPN",
+    slug: "ivpn",
+    category: "审计透明多跳 VPN",
+    startingPriceText: "周付 $2 / 月付 $6 / 年付 $60",
+    planSummary: "Standard ($2/周 · $6/月 · $60/年) · Plus ($8/月) · Pro ($10/月)",
+    dataLimitText: "不限流量（Unlimited）",
+    perGbCostText: "不限流量套餐（Standard 年均 $5/月）",
+    regions: ["美国", "英国", "瑞士", "新加坡", "日本", "德国等 30+ 国家"],
+    protocols: ["WireGuard (含抗量子)", "OpenVPN", "Obfuscation 混淆", "SOCKS5", "Multi-hop"],
+    deviceLimit: "Standard/Plus 限 5 台；Pro Suite 限 10 台",
+    aiSupport: "尚未核实（定位安全隐私而非解锁）",
+    streamingSupport: "尚未核实（官方未承诺流媒体解锁）",
+    advantages: [
+      "支持 $2 付费 1 周短周期测试，试错成本极低",
+      "全系标配 Multi-hop 双跳路由与抗量子 WireGuard",
+      "无需邮箱注册，定期公开安全与财务审计报告，30 天退款"
+    ],
+    disadvantages: [
+      "国家节点数量少于大型流媒体向 VPN",
+      "无大陆优化专线，也不提供 Clash 订阅"
+    ],
+    testStatus: "official-data",
+    lastVerified: "2026-12-04"
+  }
+];
+
+window.FASTVPN_SEARCH_INDEX = [
+  { title: "首页：2026 机场推荐与 VPN 节点选购客观指南", url: "index.html", type: "核心枢纽", keywords: "机场推荐 机场节点 性价比机场 梯子推荐 vpn vpn机场 vpn节点 vpn推荐" },
+  { title: "机场推荐专题总览", url: "recommend/index.html", type: "推荐专题", keywords: "机场推荐 机场节点 分类筛选" },
+  { title: "低预算机场与高性价比入门方案推荐", url: "recommend/budget/index.html", type: "推荐专题", keywords: "低预算 便宜机场 免费试用 月付" },
+  { title: "高端专线机场推荐：CN2 GIA 与 IPLC 线路解析", url: "recommend/premium/index.html", type: "推荐专题", keywords: "高端专线 CN2 GIA IPLC IEPL 低延迟" },
+  { title: "新手入门梯子推荐：首次选购不踩坑指南", url: "recommend/beginner/index.html", type: "推荐专题", keywords: "梯子推荐 新手入门 首次购买 客户端" },
+  { title: "稳定优先机场推荐：协议抗封锁与连续性参考", url: "recommend/stable/index.html", type: "推荐专题", keywords: "稳定机场 自动换IP Stealth 混淆" },
+  { title: "AI 服务专用机场与 VPN 节点选择指南", url: "recommend/ai/index.html", type: "推荐专题", keywords: "AI ChatGPT Claude Gemini 原生IP 风控" },
+  { title: "流媒体解锁机场与 VPN 节点选购指南", url: "recommend/streaming/index.html", type: "推荐专题", keywords: "流媒体 Netflix Disney+ 解锁" },
+  { title: "排行榜总览", url: "ranking/index.html", type: "排行榜", keywords: "机场排行 VPN排行" },
+  { title: "VPN 机场综合排行榜（透明核验版）", url: "ranking/overall/index.html", type: "排行榜", keywords: "综合排行榜 vpn机场 透明评分" },
+  { title: "性价比机场与流量单价排行榜", url: "ranking/value/index.html", type: "排行榜", keywords: "性价比机场 每GB单价 不限流量" },
+  { title: "低预算机场与 VPN 价格排行榜", url: "ranking/budget/index.html", type: "排行榜", keywords: "低预算排行榜 起步月费 免费版" },
+  { title: "机场与 VPN 稳定性维度排行榜", url: "ranking/stable/index.html", type: "排行榜", keywords: "稳定性排行榜 抗封锁 协议冗余" },
+  { title: "机场资料库总览", url: "airport/index.html", type: "资料库", keywords: "机场资料库 品牌档案" },
+  { title: "Just My Socks 资料档案与套餐参数", url: "airport/just-my-socks/index.html", type: "品牌资料", keywords: "Just My Socks 搬瓦工 CN2 GIA IPLC Shadowsocks V2Ray" },
+  { title: "Proton VPN 资料档案与套餐参数", url: "airport/proton-vpn/index.html", type: "品牌资料", keywords: "Proton VPN 免费VPN Stealth WireGuard 瑞士隐私" },
+  { title: "Mullvad VPN 资料档案与套餐参数", url: "airport/mullvad-vpn/index.html", type: "品牌资料", keywords: "Mullvad VPN 5欧元 WireGuard 匿名支付" },
+  { title: "Windscribe 资料档案与套餐参数", url: "airport/windscribe/index.html", type: "品牌资料", keywords: "Windscribe Build A Plan 10GB免费 无限设备" },
+  { title: "IVPN 资料档案与套餐参数", url: "airport/ivpn/index.html", type: "品牌资料", keywords: "IVPN Multi-hop 周付 审计透明" },
+  { title: "独立深度评测总览", url: "review/index.html", type: "评测", keywords: "机场评测 VPN评测" },
+  { title: "Just My Socks 独立深度评测", url: "review/just-my-socks/index.html", type: "独立评测", keywords: "Just My Socks 评测 优缺点 CN2" },
+  { title: "Proton VPN 独立深度评测", url: "review/proton-vpn/index.html", type: "独立评测", keywords: "Proton VPN 评测 Plus 免费版" },
+  { title: "Mullvad VPN 独立深度评测", url: "review/mullvad-vpn/index.html", type: "独立评测", keywords: "Mullvad VPN 评测 固定月费" },
+  { title: "Windscribe 独立深度评测", url: "review/windscribe/index.html", type: "独立评测", keywords: "Windscribe 评测 Build A Plan" },
+  { title: "IVPN 独立深度评测", url: "review/ivpn/index.html", type: "独立评测", keywords: "IVPN 评测 多跳" },
+  { title: "机场与 VPN 横向比较工具", url: "compare/index.html", type: "对比工具", keywords: "机场对比 vpn推荐 套餐比较" },
+  { title: "新手教程中心总览", url: "guides/index.html", type: "教程", keywords: "使用教程 客户端配置" },
+  { title: "Windows 端机场节点与 VPN 客户端配置教程", url: "guides/windows/index.html", type: "教程", keywords: "Windows Clash Verge Rev 客户端" },
+  { title: "Android 安卓端机场订阅与客户端使用教程", url: "guides/android/index.html", type: "教程", keywords: "Android 安卓 Clash Meta Surfboard" },
+  { title: "iOS / iPadOS 端客户端安装与节点订阅教程", url: "guides/ios/index.html", type: "教程", keywords: "iOS iPhone Shadowrocket Stash 小火箭" },
+  { title: "macOS 端代理客户端安装与系统分流教程", url: "guides/macos/index.html", type: "教程", keywords: "macOS Mac Mihomo 系统代理" },
+  { title: "机场订阅链接导入、节点测速与分流规则入门", url: "guides/subscription-setup/index.html", type: "教程", keywords: "订阅链接 导入 YAML 规则分流" },
+  { title: "博客与选购指南总览", url: "blog/index.html", type: "文章", keywords: "博客 选择指南 避坑" },
+  { title: "如何选择靠谱机场与 VPN 节点：2026 实用核查清单", url: "blog/how-to-choose-airport/index.html", type: "选择指南", keywords: "怎么选机场 核查清单 指标" },
+  { title: "性价比机场怎么算：月付、年付、按量与倍率流量计算指南", url: "blog/cost-effective-vpn-guide/index.html", type: "选择指南", keywords: "性价比机场 每GB单价 倍率 流量" },
+  { title: "VPN 与代理机场的核心区别：新手应该如何选择？", url: "blog/airport-vs-traditional-vpn/index.html", type: "选择指南", keywords: "vpn 机场 区别 协议 客户端" },
+  { title: "买前必看：选购机场与 VPN 时常见的 7 个误区与避坑细节", url: "blog/avoid-airport-traps/index.html", type: "选择指南", keywords: "避坑 年付陷阱 虚假测速" },
+  { title: "使用 AI 服务与流媒体时，节点地区和协议该如何选择？", url: "blog/ai-and-streaming-node-tips/index.html", type: "选择指南", keywords: "AI节点 ChatGPT 流媒体 地区" },
+  { title: "知识百科总览", url: "glossary/index.html", type: "百科", keywords: "知识百科 术语" },
+  { title: "什么是 IEPL / IPLC 专线与 CN2 GIA？", url: "glossary/iepl-iplc/index.html", type: "知识百科", keywords: "IEPL IPLC CN2 GIA vpn节点" },
+  { title: "什么是机场节点倍率？1x、2x 与 0.5x 流量折算规则", url: "glossary/traffic-multiplier/index.html", type: "知识百科", keywords: "节点倍率 流量扣费" },
+  { title: "Shadowsocks、Trojan、VLESS 与 WireGuard 协议区别", url: "glossary/protocols-comparison/index.html", type: "知识百科", keywords: "Shadowsocks Trojan VLESS WireGuard 协议" },
+  { title: "什么是机场订阅链接与 Mihomo / Clash 配置文件？", url: "glossary/subscription-link/index.html", type: "知识百科", keywords: "订阅链接 Clash Mihomo YAML" },
+  { title: "什么是原生 IP 与跨区解锁检测？", url: "glossary/native-ip-and-unlock/index.html", type: "知识百科", keywords: "原生IP 广播IP 流媒体 AI解锁" },
+  { title: "关于我们", url: "about/index.html", type: "站点信息", keywords: "关于我们 定位" },
+  { title: "编辑政策与评分规则", url: "editorial-policy/index.html", type: "站点信息", keywords: "编辑政策 数据来源 核验" },
+  { title: "联系方式", url: "contact/index.html", type: "站点信息", keywords: "联系 纠错" },
+  { title: "隐私政策", url: "privacy-policy/index.html", type: "站点信息", keywords: "隐私政策 Cookie" },
+  { title: "免责声明", url: "disclaimer/index.html", type: "站点信息", keywords: "免责声明 合规" }
+];

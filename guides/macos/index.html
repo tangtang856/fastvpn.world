@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>macOS 苹果电脑机场与 VPN 客户端配置教程 | FastVPN.world</title>
+  <meta name="description" content="macOS 苹果电脑（M 系列与 Intel）机场节点与 VPN 配置指南：Clash Verge Rev 安装权限授权、系统代理、TUN 模式与终端代理命令。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastvpn.world/guides/macos/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FastVPN.world">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="macOS 苹果电脑机场与 VPN 客户端配置教程 | FastVPN.world">
+  <meta property="og:description" content="Mac 端代理客户端安装、系统分流与命令行代理配置教程。">
+  <meta property="og:url" content="https://fastvpn.world/guides/macos/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="macOS 机场配置教程 | FastVPN.world">
+  <meta name="twitter:description" content="Apple Silicon 客户端安装与终端代理变量说明。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://fastvpn.world/" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://fastvpn.world/guides/" },
+          { "@type": "ListItem", "position": 3, "name": "macOS 教程", "item": "https://fastvpn.world/guides/macos/" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "macOS 端代理客户端安装与系统分流教程",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "publisher": { "@type": "Organization", "name": "FastVPN.world" },
+        "mainEntityOfPage": "https://fastvpn.world/guides/macos/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">FV</span><span>FastVPN.world</span></a>
+      <nav class="main-nav" id="main-nav" data-main-nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="../../index.html">首页</a></li>
+          <li><a href="../../recommend/index.html">机场推荐</a></li>
+          <li><a href="../../ranking/overall/index.html">机场排行</a></li>
+          <li><a href="../../review/index.html">机场评测</a></li>
+          <li><a href="../../compare/index.html">机场对比</a></li>
+          <li><a href="../index.html" aria-current="page">使用教程</a></li>
+          <li><a href="../../blog/index.html">博客文章</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn-search" href="../../search/index.html">🔍 搜索</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <a href="../../index.html">首页</a> <span>/</span> <a href="../index.html">使用教程</a> <span>/</span> <span>macOS</span>
+      </nav>
+      <h1>macOS 端代理客户端安装与系统分流教程</h1>
+      <p class="section-desc">发布/更新日期：2026-12-04 · 适用设备：Apple Silicon (M1–M4) 与 Intel Mac</p>
+    </div>
+  </div>
+
+  <main id="main-content" class="container">
+    <div class="article-layout">
+      <article class="article-main">
+        <div class="callout">
+          <div class="callout-title">直接结论</div>
+          <p class="mb-0">Mac 用户使用机场订阅时，优先选择开源的 <strong>Clash Verge Rev</strong>（<code>aarch64.dmg</code> 对应 M 系列芯片，<code>x64.dmg</code> 对应 Intel）或 Mihomo Party / Stash for Mac；使用 Proton VPN、Mullvad、Windscribe 等则从官网安装原生 DMG 即可。</p>
+        </div>
+
+        <h2 id="install">一、下载安装与权限处理</h2>
+        <ol>
+          <li>确认芯片类型（苹果菜单 → 关于本机）：Apple M 系列选择 <code>aarch64</code> / <code>arm64</code> 版本。</li>
+          <li>拖拽应用至“应用程序”文件夹；如果首次打开提示“无法验证开发者”，可在“系统设置 → 隐私与安全性”中确认允许运行（仅限确认是从 GitHub 官方发布页下载的开源软件）。</li>
+          <li>导入订阅后开启“系统代理”，浏览器与常见桌面 App 即可按 Rule 规则自动分流。</li>
+        </ol>
+
+        <h2 id="terminal">二、开发者常用：终端代理设置</h2>
+        <p>在 macOS 终端中使用 <code>git</code>、<code>npm</code>、<code>curl</code> 或 <code>pip</code> 时，部分命令行工具不会自动读取系统 HTTP 代理。可在不开启 TUN 模式的情况下，临时复制客户端提供的终端代理命令（例如端口 <code>7897</code>）：</p>
+        <p><code>export https_proxy=http://127.0.0.1:7897 http_proxy=http://127.0.0.1:7897 all_proxy=socks5://127.0.0.1:7897</code></p>
+
+        <h2 id="glossary">三、相关基础知识</h2>
+        <ul>
+          <li><a href="../../glossary/subscription-link/index.html">什么是机场订阅链接与 Mihomo 配置文件？</a></li>
+          <li><a href="../../glossary/protocols-comparison/index.html">主流代理与 VPN 协议对比</a></li>
+          <li><a href="../subscription-setup/index.html">通用订阅导入与分流规则入门</a></li>
+        </ul>
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="card">
+          <h3>教程目录</h3>
+          <ul class="toc-list">
+            <li><a href="#install">安装与芯片区分</a></li>
+            <li><a href="#terminal">终端代理命令</a></li>
+            <li><a href="#glossary">相关基础知识</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>其他平台教程</h3>
+          <ul class="toc-list">
+            <li><a href="../windows/index.html">Windows 教程</a></li>
+            <li><a href="../android/index.html">Android 教程</a></li>
+            <li><a href="../ios/index.html">iOS 教程</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>FastVPN.world</h3><p class="mb-0">中文机场节点资料库与客观选购指南。</p></div>
+        <div><h3>核心导航</h3><ul class="footer-links"><li><a href="../../recommend/index.html">机场推荐</a></li><li><a href="../../ranking/overall/index.html">综合排行榜</a></li><li><a href="../../compare/index.html">机场对比</a></li></ul></div>
+        <div><h3>资料与内容</h3><ul class="footer-links"><li><a href="../../airport/index.html">机场资料库</a></li><li><a href="../../review/index.html">独立评测</a></li><li><a href="../index.html">使用教程</a></li></ul></div>
+        <div><h3>站点与政策</h3><ul class="footer-links"><li><a href="../../about/index.html">关于我们</a></li><li><a href="../../editorial-policy/index.html">编辑政策</a></li><li><a href="../../privacy-policy/index.html">隐私政策</a></li><li><a href="../../disclaimer/index.html">免责声明</a></li><li><a href="../../sitemap-index.xml">Sitemap</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 FastVPN.world</span><span>更新时间：2026-12-04。</span></div>
+    </div>
+  </footer>
+  <script src="../../js/main.js" defer></script>
+</body>
+</html>

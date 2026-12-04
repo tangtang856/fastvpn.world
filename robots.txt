@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /search/
+
+Sitemap: https://fastvpn.world/sitemap-index.xml

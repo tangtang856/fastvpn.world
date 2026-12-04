@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>什么是机场订阅链接？Clash / Mihomo 配置文件原理解析 | FastVPN.world</title>
+  <meta name="description" content="通俗解释什么是机场订阅链接、Clash/Mihomo YAML 配置文件以及为什么不要将订阅地址粘贴到未知第三方网站。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastvpn.world/glossary/subscription-link/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FastVPN.world">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="什么是机场订阅链接？Clash / Mihomo 配置文件原理解析 | FastVPN.world">
+  <meta property="og:description" content="理解订阅链接、自动更新与 Mihomo 内核。">
+  <meta property="og:url" content="https://fastvpn.world/glossary/subscription-link/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="什么是机场订阅链接？ | FastVPN.world">
+  <meta name="twitter:description" content="订阅链接原理与安全性说明。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://fastvpn.world/" },
+          { "@type": "ListItem", "position": 2, "name": "知识百科", "item": "https://fastvpn.world/glossary/" },
+          { "@type": "ListItem", "position": 3, "name": "订阅链接原理", "item": "https://fastvpn.world/glossary/subscription-link/" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "什么是机场订阅链接与 Mihomo 配置文件？",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "publisher": { "@type": "Organization", "name": "FastVPN.world" },
+        "mainEntityOfPage": "https://fastvpn.world/glossary/subscription-link/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">FV</span><span>FastVPN.world</span></a>
+      <nav class="main-nav" id="main-nav" data-main-nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="../../index.html">首页</a></li>
+          <li><a href="../../recommend/index.html">机场推荐</a></li>
+          <li><a href="../../ranking/overall/index.html">机场排行</a></li>
+          <li><a href="../../review/index.html">机场评测</a></li>
+          <li><a href="../../compare/index.html">机场对比</a></li>
+          <li><a href="../../guides/index.html">使用教程</a></li>
+          <li><a href="../../blog/index.html">博客文章</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn-search" href="../../search/index.html">🔍 搜索</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <a href="../../index.html">首页</a> <span>/</span> <a href="../index.html">知识百科</a> <span>/</span> <span>订阅链接原理</span>
+      </nav>
+      <h1>什么是机场订阅链接与 Mihomo 配置文件？</h1>
+      <p class="section-desc">发布/更新日期：2026-12-04</p>
+    </div>
+  </div>
+
+  <main id="main-content" class="container">
+    <div class="article-layout">
+      <article class="article-main">
+        <p><strong>机场订阅链接</strong>本质上是一个包含个人鉴权密钥（Token）的 HTTPS 地址。当你在 Clash Verge Rev、Shadowrocket 或 Clash Meta 中点击“导入”或“更新订阅”时，客户端会向该 URL 请求一份结构化的节点列表与分流规则（Mihomo 格式通常为 YAML 文本）。</p>
+
+        <h2>为什么比手动输入单个节点更方便？</h2>
+        <p>当服务商新增节点、调整端口或自动替换故障 IP（例如 Just My Socks 机制）时，你无需一条条重新扫码或手动改写服务器地址，只需在客户端点击一次更新即可同步全套最新配置。</p>
+
+        <h2>相关实操教程</h2>
+        <ul>
+          <li><a href="../../guides/subscription-setup/index.html">实操教程：机场订阅链接导入与分流规则入门</a></li>
+          <li><a href="../../guides/windows/index.html">Windows Clash Verge Rev 教程</a> · <a href="../../guides/macos/index.html">macOS 教程</a></li>
+        </ul>
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="card">
+          <h3>其他百科词条</h3>
+          <ul class="toc-list">
+            <li><a href="../iepl-iplc/index.html">IEPL / IPLC 与 CN2 GIA</a></li>
+            <li><a href="../traffic-multiplier/index.html">节点倍率规则</a></li>
+            <li><a href="../protocols-comparison/index.html">主流协议对比</a></li>
+            <li><a href="../native-ip-and-unlock/index.html">原生 IP 与解锁</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>FastVPN.world</h3><p class="mb-0">中文机场节点资料库与客观选购指南。</p></div>
+        <div><h3>核心导航</h3><ul class="footer-links"><li><a href="../../recommend/index.html">机场推荐</a></li><li><a href="../../ranking/overall/index.html">综合排行榜</a></li><li><a href="../../compare/index.html">机场对比</a></li></ul></div>
+        <div><h3>资料与内容</h3><ul class="footer-links"><li><a href="../../airport/index.html">机场资料库</a></li><li><a href="../../review/index.html">独立评测</a></li><li><a href="../index.html">知识百科</a></li></ul></div>
+        <div><h3>站点与政策</h3><ul class="footer-links"><li><a href="../../about/index.html">关于我们</a></li><li><a href="../../editorial-policy/index.html">编辑政策</a></li><li><a href="../../privacy-policy/index.html">隐私政策</a></li><li><a href="../../disclaimer/index.html">免责声明</a></li><li><a href="../../sitemap-index.xml">Sitemap</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 FastVPN.world</span><span>更新时间：2026-12-04。</span></div>
+    </div>
+  </footer>
+  <script src="../../js/main.js" defer></script>
+</body>
+</html>

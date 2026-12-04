@@ -1,0 +1,20 @@
+{
+  "name": "fastvpn-world",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FastVPN.world 中文机场资讯、VPN节点对比与客观评测静态门户",
+  "type": "module",
+  "scripts": {
+    "build": "tsx scripts/build-dist.ts",
+    "audit:seo": "tsx scripts/audit-seo.ts",
+    "check:links": "tsx scripts/check-links.ts",
+    "validate:content": "tsx scripts/validate-content.ts",
+    "qa": "tsx scripts/validate-content.ts && tsx scripts/check-links.ts && tsx scripts/audit-seo.ts",
+    "indexnow": "tsx scripts/indexnow.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

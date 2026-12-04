@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>机场与 VPN 知识百科 - 术语解析与线路原理 | FastVPN.world</title>
+  <meta name="description" content="系统解释机场与 VPN 领域高频技术名词：IEPL / IPLC 专线、CN2 GIA、节点倍率、Shadowsocks/Trojan/VLESS/WireGuard 协议区别、订阅链接与原生 IP。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastvpn.world/glossary/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FastVPN.world">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="机场与 VPN 知识百科 | FastVPN.world">
+  <meta property="og:description" content="看懂线路术语、流量倍率与协议原理，避免买前被营销名词误导。">
+  <meta property="og:url" content="https://fastvpn.world/glossary/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="机场与 VPN 知识百科 | FastVPN.world">
+  <meta name="twitter:description" content="IEPL/IPLC、CN2 GIA、倍率与协议解析。">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://fastvpn.world/" },
+      { "@type": "ListItem", "position": 2, "name": "知识百科", "item": "https://fastvpn.world/glossary/" }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../index.html"><span class="brand-mark">FV</span><span>FastVPN.world</span></a>
+      <nav class="main-nav" id="main-nav" data-main-nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="../recommend/index.html">机场推荐</a></li>
+          <li><a href="../ranking/overall/index.html">机场排行</a></li>
+          <li><a href="../review/index.html">机场评测</a></li>
+          <li><a href="../compare/index.html">机场对比</a></li>
+          <li><a href="../guides/index.html">使用教程</a></li>
+          <li><a href="../blog/index.html">博客文章</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn-search" href="../search/index.html">🔍 搜索</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <a href="../index.html">首页</a> <span>/</span> <span>知识百科</span>
+      </nav>
+      <h1>网络与机场知识百科</h1>
+      <p class="section-desc">弄清基础概念是理性选型的第一步。这里用通俗语言解释机场节点与 VPN 中的核心术语。</p>
+    </div>
+  </div>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="grid-3">
+        <article class="card card-hover">
+          <h3><a href="iepl-iplc/index.html">什么是 IEPL / IPLC 专线与 CN2 GIA？</a></h3>
+          <p class="text-muted">对比普通公网、精品回国优化线路与运营商内网专线的本质差异。</p>
+          <div class="card-footer"><a class="btn btn-secondary btn-sm" href="iepl-iplc/index.html">阅读词条 →</a></div>
+        </article>
+        <article class="card card-hover">
+          <h3><a href="traffic-multiplier/index.html">什么是节点倍率？1x / 2x / 0.5x 怎么算</a></h3>
+          <p class="text-muted">解释节点倍率如何直接决定实际可用 GB 与真实性价比。</p>
+          <div class="card-footer"><a class="btn btn-secondary btn-sm" href="traffic-multiplier/index.html">阅读词条 →</a></div>
+        </article>
+        <article class="card card-hover">
+          <h3><a href="protocols-comparison/index.html">Shadowsocks、Trojan、VLESS 与 WireGuard 区别</a></h3>
+          <p class="text-muted">四种主流隧道/代理协议的工作原理、加密方式及常见应用场景。</p>
+          <div class="card-footer"><a class="btn btn-secondary btn-sm" href="protocols-comparison/index.html">阅读词条 →</a></div>
+        </article>
+        <article class="card card-hover">
+          <h3><a href="subscription-link/index.html">什么是订阅链接与 Mihomo / Clash 配置？</a></h3>
+          <p class="text-muted">理解 YAML 配置文件结构、订阅更新机制以及为什么不能泄露订阅链接。</p>
+          <div class="card-footer"><a class="btn btn-secondary btn-sm" href="subscription-link/index.html">阅读词条 →</a></div>
+        </article>
+        <article class="card card-hover">
+          <h3><a href="native-ip-and-unlock/index.html">什么是原生 IP 与流媒体/AI 解锁？</a></h3>
+          <p class="text-muted">解析原生 IP、广播 IP 与住宅 IP 在跨区视频与 AI 风控中的区别。</p>
+          <div class="card-footer"><a class="btn btn-secondary btn-sm" href="native-ip-and-unlock/index.html">阅读词条 →</a></div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>FastVPN.world</h3><p class="mb-0">中文机场节点资料库与客观选购指南。</p></div>
+        <div><h3>核心导航</h3><ul class="footer-links"><li><a href="../recommend/index.html">机场推荐</a></li><li><a href="../ranking/overall/index.html">综合排行榜</a></li><li><a href="../compare/index.html">机场对比</a></li></ul></div>
+        <div><h3>资料与内容</h3><ul class="footer-links"><li><a href="../airport/index.html">机场资料库</a></li><li><a href="../review/index.html">独立评测</a></li><li><a href="../guides/index.html">使用教程</a></li></ul></div>
+        <div><h3>站点与政策</h3><ul class="footer-links"><li><a href="../about/index.html">关于我们</a></li><li><a href="../editorial-policy/index.html">编辑政策</a></li><li><a href="../privacy-policy/index.html">隐私政策</a></li><li><a href="../disclaimer/index.html">免责声明</a></li><li><a href="../sitemap-index.xml">Sitemap</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 FastVPN.world</span><span>请遵守所在地法律法规。</span></div>
+    </div>
+  </footer>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
