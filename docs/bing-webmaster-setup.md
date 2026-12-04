@@ -15,7 +15,7 @@
 1. 进入左侧菜单 **Sitemaps**。
 2. 点击 **Submit sitemap**，填写：
    - `https://fastvpn.world/sitemap-index.xml`
-3. 等待状态变为 `Success`，确认抓取到的 URL 数量与 `sitemap.xml`（67 个可索引页面，已排除 `404.html` 与 `noindex` 搜索页）一致。
+3. 等待状态变为 `Success`，确认抓取到的 URL 数量与 `sitemap.xml`（187 个可索引页面，已排除 `404.html` 与 `noindex` 搜索页）一致。
 
 ## 3. IndexNow 验证与增量提交
 

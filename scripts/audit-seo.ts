@@ -78,7 +78,7 @@ for (const file of files) {
   if (/\{\{[^}]+\}\}/.test(html)) {
     errors.push(`[${rel}] Contains unreplaced {{...}} placeholder`);
   }
-  if (/localhost|127\.0\.0\.1|example\.com/i.test(html.replace(/127\.0\.0\.1:7897/g, ""))) {
+  if (/localhost|127\.0\.0\.1|example\.com/i.test(html.replace(/<code>[^<]*127\.0\.0\.1[^<]*<\/code>/gi, ""))) {
     errors.push(`[${rel}] Contains localhost/test domain reference`);
   }
 

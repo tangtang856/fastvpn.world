@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Android NekoBox（sing-box 内核）支持 VLESS/Hysteria2 配置教程 | FastVPN.world</title>
+  <meta name="description" content="面向使用 VLESS Reality 或 Hysteria2 协议机场的安卓用户，讲解 NekoBox for Android 安装、内核选择与订阅导入步骤。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastvpn.world/guides/nekobox-android-guide/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FastVPN.world">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Android NekoBox（sing-box 内核）支持 VLESS/Hysteria2 配置教程 | FastVPN.world">
+  <meta property="og:description" content="面向使用 VLESS Reality 或 Hysteria2 协议机场的安卓用户，讲解 NekoBox for Android 安装、内核选择与订阅导入步骤。">
+  <meta property="og:url" content="https://fastvpn.world/guides/nekobox-android-guide/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Android NekoBox（sing-box 内核）支持 VLESS/Hysteria2 配置教程 | FastVPN.world">
+  <meta name="twitter:description" content="面向使用 VLESS Reality 或 Hysteria2 协议机场的安卓用户，讲解 NekoBox for Android 安装、内核选择与订阅导入步骤。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://fastvpn.world/" },
+          { "@type": "ListItem", "position": 2, "name": "使用教程", "item": "https://fastvpn.world/guides/" },
+          { "@type": "ListItem", "position": 3, "name": "Android NekoBox（sing-box 内核）支持 VLESS/Hysteria2 配置教程", "item": "https://fastvpn.world/guides/nekobox-android-guide/" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Android NekoBox（sing-box 内核）支持 VLESS/Hysteria2 配置教程",
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "publisher": { "@type": "Organization", "name": "FastVPN.world" },
+        "mainEntityOfPage": "https://fastvpn.world/guides/nekobox-android-guide/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root="../../">
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html"><span class="brand-mark">FV</span><span>FastVPN.world</span></a>
+      <nav class="main-nav" id="main-nav" data-main-nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="../../index.html">首页</a></li>
+          <li><a href="../../recommend/index.html">机场推荐</a></li>
+          <li><a href="../../ranking/overall/index.html">机场排行</a></li>
+          <li><a href="../../review/index.html">机场评测</a></li>
+          <li><a href="../../compare/index.html">机场对比</a></li>
+          <li><a href="../index.html" aria-current="page">使用教程</a></li>
+          <li><a href="../../blog/index.html">博客文章</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn-search" href="../../search/index.html">🔍 搜索</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <a href="../../index.html">首页</a> <span>/</span> <a href="../index.html">使用教程</a> <span>/</span> <span>移动端与平板进阶</span>
+      </nav>
+      <h1>Android NekoBox（sing-box 内核）支持 VLESS/Hysteria2 配置教程</h1>
+      <p class="section-desc">分类：移动端与平板进阶 · 发布/更新日期：2026-12-04</p>
+    </div>
+  </div>
+
+  <main id="main-content" class="container">
+    <div class="article-layout">
+      <article class="article-main">
+        <div class="callout">
+          <div class="callout-title">直接结论</div>
+          <p class="mb-0">当你的机场包含新一代 Hysteria2 或 VLESS 节点时，部分老旧安卓客户端可能无法解析；采用 sing-box 内核的 NekoBox 是当前兼容性很强的免费开源方案。</p>
+        </div>
+
+        <h2 id="sec-1">一、NekoBox 的核心优势</h2>
+        <p>NekoBox 支持 sing-box 内核，能够完整解析 Shadowsocks、VMess、VLESS、Trojan 以及针对高丢包移动网络优化的 Hysteria2 协议。</p>
+
+        <h2 id="sec-2">二、订阅分组添加流程</h2>
+        <ol>
+          <li>从 GitHub 官方发布页下载对应 <code>arm64-v8a</code> APK 安装。</li>
+          <li>点击左上角菜单 → “分组 (Groups)” → 右上角创建新分组，类型选“订阅 (Subscription)”。</li>
+          <li>填入订阅链接保存后点击更新图标，回到主页选中节点点击底部纸飞机启动。</li>
+        </ol>
+
+        <h2 id="sec-3">三、推荐开启绕过局域网与中国大陆</h2>
+        <p>在“设置 → 路由设置”中开启“绕过局域网”与“绕过中国大陆地址”，确保本地浏览体验顺滑。</p>
+
+        <h2 id="related" class="mt-3">相关教程与机场推荐</h2>
+        <ul>
+          <li><a href="../../review/yinxingren/index.html">支持 Hysteria2 的隐形人评测</a></li>
+          <li><a href="../hysteria2-client-setup/index.html">Hysteria2 协议客户端排错指南</a></li>
+          <li><a href="../android/index.html">Android 客户端基础教程</a></li>
+        </ul>
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="card">
+          <h3>本页目录</h3>
+          <ul class="toc-list">
+            <li><a href="#sec-1">一、NekoBox 的核心优势</a></li>
+            <li><a href="#sec-2">二、订阅分组添加流程</a></li>
+            <li><a href="#sec-3">三、推荐开启绕过局域网与中国大陆</a></li>
+            <li><a href="#related">相关教程与推荐</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>教程中心</h3>
+          <ul class="toc-list">
+            <li><a href="../index.html">查看全部 30 篇教程 →</a></li>
+            <li><a href="../windows/index.html">Windows 入门教程</a></li>
+            <li><a href="../ios/index.html">iOS 入门教程</a></li>
+            <li><a href="../android/index.html">Android 入门教程</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3>FastVPN.world</h3><p class="mb-0">中文机场节点资料库与客观选购指南。</p></div>
+        <div><h3>核心导航</h3><ul class="footer-links"><li><a href="../../recommend/index.html">机场推荐</a></li><li><a href="../../ranking/overall/index.html">综合排行榜</a></li><li><a href="../../compare/index.html">机场对比</a></li></ul></div>
+        <div><h3>资料与内容</h3><ul class="footer-links"><li><a href="../../airport/index.html">机场资料库</a></li><li><a href="../../review/index.html">独立评测</a></li><li><a href="../index.html">使用教程</a></li></ul></div>
+        <div><h3>站点与政策</h3><ul class="footer-links"><li><a href="../../about/index.html">关于我们</a></li><li><a href="../../editorial-policy/index.html">编辑政策</a></li><li><a href="../../privacy-policy/index.html">隐私政策</a></li><li><a href="../../disclaimer/index.html">免责声明</a></li><li><a href="../../sitemap-index.xml">Sitemap</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 FastVPN.world</span><span>更新时间：2026-12-04。</span></div>
+    </div>
+  </footer>
+  <script src="../../js/main.js" defer></script>
+</body>
+</html>

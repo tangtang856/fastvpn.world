@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>机场与 VPN 使用教程中心 - Windows、Android、iOS、macOS | FastVPN.world</title>
-  <meta name="description" content="系统化机场与 VPN 客户端教程中心：涵盖 Windows、Android、iOS、macOS 平台配置步骤，以及机场订阅链接导入和规则分流说明。">
+  <title>机场与 VPN 使用教程中心（30 篇全平台实战指南） | FastVPN.world</title>
+  <meta name="description" content="汇总 30 篇全平台机场与 VPN 使用教程：覆盖 Windows、Android、iOS、macOS、Linux、OpenWrt 软路由、TUN 模式、VLESS/Hysteria2 适配与常见故障排查。">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://fastvpn.world/guides/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FastVPN.world">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="机场与 VPN 使用教程中心 | FastVPN.world">
-  <meta property="og:description" content="覆盖全平台客户端安装、订阅导入与基础排查。">
+  <meta property="og:title" content="机场与 VPN 使用教程中心（30 篇指南） | FastVPN.world">
+  <meta property="og:description" content="涵盖桌面、手机、软路由、协议配置与排错的 30 篇系统教程。">
   <meta property="og:url" content="https://fastvpn.world/guides/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="使用教程中心 | FastVPN.world">
-  <meta name="twitter:description" content="Windows、Android、iOS 与 macOS 客户端配置教程。">
+  <meta name="twitter:title" content="使用教程中心（30 篇） | FastVPN.world">
+  <meta name="twitter:description" content="全平台客户端安装、订阅导入与排错指南。">
   <link rel="stylesheet" href="../css/style.css">
   <script type="application/ld+json">
   {
@@ -56,45 +56,72 @@
       <nav class="breadcrumb" aria-label="面包屑导航">
         <a href="../index.html">首页</a> <span>/</span> <span>使用教程</span>
       </nav>
-      <h1>机场与 VPN 全平台使用教程中心</h1>
-      <p class="section-desc">无论使用代理机场订阅还是商业 VPN 官方 App，按设备系统选择对应教程即可快速上手。</p>
+      <h1>机场与 VPN 全平台使用教程中心（共 30 篇）</h1>
+      <p class="section-desc">按平台、客户端与排错专题分类整理，无论电脑、手机还是家庭路由器均可快速查到对应实操步骤。</p>
     </div>
   </div>
 
   <main id="main-content" class="section">
     <div class="container">
-      <div class="grid-3">
-        <article class="card card-hover">
-          <span class="badge badge-blue">桌面端</span>
-          <h2 class="mt-1"><a href="windows/index.html">Windows 教程</a></h2>
-          <p>介绍 Clash Verge Rev（Mihomo 内核）、v2rayN 与官方 VPN 客户端的下载来源校验、系统代理与 TUN 模式开关。</p>
-          <div class="card-footer"><a class="btn btn-primary btn-sm" href="windows/index.html">查看教程 →</a></div>
-        </article>
-        <article class="card card-hover">
-          <span class="badge badge-blue">移动端</span>
-          <h2 class="mt-1"><a href="android/index.html">Android 安卓教程</a></h2>
-          <p>讲解安卓端 Clash Meta for Android、Surfboard 及官方 App 安装、电池后台保活与局域网绕过。</p>
-          <div class="card-footer"><a class="btn btn-primary btn-sm" href="android/index.html">查看教程 →</a></div>
-        </article>
-        <article class="card card-hover">
-          <span class="badge badge-blue">苹果移动端</span>
-          <h2 class="mt-1"><a href="ios/index.html">iOS / iPadOS 教程</a></h2>
-          <p>说明外区 Apple ID 准备、Shadowrocket / Stash 下载与订阅链接安全导入步骤。</p>
-          <div class="card-footer"><a class="btn btn-primary btn-sm" href="ios/index.html">查看教程 →</a></div>
-        </article>
-        <article class="card card-hover">
-          <span class="badge badge-blue">苹果桌面端</span>
-          <h2 class="mt-1"><a href="macos/index.html">macOS 教程</a></h2>
-          <p>Apple Silicon 与 Intel Mac 适配客户端、权限授权以及命令行终端代理配置方法。</p>
-          <div class="card-footer"><a class="btn btn-primary btn-sm" href="macos/index.html">查看教程 →</a></div>
-        </article>
-        <article class="card card-hover">
-          <span class="badge badge-green">通用核心</span>
-          <h2 class="mt-1"><a href="subscription-setup/index.html">订阅导入与规则分流入门</a></h2>
-          <p>读懂订阅链接、Rule 规则模式与 Global 全局模式的区别，以及节点延迟测试的正确方式。</p>
-          <div class="card-footer"><a class="btn btn-primary btn-sm" href="subscription-setup/index.html">查看教程 →</a></div>
-        </article>
-      </div>
+      <section class="mt-3">
+        <h2>一、全平台入门必看（5 篇）</h2>
+        <div class="grid-3 mt-2">
+          <article class="card card-hover"><h3><a href="windows/index.html">Windows 端机场节点与 VPN 客户端配置教程</a></h3><p class="text-muted text-small mb-0">Clash Verge Rev / v2rayN 安装、系统代理与基础排错。</p></article>
+          <article class="card card-hover"><h3><a href="android/index.html">Android 安卓端机场订阅与客户端使用教程</a></h3><p class="text-muted text-small mb-0">Clash Meta 安装、绕过局域网与后台保活设置。</p></article>
+          <article class="card card-hover"><h3><a href="ios/index.html">iOS / iPadOS 端客户端安装与节点订阅教程</a></h3><p class="text-muted text-small mb-0">Shadowrocket、Stash 与外区 Apple ID 安全使用。</p></article>
+          <article class="card card-hover"><h3><a href="macos/index.html">macOS 端代理客户端安装与系统分流教程</a></h3><p class="text-muted text-small mb-0">Apple Silicon 适配、系统代理与终端环境变量。</p></article>
+          <article class="card card-hover"><h3><a href="subscription-setup/index.html">机场订阅链接导入、节点延迟检测与分流规则入门</a></h3><p class="text-muted text-small mb-0">Rule / Global 模式区别与订阅安全保护。</p></article>
+        </div>
+      </section>
+
+      <section class="mt-3">
+        <h2>二、桌面端与客户端进阶（8 篇）</h2>
+        <div class="grid-3 mt-2">
+          <article class="card card-hover"><h3><a href="clash-verge-rev-tun-mode/index.html">Clash Verge Rev 开启 TUN 虚拟网卡模式完整教程</a></h3><p class="text-muted text-small mb-0">详解 Clash Verge Rev 开启 TUN 模式的前置权限（服务模式 Service Mode）、DNS 配合设置及与普通系统代理的区别。</p></article>
+          <article class="card card-hover"><h3><a href="v2rayn-windows-guide/index.html">Windows v2rayN 客户端安装、订阅导入与路由设置教程</a></h3><p class="text-muted text-small mb-0">手把手教你使用 Windows 开源工具 v2rayN 导入机场订阅、切换 Xray/sing-box 内核以及配置绕过大陆直连路由。</p></article>
+          <article class="card card-hover"><h3><a href="mihomo-party-guide/index.html">Mihomo Party 桌面客户端安装与多机场订阅管理教程</a></h3><p class="text-muted text-small mb-0">介绍开源图形化客户端 Mihomo Party 在 Windows 与 macOS 上的安装、内置规则覆写及同时管理多个机场订阅的方法。</p></article>
+          <article class="card card-hover"><h3><a href="linux-clash-mihomo-guide/index.html">Linux（Ubuntu/Debian）配置 Mihomo 核心与系统代理教程</a></h3><p class="text-muted text-small mb-0">在 Ubuntu、Debian 或 Arch Linux 桌面及无头服务器环境下载、运行 Mihomo 内核并配置机场订阅与 systemd 守护进程。</p></article>
+          <article class="card card-hover"><h3><a href="chrome-switchyomega-proxy/index.html">Chrome / Edge 浏览器搭配代理端口设置自动切换规则教程</a></h3><p class="text-muted text-small mb-0">当系统代理与本地其它软件冲突时，如何通过浏览器代理插件仅让特定标签页走机场本地端口，互不干扰。</p></article>
+          <article class="card card-hover"><h3><a href="terminal-git-npm-proxy/index.html">开发者终端 Git、npm、pip、Docker 走机场代理设置教程</a></h3><p class="text-muted text-small mb-0">汇总 Git、npm/pnpm、pip、curl 以及 Docker daemon 拉取境外依赖时走机场本地代理端口的标准配置命令与取消方法。</p></article>
+          <article class="card card-hover"><h3><a href="windows-system-proxy-reset/index.html">Windows 代理软件退出后无法上网？系统代理与端口修复教程</a></h3><p class="text-muted text-small mb-0">解决强制关机或异常退出机场客户端后，浏览器无法打开任何网页、提示代理服务器拒绝连接的 Windows 网络修复步骤。</p></article>
+          <article class="card card-hover"><h3><a href="clash-script-override/index.html">Clash Verge Rev 覆写规则（Override）自定义分流脚本入门</a></h3><p class="text-muted text-small mb-0">教你用 Clash Verge Rev 的覆写功能为任意机场订阅追加自定义规则（如强制某个科研域名走美国或直连），且更新订阅后不被覆盖。</p></article>
+        </div>
+      </section>
+
+      <section class="mt-3">
+        <h2>三、移动端与平板进阶（6 篇）</h2>
+        <div class="grid-3 mt-2">
+          <article class="card card-hover"><h3><a href="shadowrocket-rules-guide/index.html">iOS Shadowrocket（小火箭）分流规则、延迟测试与备份教程</a></h3><p class="text-muted text-small mb-0">iPhone/iPad 使用 Shadowrocket 的进阶配置技巧：切换配置模式、测真连接延迟、启用自定义分流规则与本地配置备份。</p></article>
+          <article class="card card-hover"><h3><a href="stash-ios-setup/index.html">iOS Stash 客户端导入机场订阅与策略组切换教程</a></h3><p class="text-muted text-small mb-0">针对习惯 Clash/Mihomo 规则语法的苹果用户，讲解 Stash for iOS 的订阅导入、覆写管理、测速面板与规则命中查询。</p></article>
+          <article class="card card-hover"><h3><a href="surfboard-android-guide/index.html">Android Surfboard 客户端配置与电量优化设置教程</a></h3><p class="text-muted text-small mb-0">Android 安卓手机使用 Surfboard 导入托管订阅、选择代理模式、排除国内网银 App 以及关闭电池限制防断流教程。</p></article>
+          <article class="card card-hover"><h3><a href="nekobox-android-guide/index.html">Android NekoBox（sing-box 内核）支持 VLESS/Hysteria2 配置教程</a></h3><p class="text-muted text-small mb-0">面向使用 VLESS Reality 或 Hysteria2 协议机场的安卓用户，讲解 NekoBox for Android 安装、内核选择与订阅导入步骤。</p></article>
+          <article class="card card-hover"><h3><a href="ios-apple-id-safety/index.html">外区 Apple ID 注册与 App Store 安全切换注意事项教程</a></h3><p class="text-muted text-small mb-0">详解为什么不要在系统 iCloud 登录陌生人提供的美区/港区 Apple ID，以及仅在 App Store 安全切换下载代理软件的标准流程。</p></article>
+          <article class="card card-hover"><h3><a href="ios-shortcuts-vpn-automation/index.html">iPhone 快捷指令自动化联动代理连接与断网自检教程</a></h3><p class="text-muted text-small mb-0">利用 iOS 原生“快捷指令 (Shortcuts)”配合 Shadowrocket / Stash URL Scheme 实现进入特定 App 自动开启或关闭代理。</p></article>
+        </div>
+      </section>
+
+      <section class="mt-3">
+        <h2>四、路由器与多设备共享（4 篇）</h2>
+        <div class="grid-3 mt-2">
+          <article class="card card-hover"><h3><a href="openwrt-openclash-setup/index.html">OpenWrt 软路由安装 OpenClash 导入机场订阅教程</a></h3><p class="text-muted text-small mb-0">在家庭 OpenWrt 软路由上通过 OpenClash 插件导入机场订阅、切换 Fake-IP 与 Redir-Host 模式，实现全屋设备免装客户端。</p></article>
+          <article class="card card-hover"><h3><a href="merlin-router-clash-guide/index.html">华硕梅林路由器代理插件配置与局域网分流教程</a></h3><p class="text-muted text-small mb-0">针对使用华硕 Asuswrt-Merlin 固件的路由器用户，介绍硬件性能评估、代理插件订阅管理以及仅针对特定局域网设备开启分流的方法。</p></article>
+          <article class="card card-hover"><h3><a href="lan-proxy-sharing-guide/index.html">同一 Wi-Fi 下电脑开局域网共享给手机/Switch/PS5 代理教程</a></h3><p class="text-muted text-small mb-0">无需刷路由器固件！利用 Windows/macOS 上的 Clash Verge Rev 开启 Allow LAN（允许局域网连接），快速让主机或平板共享代理网络。</p></article>
+          <article class="card card-hover"><h3><a href="apple-tv-proxy-setup/index.html">Apple TV 4K 观看海外流媒体：网关代理与 Stash tvOS 配置思路</a></h3><p class="text-muted text-small mb-0">梳理 Apple TV 4K 在客厅环境接入机场节点的两种主流方案：tvOS 原生客户端与软路由/Mac 旁路由网关转发。</p></article>
+        </div>
+      </section>
+
+      <section class="mt-3">
+        <h2>五、协议、分流与排错实操（7 篇）</h2>
+        <div class="grid-3 mt-2">
+          <article class="card card-hover"><h3><a href="hysteria2-client-setup/index.html">如何选择支持 Hysteria2 协议的客户端与参数排错教程</a></h3><p class="text-muted text-small mb-0">针对使用 Hysteria2 协议的机场（如隐形人），说明全平台兼容客户端版本要求、UDP QoS 限制应对与端口跳跃常见疑问。</p></article>
+          <article class="card card-hover"><h3><a href="vless-reality-client-guide/index.html">VLESS 协议机场订阅在 Windows/iOS/Android 客户端适配教程</a></h3><p class="text-muted text-small mb-0">汇总微风网络、暮光网络、萤火虫、浪网 WaveNet、全球云等 VLESS 协议机场在不同平台上的客户端适配与 TLS 指纹注意事项。</p></article>
+          <article class="card card-hover"><h3><a href="ai-domain-routing-rules/index.html">如何给 ChatGPT、Claude、Gemini 单独建立固定地区策略组</a></h3><p class="text-muted text-small mb-0">防止客户端开启自动测速后把 AI 流量切到香港节点导致报错！教你锁定固定美国/日本/新加坡策略组。</p></article>
+          <article class="card card-hover"><h3><a href="dns-leak-check-and-fix/index.html">如何检测并修复机场使用时的 DNS 泄漏与 Fake-IP 冲突问题</a></h3><p class="text-muted text-small mb-0">解释机场客户端 Fake-IP 与 Redir-Host 两种 DNS 模式的区别，以及如何排查本地运营商 DNS 抢先解析导致的分流或解锁异常。</p></article>
+          <article class="card card-hover"><h3><a href="subscription-auto-update-fix/index.html">机场订阅更新失败或节点全部超时的 6 步排查教程</a></h3><p class="text-muted text-small mb-0">遇到订阅链接拉取报 403/timeout、或者订阅成功导入却所有节点测速全部超时时，按这 6 步顺序快速定位原因。</p></article>
+          <article class="card card-hover"><h3><a href="domestic-app-bypass-guide/index.html">解决微信、网银、淘宝打开变慢：国内白名单直连分流设置</a></h3><p class="text-muted text-small mb-0">教你检查客户端是否处于正确的 Rule 规则模式，并在 Android/iOS/Windows 端把国内高频 App 或域名彻底直连，避免抢流量与风控。</p></article>
+          <article class="card card-hover"><h3><a href="multi-airport-fallback-config/index.html">如何在一个客户端中同时导入主力与备用机场自动切换</a></h3><p class="text-muted text-small mb-0">讲解在 Clash Verge Rev、Mihomo Party 或 Shadowrocket 中同时管理两家机场订阅，以及利用 Fallback 策略组实现断网自动兜底。</p></article>
+        </div>
+      </section>
     </div>
   </main>
 
@@ -106,7 +133,7 @@
         <div><h3>资料与内容</h3><ul class="footer-links"><li><a href="../airport/index.html">机场资料库</a></li><li><a href="../review/index.html">独立评测</a></li><li><a href="index.html">使用教程</a></li></ul></div>
         <div><h3>站点与政策</h3><ul class="footer-links"><li><a href="../about/index.html">关于我们</a></li><li><a href="../editorial-policy/index.html">编辑政策</a></li><li><a href="../privacy-policy/index.html">隐私政策</a></li><li><a href="../disclaimer/index.html">免责声明</a></li><li><a href="../sitemap-index.xml">Sitemap</a></li></ul></div>
       </div>
-      <div class="footer-bottom"><span>© 2026 FastVPN.world</span><span>请遵守所在地法律法规。</span></div>
+      <div class="footer-bottom"><span>© 2026 FastVPN.world</span><span>共收录 30 篇客户端与网络教程。</span></div>
     </div>
   </footer>
   <script src="../js/main.js" defer></script>
